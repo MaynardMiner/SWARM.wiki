@@ -37,6 +37,18 @@ Will show you the mining screen of the miner that NVIDIA1 is running.
 
 Will show you the mining screen of the miner that CPU is running.
 
+```benchmark [algorithm]```
+
+Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again.
+
+```get-oc``` 
+
+Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for NVIDIA GPU's.
+
+```clear_profits```
+
+This setting will clear all historical pool profit stats for miner. It does not clear benchmarks, only pool historical data.
+
 ***Local Commands***
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
