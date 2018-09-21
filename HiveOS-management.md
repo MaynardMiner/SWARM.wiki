@@ -49,6 +49,27 @@ Launching this commands allows you to get the current NVIDIA oc settings for the
 
 This setting will clear all historical pool profit stats for miner. It does not clear benchmarks, only pool historical data.
 
+```version```
+```[ Commands: query update ]```
+
+version allows you to remotely view/update current mining applications with SWARM.
+
+```version query```
+
+Allows you to view the current available miners, along with the current specified version.
+
+```version update [miner] [exectuable] [version number] [uri]```
+
+That is the proper command schema to update a miner. To give an example:
+
+```version update enemy z-enemy 1.20 https://github.com/MaynardMiner/MM.Compiled-Miners/releases/download/v4.0/z-enemy-Linux9-1.tar.gz```
+
+Rules for updating miner:
+
+-Miners and their contents must be packaged in a folder.
+-folder must match leaf of uri, in the above example: z-enemy-Linux9-1
+-Compression must be tar.gz
+
 ***Local Commands***
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
