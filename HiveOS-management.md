@@ -67,7 +67,9 @@ That is the proper command schema to update a miner. To give an example:
 Rules for updating miner:
 
 -Miners and their contents must be packaged in a folder.
+
 -folder must match leaf of uri, in the above example: z-enemy-Linux9-1
+
 -Compression must be tar.gz
 
 ***Local Commands***
