@@ -1,6 +1,12 @@
 Auto-Coin Switching
 
-SWARM has the capability to choose the most profitable coin for most profitable algorithm, allowing you to pinpoint your miner for 'coin pumps' and getting extra share percentage.
+SWARM has the capability to choose the most profitable coin for each algorithm, allowing you to pinpoint your miner for 'coin pumps' and getting extra share percentage. As far as which version is better: Auto_Coin vs Auto_Algorithm - It really varies on the trading day.
+
+The principle design behind this SWARM was to offer users the ability to mine by the most immediate pricing data possible. API/Status, while is effective in determining algorithm data, along with yiimp internal stratum switching: The drawback is the fact that yiimp calculates profit based on 5 minute historical shares and difficulty. Meanwhile, the api/currencies data is much closer to relative market pricing, but is volatile in nature, and changes frequently.
+
+So depending on market conditions, both have advantages and disadvantages.
+
+I intend to write a future wiki article regarding the math behind yiimp pool api/status calculations, and why it led to the creation of auto-coin, along with posting code from yiimp and SWARM detailing the thought process behind SWARM's auto-coin design. But for now, join the discord in README to see the discussion of differences between using api/currencies and api/status, and the operation of my miner. I also am limited about sharing my premises, as I wish to protect the efforts into SWARM's design.
 
 Setting Coin Switching
 
