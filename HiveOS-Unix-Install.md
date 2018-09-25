@@ -14,8 +14,6 @@ From there you should see this window. Pool and URL are setup with arguments. Ho
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/MM.Hash/master/Build/Data/Second_Step.png)
 
-**Note**
-
 **Setup Dependencies (Ubuntu/Unix)**
 
 SWARM requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
