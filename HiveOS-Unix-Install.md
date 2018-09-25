@@ -18,7 +18,11 @@ From there you should see this window. Pool and URL are setup with arguments. Ho
 
 **Setup Dependencies (Ubuntu/Unix)**
 
-MM.Hash requires one further dependency (beyond dependencies required for background miners- See their github to determine them).
+MM.Hash requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
+
+Screen:
+
+``sudo apt-get install screen``
 
 Installing Powershell:
 
@@ -44,6 +48,8 @@ Open ```swarm``` file. Edit arguments as necessary.
 Install swarm commands:
 
 ```sudo ./install.sh```
+
+Note: Depending on flavor, you may have to open ./install.sh and modify commands as necessary to make it work.
 
 Launching Swarm:
 
