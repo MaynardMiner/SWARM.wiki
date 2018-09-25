@@ -18,7 +18,7 @@ From there you should see this window. Pool and URL are setup with arguments. Ho
 
 **Setup Dependencies (Ubuntu/Unix)**
 
-MM.Hash requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
+SWARM requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
 
 Screen:
 
