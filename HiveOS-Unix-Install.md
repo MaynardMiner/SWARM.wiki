@@ -39,7 +39,7 @@ Installing Powershell:
 
 ``sudo rm -rf /tmp/powershell.tar.gz``
 
-***If you are using Ubuntu/Unix:***
+**If you are using Ubuntu/Unix:**
 
 Open ```swarm``` file. Edit arguments as necessary.
 
