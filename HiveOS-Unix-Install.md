@@ -39,8 +39,6 @@ Installing Powershell:
 
 ``sudo rm -rf /tmp/powershell.tar.gz``
 
-**Configure Miner**
-
 ***If you are using Ubuntu/Unix:***
 
 Open ```swarm``` file. Edit arguments as necessary.
