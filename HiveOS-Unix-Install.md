@@ -22,18 +22,18 @@ MM.Hash requires one further dependency (beyond dependencies required for backgr
 
 Installing Powershell:
 
-```wget https://github.com/PowerShell/PowerShell/releases/download/v6.1.0/powershell-6.1.0-linux-x64.tar.gz -O 
-/tmp/powershell.tar.gz```
+``wget https://github.com/PowerShell/PowerShell/releases/download/v6.1.0/powershell-6.1.0-linux-x64.tar.gz -O 
+/tmp/powershell.tar.gz``
 
-```sudo mkdir -p /opt/microsoft/powershell/6.1.0```
+``sudo mkdir -p /opt/microsoft/powershell/6.1.0``
 
-```sudo tar zxf /tmp/powershell.tar.gz -C /opt/microsoft/powershell/6.1.0```
+``sudo tar zxf /tmp/powershell.tar.gz -C /opt/microsoft/powershell/6.1.0``
 
-```sudo chmod +x /opt/microsoft/powershell/6.1.0/pwsh```
+``sudo chmod +x /opt/microsoft/powershell/6.1.0/pwsh``
 
-```sudo ln -s /opt/microsoft/powershell/6.1.0/pwsh /usr/bin/pwsh```
+``sudo ln -s /opt/microsoft/powershell/6.1.0/pwsh /usr/bin/pwsh``
 
-```sudo rm -rf /tmp/powershell.tar.gz```
+``sudo rm -rf /tmp/powershell.tar.gz``
 
 **Configure Miner**
 
