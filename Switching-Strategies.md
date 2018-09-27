@@ -35,4 +35,4 @@ Legacy Hybrid:
 
 These are probably the best combinations, depending on your ideal strategy.
 
-Each one has merits and flaws, and ultimately the bottom line is based on luck and price action, and whether or not is works favorably with your strategy.
+Each one has merits and flaws, and ultimately the bottom line is based on luck and price action, and whether or not the market is moving favorably with your strategy.
