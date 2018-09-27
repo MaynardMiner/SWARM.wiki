@@ -12,10 +12,8 @@ While get-custom [uri] -f works, I would be cautious in using it.
 
 4.) Go To Worker After A Minute.
 
-5.) Run Console Command ``get-screen miner``
+5.) Run Console Command ``screen -S agent -X quit && agent-screen``
 
-6.) Open Command, and verify miner has restarted. If not- Reboot Worker.
-
-7.) If miner has restarted, and this is important: Wait 5 minutes for miner to install/load new miners. Then reboot worker.
+6.) If command fails- After 5 minutes reboot miner. You MUST give time to let SWARM install and load miners.
 
 This is the safest and effective way to remote install miner. There may be other ways to do so, but this way works 100% of the time without errors.
