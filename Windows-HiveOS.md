@@ -20,6 +20,6 @@ Once you see this screen- Your miner is now ready for HiveOS integration.
 
 The worker should now be present on HiveOS's website, however the stats should be n/a at this point. That is because there is no flight sheet set on the website for the worker.
 
-At this point, you would now follow the instructions for HiveOS setup wiki, which includes building a custom miner flight sheet for SWARM.
+At this point, you would now follow the instructions for HiveOS Unix install wiki, which includes building a custom miner flight sheet for SWARM.
 
 Once you have successfully set and rocket launched the flight sheet- The stats should then begin to start to show on HiveOS.
