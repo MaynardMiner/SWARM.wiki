@@ -3,7 +3,9 @@ As of 1.6.2 SWARM windows version works with HiveOS to give you remote control o
 To do so, you must do the following:
 
 -Specify ``-HiveID`` which is work ID (can be found in settings of worker after creating one).
+
 -Specify ``-HivePassword`` which is same as above
+
 -Specify your preferred hive mirror with ``-HiveMirror``
 
 This will enable HiveOS stats to HiveOS website. At startup, you should see the following message:
