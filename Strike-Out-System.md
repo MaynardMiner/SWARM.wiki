@@ -3,7 +3,9 @@ SWARM has a unique system for bench marking.
 SWARM is capable of instituting "bans" on miners, barring them from certain pools for the following reasons:
 
  -no hashrate
+
  -poor connection
+
  -high rejections [based on ``-rejections`` argument]
 
 If SWARM detects any of the following, a "strike" is added against miner. The strike system works as thus:
