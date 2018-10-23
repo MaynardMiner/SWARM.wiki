@@ -10,7 +10,7 @@ SWARM is capable of instituting "bans" on miners, barring them from certain pool
 
 If SWARM detects any of the following, a "strike" is added against miner. The strike system works as thus:
 
--First strike:
+**First strike:**
 
  -Notification On Screen- Reason is supplied
 
@@ -18,7 +18,7 @@ If SWARM detects any of the following, a "strike" is added against miner. The st
 
  -If reason was for high rejections- a "rejections" txt is posted in timeout folder.
 
--Strike two:
+**Strike two:**
 
  -Notification On Screen- Reason is supplied.
 
@@ -37,7 +37,7 @@ If SWARM detects any of the following, a "strike" is added against miner. The st
 
  -SWARM will "skip" over that combination of pool/algorithm.
 
--Strike Three:
+**Strike Three:**
 
  -Notification On Screen- Reason is supplied.
 
