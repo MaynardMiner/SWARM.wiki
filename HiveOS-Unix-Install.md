@@ -22,6 +22,8 @@ https://github.com/MaynardMiner/SWARM/blob/master/Help%20Files/SWARM_help.txt
 
 **Setup Dependencies (Ubuntu/Unix)**
 
+BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES INSTALLING THE HIVEOS VERSION:
+
 SWARM requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
 
 Screen:
