@@ -60,6 +60,10 @@ To reset the strikes, simply institute a benchmark command:
 
 ``benchmark [algorithm]``
 
- This command can be done remotely.
+To reset all timeouts:
+
+``benchmark timeout``
+
+ These commands can be done remotely.
 
 ``-Timeout`` parameter will automatically reset all the current bans every [x] hours, where [x] is the integer specified. This will cause all miners that were banned/timed out to be benchmarked.
