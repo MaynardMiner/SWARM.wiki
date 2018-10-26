@@ -1,5 +1,7 @@
 SWARM will automatically calculate the cost of electricity for your rig, and factor that into the profit equation.
 
+Note: ``-WattOMeter``depends on the drivers being able to be queued for its information. Background miner, SWARM, and HiveOS all queue driver for its information often. This may cause to be too busy to respond. If this happens to certain algorithms- You may have to modify the power stat file ("Day") parameter. I am working on a remote command to set the stat with an easier method.
+
 ``-WattOMeter`` Yes will allow SWARM to automate the watt-calculation process per algorithm- However, watt calculations on the software side is not 100% accurate. Occasionally SWARM can fail during benchmarking queuing the drivers (as they are busy), and this can generate miscalculation. ``-WattOMeter`` is meant more for users who are interested in seeing the relative figures of cost of mining with SWARM, or to assist in building you own power profile. It can be turned off and on as necessary. ``-WattOMeter`` figures are based on $0.10/kw/day. Note: 1050ti's and other cards which do not have power draw information will default to 75 watts.
 
 Within the ``config`` folder- There is a folder called ``power``. Within that folder is a file called ``power.conf``. ``power.conf`` can be opened with notepad or wordpad, and allows you to build your own power profile for SWARM. Opening that file, and you will find a Json that contains the current power profile
