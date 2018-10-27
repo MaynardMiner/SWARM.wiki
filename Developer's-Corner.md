@@ -32,6 +32,8 @@ There are miners that require the following libraries to work:
 ``libc-ares2``
 ``libuv1``
 
+SWARM will compile CPU miners for optimal performance. See any cpuminer on the needed dependencies required for compiling them.
+
 On top of the normal libraries required for HiveOS.
 
 SWARM uses:
