@@ -17,7 +17,7 @@ Swarm requires Powershell 6.1.0 to run. To get the version of powershell I use i
 ``sudo rm -rf /tmp/powershell.tar.gz``
 
 
-SWARM will query GPU drivers for items like power, and what gpu's are available to mine. Doing this requires swarm to have access to:
+SWARM will query GPU drivers for items like power, and what gpu's are available to mine (to build stat arrays based on user arguments). Doing this requires swarm to have access to:
 
 ``rocm-smi``
 
