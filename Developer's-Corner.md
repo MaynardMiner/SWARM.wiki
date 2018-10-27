@@ -48,7 +48,7 @@ This is done, so that OS's can run SWARM from terminal. You can detach and attac
 
 SWARM has small mini bash scripts, which are placed in the /usr/bin directory. This is what allows users to run commands like ``stats`` and ``active``, no matter what directory they are in, and it will start the correct mini-script. To see the full list of commands that needs to be installed: One simply needs to view:
 
-``install.ps1``
+``.\install.ps1``
 
 Which is the Ubuntu script which shows everything needed to set SWARM up, including making the required symlinks needed for .\build\export folder, so they can be exported in when SWARM starts a new miner.
 
