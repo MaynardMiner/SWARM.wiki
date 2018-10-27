@@ -52,7 +52,7 @@ SWARM has small mini bash scripts, which are placed in the /usr/bin directory. T
 
 Which is the Ubuntu script which shows everything needed to set SWARM up, including making the required symlinks needed for .\build\export folder, so they can be exported in when SWARM starts a new miner.
 
-**running miners**
+**background miner launch**
 
 (Note: This is going to soon change, as I'm creating a new way to launch so users can remotely add their own prestart commands. Also, all the startup.sh files will be done with just one file.)
 
