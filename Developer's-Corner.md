@@ -50,7 +50,11 @@ SWARM has small mini bash scripts, which are placed in the /usr/bin directory. T
 
 ``.\install.ps1``
 
-Which is the Ubuntu script which shows everything needed to set SWARM up, including making the required symlinks needed for .\build\export folder, so they can be exported in when SWARM starts a new miner.
+Which is the Ubuntu script which shows everything needed to set SWARM up, including making the required symlinks needed for .\build\export folder, so they can be exported in when SWARM starts a new miner. Swarm handles the problem of adding needed libraries to run miners. The libraries currently in swarm can be found in:
+
+``.\build\export``
+
+And can be changed as necessary.
 
 **background miner launch**
 
