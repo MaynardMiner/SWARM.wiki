@@ -1,5 +1,8 @@
 SWARM is capable of working in any *nix OS. Here are the fine points to work in integration:
 
+**Free Space**
+Depending on how many miners/device groups users may specify, you may require up to 1GB of extra space to run SWARM.
+
 **Dependencies:**
 
 Swarm requires Powershell 6.1.0 to run. To get the version of powershell I use in HiveOS, I use the following:
