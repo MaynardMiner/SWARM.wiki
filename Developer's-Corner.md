@@ -66,7 +66,7 @@ And can be changed as necessary.
 
 ``.\build\bash\startupcpu.sh``
 
-Are the three bash launch scripts which are executed when a new miner starts. If you need to add/edit to load anything further prior to launching the miner- You would add it here. Some OS's may require further exports. I suggest following the same methodology, and adding a small delay with each start. This is because I have found that errors occur if you do not slow the process down, as it may skip over a screen command before miner starts.
+Are the three bash launch scripts which are executed when a new miner starts. If you need to add/edit to load anything further prior to launching the miner- You would add it here. Some OS's may require further exports. I suggest following the same methodology, and adding a small delay with each start. This is because I have found that errors occur if you do not slow the process down, as it may skip over a screen command before miner starts, especially with USB.
 
 **STATS**
 
