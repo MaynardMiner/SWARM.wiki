@@ -180,6 +180,12 @@ HSU=khs
 
 HSU is the type of hash that each GPU is displaying. If user is specifying multiple groups: Whatever group one is (AMD1,NVIDIA1) will be the HSU.
 
+If you require help parsing the stats- SWARM already does it for HiveOS, in a bash script format:
+
+``.\h-stats.sh``
+
+Is the bash script to parse the hivestats.sh file, and covert it to Json for HiveOS stats.
+
 Note: Some miners do not stat the temps/fans. In order to attain those stats- I run rocm-smi or nvidia-smi to query drivers directly. This may occasionally timeout, it is beyond my control as the driver is busy.
 
 **Debug**
