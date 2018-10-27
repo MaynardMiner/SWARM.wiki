@@ -88,7 +88,7 @@ The location of the file is:
 
 A sample output of the file:
 
-``GPU=3563.56
+GPU=3563.56
 
 GPU=1408.61
 
@@ -176,7 +176,7 @@ TEMP=59
 
 UPTIME=144
 
-HSU=khs``
+HSU=khs
 
 HSU is the type of hash that each GPU is displaying. If user is specifying multiple groups: Whatever group one is (AMD1,NVIDIA1) will be the HSU.
 
