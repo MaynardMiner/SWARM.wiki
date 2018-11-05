@@ -30,7 +30,7 @@ Hive OS
 
 You simple just add arguments to extra arguments box within in your custom miner wallet on HiveOS.farm OR add it to your SWARM.[version].conf file. This is example of basic setup:
 
--Timeout 1 -Benchmark 180 -Delay 1 -RigName1 SWARM -StatsInterval 1 -Currency USD -CoinExchange LTC -Interval 360 -Location US -Auto_Coin Yes -PoolName nlpool,blockmasters,starpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool -Proxy '' -Type NVIDIA1 -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -PasswordCurrency1 BTC -Donate .5
+-Timeout 1 -Benchmark 180 -Delay 1 -RigName1 SWARM -StatsInterval 1 -Currency USD -CoinExchange LTC -Interval 360 -Location US -PoolName nlpool,blockmasters,starpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool -Proxy '' -Type NVIDIA1 -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -PasswordCurrency1 BTC -Donate .5
 
 Launch is removed. HiveOS launches miner. You are just entering arguments.
 
