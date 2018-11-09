@@ -27,6 +27,8 @@ SWARM will query GPU drivers for items like power, and what gpu's are available 
 
 ``nvidia-smi``
 
+``wolfamdctrl``
+
 There are miners that require the following libraries to work:
 
 ``libc-ares2``
@@ -52,6 +54,8 @@ SWARM is meant to run in:
 
 This is done, so that OS's can run SWARM from terminal. You can detach and attach screens as necessary to switch between them. To view information.
 
+An important thing to note is SWARM creates its only launch scripts on demand, in order to add/remove background miner prestarts. This requires SWARM having the ability to use ``chmod +x`` to make the executable on demand, the same goes for miner executables. Some developers tend to forget permissions, and SWARM ``chmod +x`` all exectuables before launches to ensure they have access to do so. This may require SWARM having special permissions to do this.
+
 SWARM has small mini bash scripts, which are placed in the /usr/bin directory. This is what allows users to run commands like ``stats`` and ``active``, no matter what directory they are in, and it will start the correct mini-script. To see the full list of commands that needs to be installed: One simply needs to view:
 
 ``.\install.ps1``
@@ -64,15 +68,9 @@ And can be changed as necessary.
 
 **background miner launch**
 
-(Note: This is going to soon change, as I'm creating a new way to launch so users can remotely add their own prestart commands. Also, all the startup.sh files will be done with just one file.)
+``.\build\bash\startup.sh``
 
-``.\build\bash\startupamd.sh``
-
-``.\build\bash\startupnvidia.sh``
-
-``.\build\bash\startupcpu.sh``
-
-Are the three bash launch scripts which are executed when a new miner starts. If you need to add/edit to load anything further prior to launching the miner- You would add it here. Some OS's may require further exports. I suggest following the same methodology, and adding a small delay with each start. This is because I have found that errors occur if you do not slow the process down, as it may skip over a screen command before miner starts, especially with USB.
+Is the background script that is made on demand, and launches background miners. The great thing about this, is that since it is made on demand, users can add further commands to the script for each miner. These commands can be changed for each miner within the "prestart" section of the miner.json files located in ``.\config\miners`` folder. If your application of SWARM requires further addition to the launch of the background miners, you would simply add it to the 'prestart' section of the miner in question.
 
 **STATS**
 
@@ -206,4 +204,4 @@ SWARM creates its own transcript, as well a .log for each device group. It has i
 
 ``.\config``
 
-Everything except the arguments themselves (however this is in development right now) is formatted into .json. This allows you to pull said file remotely, and create commands to modify them remotely. I am working on right now integrating commands to do this via SWARM now.
+Most configuration details are changed/formatted into .json within the config folder. This allows you to pull said file remotely, and create commands to modify them remotely. ``-Update Yes`` works by copying the previous .json files over to the new version, allowing users to update without having to modify their settings/user configurations.
