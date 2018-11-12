@@ -205,3 +205,59 @@ SWARM creates its own transcript, as well a .log for each device group. It has i
 ``.\config``
 
 Most configuration details are changed/formatted into .json within the config folder. This allows you to pull said file remotely, and create commands to modify them remotely. ``-Update Yes`` works by copying the previous .json files over to the new version, allowing users to update without having to modify their settings/user configurations.
+
+**Lite Mode**
+
+If you would prefer to manage/control miners, SWARM can still be used!
+Swarm has a lite mode, which is specified when user inputs ``-Lite Yes``
+
+Lite mode launches an api server rather than miners. This server provides
+developers with the needed data required to profit switch in any OS.
+
+The server can be reached at ``http://localhost:4099/summary``
+
+The server will display each possible internal combination SWARM can calculate,
+and sorts it in application/json in the following manner:
+
+``[
+  {
+    "Power": 0.0,
+    "Pool_Estimate": 2.21445E-11,
+    "Type": "NVIDIA2",
+    "Miner": "TRex-2",
+    "Name": "x22i",
+    "Arguments": "-a x22i -o stratum+tcp://blockmasters.co:3223 --api-bind-telnet 0.0.0.0:4069 --api-bind-http 0.0.0.0:4072 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ",
+    "HashRates": null,
+    "Profits": null,
+    "Algo": "x22i",
+    "Fullname": "x22i",
+    "MinerPool": "blockmasters"
+  },
+  {
+    "Power": 0.0,
+    "Pool_Estimate": 1.135035E-10,
+    "Type": "NVIDIA2",
+    "Miner": "CryptoDredge-2",
+    "Name": "neoscrypt",
+    "Arguments": "-a neoscrypt -o stratum+tcp://neoscrypt.mine.ahashpool.com:4233 -b 0.0.0.0:4069 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ",
+    "HashRates": null,
+    "Profits": null,
+    "Algo": "neoscrypt",
+    "Fullname": "neoscrypt",
+    "MinerPool": "ahashpool"
+  }
+]``
+
+The manner in which it is sorted can be in two formats:
+  1.) If there are no hashrate benchmarks, then each combo is sorted
+      in a descending order by Platform Type First, then Pool Estimates.
+  2.) If there is a hashrate benchmark, the each combo is sorted in
+      a descending order by Platform Type First, then Profits (esimated).
+
+SWARM will still open its background agent, which is query the api off the
+port specified in arguments on a 10 second basis. This means you are able
+to launch your own miners in your own environment, and still use all the
+functions and features of SWARM.
+
+It is suggested that the api is called between 15-20 seconds, so that
+you are given time to make a switch.
