@@ -39,7 +39,9 @@ Will show you the mining screen of the miner that CPU is running.
 
 ```benchmark [algorithm]```
 
-Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again.
+Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again. This will also clear any/all bans on the algorithm. If you wish to clear all pool bans:
+
+``benchmark timeout`` will remove only pool bans, and keep hashrates that were not removed.
 
 ```get-oc``` 
 
