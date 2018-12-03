@@ -2,9 +2,7 @@ As of 1.6.2 SWARM windows version works with HiveOS to give you remote control o
 
 To do so, you must do the following:
 
--Specify ``-HiveID`` which is work ID (can be found in settings of worker after creating one).
-
--Specify ``-HivePassword`` which is same as above
+-Specify ``-Farm_Hash`` argument with your farm's farm hash.
 
 -Specify your preferred hive mirror with ``-HiveMirror``
 
@@ -18,8 +16,6 @@ After miner download the background miners- A new screen will appear. This scree
 
 Once you see this screen- Your miner is now ready for HiveOS integration.
 
-The worker should now be present on HiveOS's website, however the stats should be n/a at this point. That is because there is no flight sheet set on the website for the worker.
+Now you will set up a flight sheet for your worker and/or farm, specifying SWARM as the miner along with arguments you wish to use with SWARM. Then you will apply that flight sheet to your worker, like you would with any other HiveOS miner.
 
-At this point, you would now follow the instructions for HiveOS Unix install wiki, which includes building a custom miner flight sheet for SWARM.
-
-Once you have successfully set and rocket launched the flight sheet- The stats should then begin to start to show on HiveOS.
+SWARM will notice this change, and write arguments into a file known as "newarguments.json" in ".\config\parameters" folder. It will then restart and apply those arguments. This will be done whenever you modify/change flight sheet, or rocket launch flight sheet to SWARM.
