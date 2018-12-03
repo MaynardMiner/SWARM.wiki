@@ -27,7 +27,7 @@ SWARM will query GPU drivers for items like power, and what gpu's are available 
 
 ``nvidia-smi``
 
-``wolfamdctrl``
+``wolfamdctrl`` (also known as ohgodatool)
 
 ``lspci``
 
