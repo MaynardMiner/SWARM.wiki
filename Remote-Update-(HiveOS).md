@@ -6,7 +6,7 @@ While get-custom [uri] -f works, I would be cautious in using it.
 
 1.) Insert New Link Into Custom Wallet.
 
-2.) Update Arguments (if necessary).
+2.) Update Arguments (if necessary). Ensure ``-Update Yes`` is specified.
 
 3.) Save Wallet.
 
