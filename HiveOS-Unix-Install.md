@@ -20,7 +20,7 @@ SAMPLE SETUP:
 
 https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
-![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Second_Step.png)
+![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Second.png)
 
 **Setup Dependencies (Ubuntu/Unix)**
 
