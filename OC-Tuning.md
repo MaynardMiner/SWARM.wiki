@@ -1,4 +1,7 @@
-Notes On OC-Configuration: Leave "Cards": "" To not use OC tuning
+Notes On OC-Configuration: Leave "Cards": "" To not use OC tuning.
+
+AMD: OC works in linux version, but now Windows.
+NVIDIA: OC works in both versions.
 
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
