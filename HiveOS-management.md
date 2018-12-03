@@ -42,6 +42,8 @@ Will show you the mining screen of the miner that CPU is running.
 Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again. This will also clear any/all bans on the algorithm. If you wish to clear all pool bans:
 
 ``benchmark timeout`` will remove only pool bans, and keep hashrates that were not removed.
+``benchmark miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
+``benchmark all`` resets everything.
 
 ```get-oc``` 
 
