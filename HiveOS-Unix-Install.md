@@ -55,7 +55,7 @@ Install swarm commands:
 
 ```sudo ./install.sh```
 
-Note: Depending on flavor, you may have to open ./install.sh and modify commands as necessary to make it work.
+Note: Depending on flavor, you may have to open ./install.sh or install.ps1 and modify commands as necessary to make it work. For example, changing all instances from ``apt`` to ``yum`` for redhat.
 
 Launching Swarm:
 
