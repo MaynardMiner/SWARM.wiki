@@ -42,10 +42,6 @@ There are miners that require the following libraries to work:
 
 Libcurl is a complicated beast in linux. SWARM works best in an Ubuntu 16.04 image. Using other OS's may cause issues with SWARM miners and libcurl. To resolve this- You would add ``LD_PRELOAD=/path/to/libcurl`` to each prestart in each miner.json file located in ``".\config\miners\"`` folder.
 
-SWARM will compile CPU miners for optimal performance. See any cpuminer on the needed dependencies required for compiling them.
-
-On top of the normal libraries required for HiveOS.
-
 SWARM uses:
 
 ``wget``
