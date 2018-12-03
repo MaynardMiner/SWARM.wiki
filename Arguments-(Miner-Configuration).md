@@ -34,3 +34,14 @@ You simply just add arguments to extra arguments box within in your custom miner
 
 Launch is removed. HiveOS launches miner. You are just entering arguments.
 
+Note on additional arguments for AMD:
+
+-If you are experiencing issue with AMD:
+
+Use ``-AMDPlatform [0,1,2]`` and see if that corrects issues. I am working on fix to autodetect platform.
+Use ``-OnboardCard Yes`` if you are experiencing an issue in which one of the GPU's are not showing stats on HiveOS.
+
+-If you want to use nicehash, it requires doing to following
+
+1.) Add ``nicehash`` to ``-poolname``
+2.) And ``-Nicehash_Wallet1 [wallet]`` along with a BTC wallet or your nicehash account wallet. Use ``-Nicehash_Wallet2`` if you are using NVIDIA2``
