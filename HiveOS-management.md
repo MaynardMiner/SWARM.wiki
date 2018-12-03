@@ -76,6 +76,12 @@ Rules for updating miner:
 
 -Compression must be tar.gz
 
+``get``
+
+get is part of the new ``get add remove`` scheme of commands. To see what get can do, and how to use it, type:
+
+``get help``
+
 ***Local Commands***
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
