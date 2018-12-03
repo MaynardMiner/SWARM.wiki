@@ -60,3 +60,7 @@ Note: Depending on flavor, you may have to open ./install.sh and modify commands
 Launching Swarm:
 
 ```./swarm``` (not as ROOT)
+
+If you have issues running SWARM in UNIX- See Developer's Corner for explanations on how SWARM works, what it needs to do so, and other tips in getting it to run in your OS.
+
+Linux is a very diverse environment. I cannot guarantee it will work right off the bat. However, I guarantee almost no issues while using with Ubuntu 16.04.
