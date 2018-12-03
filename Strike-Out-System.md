@@ -30,8 +30,6 @@ If SWARM detects any of the following, a "strike" is added against miner. The st
 
   ``.\pool_block\pool_block.txt``
 
- -hashrate.txt of algorithm is deleted.
-
  -Notification during next and subsequent switches that miner is being blocked from the pool it was
   last mining on, along with the algo it was mining with.
 
