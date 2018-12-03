@@ -29,6 +29,10 @@ SWARM will query GPU drivers for items like power, and what gpu's are available 
 
 ``wolfamdctrl``
 
+``lspci``
+
+``lscpu``
+
 There are miners that require the following libraries to work:
 
 ``libc-ares2``
