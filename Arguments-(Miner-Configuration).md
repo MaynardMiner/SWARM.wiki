@@ -2,7 +2,7 @@
 
 Miner Arguments
 
-Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or MM.Hash.conf(HiveOS).
+Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box(HiveOS).
 
 You must first specify launching the program for UNIX and Windows versions:
 
