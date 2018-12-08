@@ -38,8 +38,7 @@ Note on additional arguments for AMD:
 
 -If you are experiencing issue with AMD:
 
-Use ``-AMDPlatform [0,1,2]`` and see if that corrects issues. I am working on fix to autodetect platform.
-Use ``-OnboardCard Yes`` if you are experiencing an issue in which one of the GPU's are not showing stats on HiveOS.
+Use ``-AMDPlatform [0,1,2]``in windows, and see if that corrects issues. I am working on fix to correct issue. HiveOS version automatically detects platform.
 
 -If you want to use nicehash, it requires doing to following
 
