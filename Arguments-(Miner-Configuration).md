@@ -24,6 +24,8 @@ https://github.com/MaynardMiner/SWARM/blob/master/help%20files/SWARM_help.txt
 
 You add the arguments, then close the "". Here is an example setup, which is the basic setup on Windows (BTC):
 
+**NOTE** All arguments in [] are meant to be selected by user. I am simply listing the common options that can be used.
+
 ``powershell -version 5.0 -noexit -executionpolicy bypass -windowstyle maximized -command "&.\swarm.ps1 -RigName1 Swarm -Location [US/Europe/Asia] -PoolName [blockmasters,starpool,nlpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [[AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i [-Wallet2 if using NVIDIA2] -Donate .5 -Farm_Hash xxxxxxxxxxxxxxxxxxxxxxx -HiveMirror https://api.hiveos.farm"``
 
 Hive OS
