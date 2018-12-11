@@ -1,8 +1,8 @@
 As of 1.6.2 SWARM windows version works with HiveOS to give you remote control over your windows miner.
 
-**SUPER IMPORTANT NOTE!! READ THIS**
+**SUPER IMPORTANT NOTE!! READ THIS:**
 
-Swarm is a STANDALONE miner. You DO NOT run with HiveOS window! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.
+**Swarm is a STANDALONE miner. You DO NOT run with HiveOS window! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.**
 
 To start SWARM and synchronize with HiveOS- You must do the following:
  
