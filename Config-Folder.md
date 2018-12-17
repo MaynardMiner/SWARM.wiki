@@ -118,3 +118,4 @@ The location of these small logs are within the miner file, located in the bin f
 
 This does not work for all miners, but it may help you see what default intensities, and
 difficulties the miner was running at, which is useful for helping you fine tune your miners.
+```
