@@ -105,3 +105,16 @@ In this example- if I aergo was detected to be the most profitable algorithm, z-
 **oc**
 
 Oc is for oc tuning. Consult the oc wiki for how to set the default oc, and active oc tuning. You would modify these parameters the same way as you would the default file. When the miner starts, and runs that algorithm- It will set the oc settings you specified here. If not, then it will set the default settings.
+
+```
+Protip:
+
+SWARM has a feature in which during benchmarking, it pulls the log file (if available), 
+and searches for any lines that contain the works difficulty or algorithm.
+
+If it find any, it saves a log of these lines.
+
+The location of these small logs are within the miner file, located in the bin folder.
+
+This does not work for all miners, but it may help you see what default intensities, and
+difficulties the miner was running at, which is useful for helping you fine tune your miners.
