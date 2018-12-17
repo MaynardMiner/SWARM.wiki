@@ -8,31 +8,58 @@ The folder labeled "config" contains all the possible user adjustable configurat
 
 ```
 ASIC
-This is the folder for setting up ASIC configurations, which is still in alpha stages of development. When it is completed, a separate wiki will be available to explain how to use SWARM to mine with ASIC miners.
+This is the folder for setting up ASIC configurations, which is still in alpha 
+stages of development. When it is completed, a separate wiki will be available 
+to explain how to use SWARM to mine with ASIC miners.
 ```
 ```
 miners
-The miners folder contains the configuration files for all miners within SWARM. How to modify them, and what each parameter means will be explained in detail later in this wiki.
+The miners folder contains the configuration files for all miners within SWARM. 
+How to modify them, and what each parameter means will be explained in detail 
+later in this wiki.
 ```
 ```
 naming
-Naming contains the configuration for pool naming. Most of the pools use the same name for algorithms, but if they change, the naming convention is different, or a new algorithm appears: This file determines what algorithms/naming conventions to search for across pools. Users can add or remove items as necessary.
+Naming contains the configuration for pool naming. Most of the pools use the 
+same name for algorithms, but if they change, the naming convention is different, 
+or a new algorithm appears: This file determines what algorithms/naming conventions 
+to search for across pools. Users can add or remove items as necessary.
 ```
 ```
 oc
-oc folder contains the default oc settings for SWARM, if you choose to use the oc tuning option that is built into SWARM. There is a sample .json which explains how to properly fill out form. By filling out this form- You enable SWARM to manage your oc settings. Leaving it blank, and SWARM will not manage your oc settings. Currently, NVIDIA works for both linux and windows versions. AMD only works within Linux version. There is another wiki available on oc settings.
+oc folder contains the default oc settings for SWARM, if you choose to use the 
+oc tuning option that is built into SWARM. There is a sample .json which explains 
+how to properly fill out form. By filling out this form- You enable SWARM to 
+manage your oc settings. Leaving it blank, and SWARM will not manage your oc 
+settings. Currently, NVIDIA works for both linux and windows versions. AMD 
+only works within Linux version. There is another wiki available on oc settings.
 ```
 ```
 parameters
-parameters are the recorded user arguments for SWARM. There can be up to three files located in this folder: 1.) arguments.json: It is written the first time user starts SWARM, and is modified by adding arguments to launch. 2.) default.json: It comes packaged in SWARM, and is used as a reference for writing other parameters.json. SWARM uses a parameters in this json, if it was not specified in your arguments. 3.) newarguments.json: This is allows SWARM to save windows user's flight sheets. This applies to only Windows, and is written whenever a user runs rocket launch/config through HiveOS. This file is written, so users do not have to modify the .bat file repeatedly to match their online flight sheet. Removing it, resets your parameters, and SWARM will default to the arguments in the .bat file.
+parameters are the recorded user arguments for SWARM. There can be up to three 
+files located in this folder: 1.) arguments.json: It is written the first time 
+user starts SWARM, and is modified by adding arguments to launch. 2.) default.json: 
+It comes packaged in SWARM, and is used as a reference for writing other 
+parameters.json. SWARM uses a parameters in this json, if it was not specified 
+in your arguments. 3.) newarguments.json: This is allows SWARM to save windows 
+user's flight sheets. This applies to only Windows, and is written whenever a 
+user runs rocket launch/config through HiveOS. This file is written, so users 
+do not have to modify the .bat file repeatedly to match their online flight 
+sheet. Removing it, resets your parameters, and SWARM will default to the 
+arguments in the .bat file.
 ```
 ```
 power
-power folder contains the .json that SWARM uses to record your watt ratings for each algorithm, if the user specified -WattOMeter Yes. Users can also manually modify this .json, including changing the Kw/Hr parameter. There is another wiki available on power settings.
+power folder contains the .json that SWARM uses to record your watt ratings for 
+each algorithm, if the user specified -WattOMeter Yes. Users can also manually 
+modify this .json, including changing the Kw/Hr parameter. There is another wiki 
+available on power settings.
 ```
 ```
 update
-This contains the path/url information for all miners in SWARM. When SWARM initiates a download/update- The information contained in these .jsons are used to gather miners online and build SWARM.
+This contains the path/url information for all miners in SWARM. When SWARM 
+initiates a download/update- The information contained in these .jsons are 
+used to gather miners online and build SWARM.
 ```
 
 Modifying miners:
