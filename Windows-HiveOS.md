@@ -20,7 +20,7 @@ This will enable HiveOS stats to HiveOS website. At startup, you should see the 
 
 If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker!
 
-After miner download the background miners- A new screen will appear. This screen is SWARM's background agent. This is the screen which will post relevant stat information, that will eventually be sent to HiveOS. This screen is what sends/receives information to/from HiveOS.
+After SWARM has downloaded the background miners and built itself- A new screen will appear. This screen is SWARM's background agent. This is the screen which will post relevant stat information, that will eventually be sent to HiveOS. This screen is what sends/receives information to/from HiveOS.
 
 Once you see this screen- Your miner is now ready for HiveOS integration.
 
