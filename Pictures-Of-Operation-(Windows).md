@@ -1,1 +1,1 @@
-![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Photo%1.png)
+![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Photo_1.png)
