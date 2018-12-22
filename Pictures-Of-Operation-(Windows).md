@@ -8,6 +8,9 @@ as shown here:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_2.png)
 
+Current versions allow you to gather information regarding your wallets across pools, including
+altwallets, as shown here:
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_3.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_4.png)
