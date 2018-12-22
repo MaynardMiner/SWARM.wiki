@@ -33,4 +33,6 @@ in system to avoid miners/pools that may give your rig issues:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_7.png)
 
+THIS IS SWARM!
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_8.png)
