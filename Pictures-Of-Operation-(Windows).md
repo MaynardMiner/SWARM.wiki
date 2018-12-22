@@ -13,6 +13,9 @@ altwallets, as shown here:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_3.png)
 
+Behind the scenes: SWARM is gathering statistical information regarding your mining performance,
+and all data regarding your GPU's. This information is sent to HiveOS.
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_4.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_5.png)
