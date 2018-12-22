@@ -23,6 +23,9 @@ called remotely at any time through the HiveOS website
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_5.png)
 
+SWARM allows you to view the statistics of your GPU's, along with setting/controlling their
+oc settings via HiveOS's website's clean interface:
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_6.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_7.png)
