@@ -28,6 +28,9 @@ oc settings via HiveOS's website's clean interface:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_6.png)
 
+Swarm records various mining statistics, including software wattage calculations. There is a built
+in system to avoid miners/pools that may give your rig issues:
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_7.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_8.png)
