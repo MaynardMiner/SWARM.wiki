@@ -3,6 +3,9 @@ as shown here:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_1.png)
 
+You can gather the stats of your worker, and critical information in and easy to read format,
+as shown here:
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_2.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_3.png)
