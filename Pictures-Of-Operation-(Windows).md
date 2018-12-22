@@ -18,6 +18,9 @@ and all data regarding your GPU's. This information is sent to HiveOS.
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_4.png)
 
+SWARM runs the latest miners, and while doing so- Records their output, allowing it to be
+called remotely at any time through the HiveOS website
+
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_5.png)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/photo_6.png)
