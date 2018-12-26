@@ -24,9 +24,20 @@ Conversely, if the market was to turn upward- SWARM, and other auto-exchange min
 Generally there are three which reasons in which one could experience a soft crash:
 
 ```
-1.) Not enough memory- Most miners are starting to reach above 4gb in RAM in unix. You may need to enable a SWAP file in order to use. Windows users should increase their system paging file to the largest size they possibly can.
-2.) Hardware issues- SWARM, in a very intense manner, switches miners often, and does so quite intensely. If you are often experiencing crashes, and didn't do so previously- This doesn't mean SWARM is failing. It could be a result of increased power use, or increase bandwidth on your PCI bridge that is causing the issue. There may be a possibility that your rig as it is setup, may not be able to mine that that particular algorithm, or use that particular miner. You should first begin the process of troubleshooting potential hardware conflicts.
-3.) New technology issues- SWARM is always attempting to use bleeding edge miners and technology. These developers work hard to support all hardware, but there may be the possibility that your hardware may have conflicts, or there is simply a bug with the software.
+1.) Not enough memory- Most miners are starting to reach above 4gb in RAM in unix. 
+You may need to enable a SWAP file in order to use. Windows users should increase 
+their system paging file to the largest size they possibly can.
+2.) Hardware issues- SWARM, in a very intense manner, switches miners often, and 
+does so quite intensely. If you are often experiencing crashes, and didn't do so 
+previously- This doesn't mean SWARM is failing. It could be a result of increased 
+power use, or increase bandwidth on your PCI bridge that is causing the issue. 
+There may be a possibility that your rig as it is setup, may not be able to mine 
+that that particular algorithm, or use that particular miner. You should first 
+begin the process of troubleshooting potential hardware conflicts.
+3.) New technology issues- SWARM is always attempting to use bleeding edge miners 
+and technology. These developers work hard to support all hardware, but there may 
+be the possibility that your hardware may have conflicts, or there is simply a bug 
+with the software.
 ```
 
 Lastly, you should always confirm there is no extra spaces or errors in SWARM's arguments!
