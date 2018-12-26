@@ -18,3 +18,15 @@ Lastly- Since NVIDIA can divided into multiple device groups: You have to set th
 Swarm gathers profit data from pool websites, which they in turn gather stats from the markets they use. All of these stats are speculative in nature. SWARM is an auto-exchange miner, exchanging coins into another is the most important aspect of the process. Once a coin is discovered, it will take time for it to "mature", and confirm the transaction to the pool. This process can take time to do. During that time, the market value may have gone up or down depending on market forces. As of the past few months in which this FAQ was written, the market has been on a volatile downturn, forcing exchange profits down, as the market capital for all coins shrink.
 
 Conversely, if the market was to turn upward- SWARM, and other auto-exchange miners would be the first to benefit, due to the fact that your coins would be exchanged higher in value than what was estimated. It is important however to emphasize that the profitability of SWARM, is dependent on the decentralized marketplace, and if you see lower returns- It may be an indication to consider buying during the "dip" rather than mining during so.
+
+**Miners are freezing/SWARM is freezing. What can I do?**
+
+Generally there are three which reasons in which one could experience a soft crash:
+
+```
+1.) Not enough memory- Most miners are starting to reach above 4gb in RAM in unix. You may need to enable a SWAP file in order to use. Windows users should increase their system paging file to the largest size they possibly can.
+2.) Hardware issues- SWARM, in a very intense manner, switches miners often, and does so quite intensely. If you are often experiencing crashes, and didn't do so previously- This doesn't mean SWARM is failing. It could be a result of increased power use, or increase bandwidth on your PCI bridge that is causing the issue. There may be a possibility that your rig as it is setup, may not be able to mine that that particular algorithm, or use that particular miner. You should first begin the process of troubleshooting potential hardware conflicts.
+3.) New technology issues- SWARM is always attempting to use bleeding edge miners and technology. These developers work hard to support all hardware, but there may be the possibility that your hardware may have conflicts, or there is simply a bug with the software.
+```
+
+Lastly, you should always confirm there is no extra spaces or errors in SWARM's arguments!
