@@ -74,7 +74,7 @@ Rules for updating miner:
 
 -folder must match basename leaf of uri, in the above example: z-enemy-Linux9-1 (CASE SENSITIVE!)
 
--Compression must be tar.gz
+-Compression must be tar.gz for linux, or .zip in windows.
 
 ``get``
 
