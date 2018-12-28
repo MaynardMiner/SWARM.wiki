@@ -23,3 +23,9 @@ It is simplistic in nature, but took time to code. The rules for the developer f
 8.) The interval period is changed to 288 seconds temporarily when it switches to donation mode. It will restore to normal interval afterwards.
 
 9.) If you have questions or concerns- The developer wallet is printed on the loading screen. You are welcome to open that wallet on any pool to see that you are not being cheated (and I am obviously doing a lot of work for not as much as you think).
+
+Lastly, why is the developer fee 'high'?
+
+SWARM is constantly being developed, and is one of the few mining software for profit switching that works successfully with all OS's when setup correctly. The code base is much larger than most other miner software, and includes self-written applications that work directly with GPU api libraries.
+
+This software is fairly advanced, and well calculated. And it is the interest of SWARM to raise funds to continue to expand development.
