@@ -17,15 +17,15 @@ SWARM has some integrated commands, that allows you to manage and view statics a
 
 These are commands that can be done through the ```run command``` feature on HiveOS, meaning they can be performed remotely:
 
-```active```
+```active``` or ```get active```
 
 This command gives you a list of running and previously ran miners. It also notifies you of recent miners that have failed. It is useful for viewing arguments of these said miners to help the user troubleshoot issues. It also give you an idea of the amount of run time each miner has had.
 
-```stats```
+```stats``` or ```get stats``` or ```get stats lite```
 
-This command is give you a list of stats for your selected algorithms, along with their profitability. By defining the ```-CoinExchange``` <a href="https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)">argument</a>, it will allow you to see the profitability with a coin of your own choosing. These stats are captured when the database is loaded- It is not real time. These stats are based on the api of the pools you have specified, and I cannot guarantee their complete accuracy, as most pools are not accurate due to exchange times/block reward times/wallet issues which are beyond the scope of MM.Hash.
+This command is give you a list of stats for your selected algorithms, along with their profitability. By defining the ```-CoinExchange``` <a href="https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)">argument</a>, it will allow you to see the profitability with a coin of your own choosing. These stats are captured when the database is loaded- It is not real time. These stats are based on the api of the pools you have specified, and I cannot guarantee their complete accuracy, as most pools are not accurate due to exchange times/block reward times/wallet issues which are beyond the scope of SWARM. ```get stats lite``` compresses the data, making it a little easier to read on HiveOS mobile website app. 
 
-```get-screen [type]```
+``get-screen [type]```
 
 This command will let you view remotely/locally the last 100 lines from the background miner log. For example:
 
