@@ -47,7 +47,7 @@ Launching this command will reset the benchmark for the algorithm specified, whi
 
 ```get-oc``` 
 
-Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for NVIDIA GPU's.
+Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for Algorithm Tuning.
 
 ```clear_profits```
 
