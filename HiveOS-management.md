@@ -82,6 +82,24 @@ get is part of the new ``get add remove`` scheme of commands. To see what get ca
 
 ``get help``
 
+Note: Not all ``get`` commands are finished. If you wish one expedited, contact developer.
+
+``ps``
+
+``ps`` is a powerful command for windows, that allows the user to run their own cmd/powershell command
+through HiveOS. ``ps`` allows you to create your own commands, or get information regarding your rig remotely.
+To use ``ps``
+
+``ps [command]``
+
+``ps get-process``
+
+This will allow you to run the get-process cmdlet from powershell, returning a list of processes.
+
+Note: Only commands that close and return output are allowed. If you run an executable, SWARM will wait until
+the exectuable finishes before continuing forward. This will take your worker offline. However you can still
+start a process, like say turn on your VNC software, by using the cmd.exe action ``ps start /c [path/to/exe]``.
+
 ***Local Commands***
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
