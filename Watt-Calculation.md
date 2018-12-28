@@ -1,4 +1,4 @@
-SWARM will automatically calculate the cost of electricity for your rig, and factor that into the profit equation.
+SWARM will automatically calculate the cost of electricity for your gpu's, and factor that into the profit equation. This does not factor in cpu use, and other items- Just GPU's at the moment.
 
 Note: ``-WattOMeter``depends on the drivers being able to be queued for its information. Background miner, SWARM, and HiveOS all queue driver for its information often. This may cause driver to be too busy to respond (You are using it to mine after all). If this happens to certain algorithms- You may have to modify the power stat file ("Day") parameter. I am working on a remote command to set the stat with an easier method.
 
