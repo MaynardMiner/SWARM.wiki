@@ -1,4 +1,4 @@
-**How do I add an algorithm to SWARM?**
+**How do I add/remove an algorithm to SWARM?**
 
 The config folder is the "brain" of SWARM. To modify settings of SWARM, you want to modify those files (everyone except parameters- They are set with your arguments).
 
