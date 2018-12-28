@@ -34,9 +34,7 @@ Finally,
 
 The remaining items are the algorithm profiles. If you choose to fill out the algorithm profile: 
 
-1.) It is recommended to fill out the default profile.
-
-2.) The more algorithms you fill out, the more accurate your calculations will be.
+2.) The more algorithms you fill out yourself, the more accurate your calculations will be.
 
 3.) You can run ``-WattOMeter`` Yes to attain your rig's power benchmarks for algorithms you may not know the watts for.
 
