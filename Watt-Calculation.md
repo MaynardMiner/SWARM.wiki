@@ -6,15 +6,18 @@ Note: ``-WattOMeter``depends on the drivers being able to be queued for its info
 
 Within the ``config`` folder- There is a folder called ``power``. Within that folder is a file called ``power.conf``. ``power.conf`` can be opened with notepad or wordpad, and allows you to build your own power profile for SWARM. Opening that file, and you will find a Json that contains the current power profile
 
-  ``{
+```
+  {
     "KWh": {
       "KWh": "0.1"
     }
-  },``
+  },
+```
 
 The first item defines your KWH hour, and should be based on your ``-Currency`` argument (default is USD).
 
-  ``{
+ ```
+    {
     "default": {
       "NVIDIA1_Watts": "1200",
       "NVIDIA2_Watts": "",
@@ -22,7 +25,8 @@ The first item defines your KWH hour, and should be based on your ``-Currency`` 
       "AMD1_Watts": "",
       "CPU_Watts": "75"
     }
-  },``
+  },
+```
 
 The next item is the default settings. If you do not have a power profile for the current algorithm, SWARM will defer to the default profile. Obviously, if you are dividing your rig, using the multi-platform setup: Use must fill out the watts used for each platform.
 
