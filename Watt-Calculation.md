@@ -25,7 +25,6 @@ The first item defines your KWH hour, and should be based on your ``-Currency`` 
       "AMD1_Watts": "",
       "CPU_Watts": "75"
     }
-  },
 ```
 
 The next item is the default settings. If you do not have a power profile for the current algorithm, SWARM will defer to the default profile. Obviously, if you are dividing your rig, using the multi-platform setup: Use must fill out the watts used for each platform.
