@@ -33,8 +33,8 @@ Finally,
 
 The remaining items are the algorithm profiles. If you choose to fill out the algorithm profile: 
 
-2.) The more algorithms you fill out yourself, the more accurate your calculations will be.
+1.) The more algorithms you fill out yourself, the more accurate your calculations will be.
 
-3.) You can run ``-WattOMeter`` Yes to attain your rig's power benchmarks for algorithms you may not know the watts for.
+2.) You can run ``-WattOMeter`` Yes to attain your rig's power benchmarks for algorithms you may not know the watts for.
 
-4.) If you choose ``-WattOMeter`` Yes, power.conf default and algorithm settings will be ignored. However, the KWH will not- and can be changed.
+3.) Without default power figures- SWARM will assume watts to be 0. So likely the profit return will be higher than other algorithms. It's good to have a default if you are leaving ``-WattOMeter Yes``. It is advised the best method of using ``-WattOMeter`` is to run during benchmarks, then set to ``No`` to lock values in.
