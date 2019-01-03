@@ -43,3 +43,11 @@ with the software.
 ```
 
 Lastly, you should always confirm there is no extra spaces or errors in SWARM's arguments!
+
+**Help! Something is failing on all my rigs in SWARM! I can't possibly modify them all...How do I fix this?**
+
+SWARM was built upon the HiveOS framework, which is meant for rapid deployment and changes across the
+entire farm through its flight sheet management system. You can take advantage of this, by modifying only
+1 SWARM application, creating your own download link, and then apply that link your flight sheet. This
+allows you to make changes quickly and effectively. One of the main reasons HiveOS is used, is for this
+reason.
