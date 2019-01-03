@@ -39,7 +39,10 @@ begin the process of troubleshooting potential hardware conflicts.
 3.) New technology issues- SWARM is always attempting to use bleeding edge miners 
 and technology. These developers work hard to support all hardware, but there may 
 be the possibility that your hardware may have conflicts, or there is simply a bug 
-with the software.
+with the software. This is much more prevalent on the amd side. You may have to perform
+additional fine tuning with each miner in order to achieve better performance. SWARM
+runs every miner on generic settings, and in some cases, depending on your GPU- Generic
+settings may simply not work.
 ```
 
 Lastly, you should always confirm there is no extra spaces or errors in SWARM's arguments!
