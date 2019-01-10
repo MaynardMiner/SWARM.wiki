@@ -20,7 +20,7 @@ No launch necessary. HiveOS launched program for you.
 
 The next step is adding your arguments. A full list of arguments is here:
 
-https://github.com/MaynardMiner/SWARM/blob/master/help%20files/SWARM_help.txt
+https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
 You add the arguments, then close the "". Here is an example setup, which is the basic setup on Windows (BTC):
 
