@@ -60,3 +60,7 @@ reason.
 You likely have 4gb cards. You can optimize to run it better with the following (user submitted):
 
 ``--opencl-platform AMD --opencl-devices 0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7 --opencl-launch 504x8,504x8,504x8,504x8,896x8,896x8,504x8,504x8,504x8,504x8,896x8,896x8,896x8,896x8,896x8,896x8 --opencl-strided-index 2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2 --opencl-mem-chunk 2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2 --opencl-unroll 8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8``
+
+**There is a clear bug in SWARM, what can I do to fix it?**
+
+Swarm is open sourced- And I try to continuously update repository as bugs are found, and release when I am fully completed. You can check the current ``change.log`` file in repository to see if a fix has been committed to codebase, and hasn't been implemented. Just bare in mind that active repository is constantly under maintenance, and may not be fully completed. You can post in the Issues section to make me aware of any bugs you may find, and I will research asap.
