@@ -40,7 +40,7 @@ Note on additional arguments for AMD:
 
 -If you are experiencing issue with AMD:
 
-Use ``-AMDPlatform [0,1,2]``in windows, and see if that corrects issues. I am working on fix to correct issue. HiveOS version automatically detects platform.
+Use ``-CLPlatform [0,1,2]``in windows, and see if that corrects issues. I am working on fix to correct issue. HiveOS version automatically detects platform.
 
 -If you want to use nicehash, it requires doing to following
 
