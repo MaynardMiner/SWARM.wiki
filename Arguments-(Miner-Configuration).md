@@ -40,9 +40,4 @@ Note on additional arguments for AMD:
 
 -If you are experiencing issue with AMD:
 
-Use ``-CLPlatform [0,1,2]``in windows, and see if that corrects issues. I am working on fix to correct issue. HiveOS version automatically detects platform.
-
--If you want to use nicehash, it requires doing to following
-
-1.) Add ``nicehash`` to ``-poolname``
-2.) And ``-Nicehash_Wallet1 [wallet]`` along with a BTC wallet or your nicehash account wallet. Use ``-Nicehash_Wallet2`` if you are using NVIDIA2``
+Use ``-CLPlatform [0,1,2]``, and that may help. The issue may be that SWARM is incorrectly detecting CLplatform. However, I have had no recent reports of it doing so.
