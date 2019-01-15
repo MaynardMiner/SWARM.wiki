@@ -54,3 +54,9 @@ entire farm through its flight sheet management system. You can take advantage o
 1 SWARM application, creating your own download link, and then apply that link your flight sheet. This
 allows you to make changes quickly and effectively. One of the main reasons HiveOS is used, is for this
 reason.
+
+**My AMD miners are restarting while running cnheavy. What do I do?**
+
+You likely have 4gb cards. You can optimize to run it better with the following (user submitted):
+
+``--opencl-platform AMD --opencl-devices 0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7 --opencl-launch 504x8,504x8,504x8,504x8,896x8,896x8,504x8,504x8,504x8,504x8,896x8,896x8,896x8,896x8,896x8,896x8 --opencl-strided-index 2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2 --opencl-mem-chunk 2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2 --opencl-unroll 8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8``
