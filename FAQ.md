@@ -55,7 +55,7 @@ entire farm through its flight sheet management system. You can take advantage o
 allows you to make changes quickly and effectively. One of the main reasons HiveOS is used, is for this
 reason.
 
-**My AMD miners are restarting while running cnheavy. What do I do?**
+**My AMD miners are restarting while running cnheavy XMR-STAK. What do I do?**
 
 You likely have 4gb cards. You can optimize to run it better with the following (user submitted):
 
