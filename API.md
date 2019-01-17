@@ -6,6 +6,7 @@ https://localhost:4099
 **Global security**
 if -APIPassword argument is set, then new endpoint becomes: https://localhost:4099/[password]/
 
+
 ```
 GET /summary
 
