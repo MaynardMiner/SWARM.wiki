@@ -4,7 +4,7 @@
 https://localhost:4099
 
 **Global security**
-Currently None, as it is done locally. This will change when remote API is implemented.
+if -APIPassword argument is set, then new endpoint becomes: https://localhost:4099/[password]/
 
 ```
 GET /summary
