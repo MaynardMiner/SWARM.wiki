@@ -210,6 +210,10 @@ SWARM creates its own transcript, as well a .log for each device group. It has i
 
 Most configuration details are changed/formatted into .json within the config folder. This allows you to pull said file remotely, and create commands to modify them remotely. ``-Update Yes`` works by copying the previous .json files over to the new version, allowing users to update without having to modify their settings/user configurations.
 
+**API Stats**
+
+As of 1.8.7 ``http://localhost:4099/getats`` will produce the current stats of the miner's SWARM is using. This is easier than attempting to gather the miner stats yourself. See API section of Wiki for more details.
+
 **Lite Mode**
 
 If you would prefer to manage/control miners, SWARM can still be used!
