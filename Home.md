@@ -3,4 +3,4 @@
 **Table Of Contents**
 
 Section 1: Setup-
-* [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-Unix-Install)
+   * [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-Unix-Install)
