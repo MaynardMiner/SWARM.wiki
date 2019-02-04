@@ -53,6 +53,10 @@ Launching this commands allows you to get the current NVIDIA oc settings for the
 
 This setting will clear all historical pool profit stats for miner. It does not clear benchmarks, only pool historical data.
 
+```clear_watts```
+
+This setting will reset the watt/day, and restore it to default/original. This is only applicable if ```-WattOMeter Yes``` was specified.
+
 ```version```
 ```[ Commands: query update ]```
 
