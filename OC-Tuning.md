@@ -136,7 +136,7 @@ FOR WINDOWS (as of 1.9.4):
 
    "mdpm" of 950 will specify a mem voltage of 950 in Windows
    "dpm" of 900 will specify a core voltage of 900 in Windows.
-            You muse specify dpm and mdpm in windows!
+            You must specify dpm and mdpm in windows!
 
 -For windows: Setting V is setting power target. The scheme to do so is as followed:
      
