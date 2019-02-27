@@ -15,15 +15,15 @@
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
 
 3. Section 3: Updating- 
-  * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
+   * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
 
 4. Additional Information-
-  * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
-  * [Whalesburg Custom Pool](https://github.com/MaynardMiner/SWARM/wiki/Whalesburg-Pool)
-  * [FAQ](https://github.com/MaynardMiner/SWARM/wiki/FAQ)
-  * [Photos of Use](https://github.com/MaynardMiner/SWARM/wiki/Pictures-Of-Operation-(Windows))
+   * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
+   * [Whalesburg Custom Pool](https://github.com/MaynardMiner/SWARM/wiki/Whalesburg-Pool)
+   * [FAQ](https://github.com/MaynardMiner/SWARM/wiki/FAQ)
+   * [Photos of Use](https://github.com/MaynardMiner/SWARM/wiki/Pictures-Of-Operation-(Windows))
 
 5. Developing-
-  * [API](https://github.com/MaynardMiner/SWARM/wiki/API)
-  * [Developer's Corner](https://github.com/MaynardMiner/SWARM/wiki/Developer's-Corner)
-  * [Developing Fee](https://github.com/MaynardMiner/SWARM/wiki/Developer-Fee)
+   * [API](https://github.com/MaynardMiner/SWARM/wiki/API)
+   * [Developer's Corner](https://github.com/MaynardMiner/SWARM/wiki/Developer's-Corner)
+   * [Developing Fee](https://github.com/MaynardMiner/SWARM/wiki/Developer-Fee)
