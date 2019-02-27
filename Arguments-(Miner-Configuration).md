@@ -8,7 +8,7 @@ You must first specify launching the program for UNIX and Windows versions:
 
 UNIX:
 
-#!/bin/bash pwsh -command "&.\swarm.ps1
+#!/bin/bash sudo pwsh -command "&.\swarm.ps1
 
 Windows:
 
