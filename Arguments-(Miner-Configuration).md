@@ -2,17 +2,7 @@
 
 Miner Arguments
 
-Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box(HiveOS).
-
-You must first specify launching the program for UNIX and Windows versions:
-
-UNIX:
-
-#!/bin/bash sudo pwsh -command "&.\swarm.ps1
-
-Windows:
-
-powershell -version 5.0 -noexit -executionpolicy bypass -windowstyle maximized -command "&.\swarm.ps1
+Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box (HiveOS).
 
 HIVEOS:
 
