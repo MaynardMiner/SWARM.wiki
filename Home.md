@@ -15,7 +15,7 @@
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
 
 3. Section 3: Updating- 
-  * [Remote Updating])https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
+  * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
 
 4. Additional Information-
   * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
