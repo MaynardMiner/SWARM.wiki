@@ -5,3 +5,25 @@
 1. Section 1: Setup-
    * [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-Unix-Install)
    * [Windows Setup](https://github.com/MaynardMiner/SWARM/wiki/Windows-HiveOS)
+   * [Configuration](https://github.com/MaynardMiner/SWARM/wiki/Config-Folder)
+   * [Batch File/Bash/HiveOS Arguments](https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration))
+
+2. Section 2: Management-
+   * [Hive-OS](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-management)
+   * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
+   * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
+   * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
+
+3. Section 3: Updating- 
+  * [Remote Updating])https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
+
+4. Additional Information-
+  * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
+  * [Whalesburg Custom Pool](https://github.com/MaynardMiner/SWARM/wiki/Whalesburg-Pool)
+  * [FAQ](https://github.com/MaynardMiner/SWARM/wiki/FAQ)
+  * [Photos of Use](https://github.com/MaynardMiner/SWARM/wiki/Pictures-Of-Operation-(Windows))
+
+5. Developing-
+  * [API](https://github.com/MaynardMiner/SWARM/wiki/API)
+  * [Developer's Corner](https://github.com/MaynardMiner/SWARM/wiki/Developer's-Corner)
+  * [Developing Fee](https://github.com/MaynardMiner/SWARM/wiki/Developer-Fee)
