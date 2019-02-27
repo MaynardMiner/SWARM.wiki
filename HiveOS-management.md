@@ -23,7 +23,7 @@ This command gives you a list of running and previously ran miners. It also noti
 
 ```stats``` or ```get stats``` or ```get stats lite```
 
-This command is give you a list of stats for your selected algorithms, along with their profitability. By defining the ```-CoinExchange``` <a href="https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)">argument</a>, it will allow you to see the profitability with a coin of your own choosing. These stats are captured when the database is loaded- It is not real time. These stats are based on the api of the pools you have specified, and I cannot guarantee their complete accuracy, as most pools are not accurate due to exchange times/block reward times/wallet issues which are beyond the scope of SWARM. ```get stats lite``` compresses the data, making it a little easier to read on HiveOS mobile website app. 
+This command is give you a list of stats for your selected algorithms, along with their profitability. By defining the ```-CoinExchange``` <a href="https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)">argument</a>, it will allow you to see the profitability with a coin of your own choosing. These stats are captured when the database is loaded- It is not real time. These stats are based on the api of the pools you have specified, and I cannot guarantee their complete accuracy, as most pools are not accurate due to exchange times/block reward times/wallet issues which are beyond the scope of SWARM. ```get stats lite``` compresses the data, making it a little easier to read on HiveOS mobile website app. As of 2.0.1- If you add a number to ``get stats`` or ``get stats lite``, it will show only the top number of miners. So ``get stats 5`` will show you the top 5 best miners.
 
 ```get-screen [type]```
 
@@ -85,6 +85,12 @@ Rules for updating miner:
 get is part of the new ``get add remove`` scheme of commands. To see what get can do, and how to use it, type:
 
 ``get help``
+
+Some useful commands to list here:
+``get screen``
+``get benchmarks``
+``get stats``
+``get active``
 
 Note: Not all ``get`` commands are finished. If you wish one expedited, contact developer.
 
