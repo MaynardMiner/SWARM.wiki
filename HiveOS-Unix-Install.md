@@ -59,8 +59,8 @@ Note: Depending on flavor, you may have to open ``install.sh`` or ``install.ps1`
 
 Launching Swarm:
 
-```./swarm``` (not as ROOT)
+```./swarm``` (Ideally As ROOT)
 
 If you have issues running SWARM in UNIX- See Developer's Corner for explanations on how SWARM works, what it needs to do so, and other tips in getting it to run in your OS.
 
-Linux is a very diverse environment. I cannot guarantee it will work right off the bat. However, I guarantee almost no issues while using with Ubuntu 16.04.
+Linux is a very diverse environment. I cannot guarantee it will work right off the bat. However, I guarantee almost no issues while using with Ubuntu 16.04, and Ubuntu 18.04...But I cannot guarantee all miners will work.
