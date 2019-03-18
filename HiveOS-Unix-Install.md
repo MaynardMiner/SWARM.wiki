@@ -16,7 +16,7 @@ FULL ARGUMENT LIST:
 
 https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
-SAMPLE SETUP:
+SAMPLE SETUP Of ARGUMENTS:
 
 https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
