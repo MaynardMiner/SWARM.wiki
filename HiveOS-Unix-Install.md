@@ -2,7 +2,7 @@
 
 Simple Install Instructions (HIVEOS):
 
-Important note: SWARM can do most recent nvidia drivers if ``-Cuda 10`` is specified. This will cause SWARM to download cuda 10 compiled miners instead of 9.2.
+Important note: SWARM can do older drivers if ``-Cuda 9.2`` is specified, but the miners out now that support it are limited.
 
 This is an example of how to remote install/update miner. It is the fastest way to get going. Simply enter tar.gz file name from latest release. Then insert link for tar.gz. Next in wallet/worker templates enter 'blah'. Lastly, your setup arguments go in the last box, labeled extra config arguments. After that, you are are good to go! See wiki on proper argument use. Here is a photo of setup:
 
