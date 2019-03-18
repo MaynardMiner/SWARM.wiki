@@ -16,12 +16,22 @@ From there you should see this window. Pool and URL are setup with arguments. Ho
 
 https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
-**SAMPLE SETUP Of ARGUMENTS:**
+**SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING:**
 
 ```
 Items inside of [brackets] are meant to be selected by user.
 
--RigName1 SWARM -Location [US/Europe/Asia] -PoolName [nlpool,blockmasters,starpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [[AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your Wallet] -Donate .5
+-RigName1 SWARM -Location [US/Europe/Asia] -PoolName [nlpool,blockmasters,starpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [[AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
+```
+
+**SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING:**
+
+```
+SWARM has the ability to mine a single algorithm or coin, if supported on the pool you selected.
+It will go through all stored miners capable of mining your choice, and then select the best one.
+Below is a sample for x16 / RVN
+
+-RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r -Coin RVN -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5
 ```
 
 further details on argument setup is here:
