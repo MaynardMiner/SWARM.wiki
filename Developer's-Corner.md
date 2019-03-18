@@ -33,14 +33,16 @@ SWARM will query GPU drivers for items like power, and what gpu's are available 
 
 ``lscpu``
 
+``start-stop-daemon``
+
 There are miners that require the following libraries to work:
 
 ``libc-ares2``
 ``libuv1``
 
-**libcurl**
+**libcurl / OpenSSL**
 
-Libcurl is a complicated beast in linux. SWARM works best in an Ubuntu 16.04 image. Using other OS's may cause issues with SWARM miners and libcurl. To resolve this- You would add ``LD_PRELOAD=/path/to/libcurl`` to each prestart in each miner.json file located in ``".\config\miners\"`` folder.
+OPenSSL is a complicated beast in linux. SWARM works best in an Ubuntu 16.04 image. Using other OS's may cause issues with SWARM miners and libcurl library. To resolve this- You would add ``LD_PRELOAD=/path/to/libcurl`` to each prestart in each miner.json file located in ``".\config\miners\"`` folder.
 
 SWARM uses:
 
