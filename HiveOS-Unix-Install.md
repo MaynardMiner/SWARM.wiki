@@ -18,6 +18,11 @@ https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
 SAMPLE SETUP Of ARGUMENTS:
 
+```
+Items inside of [brackets] are meant to be selected by user.
+
+-RigName1 SWARM -Location [US/Europe/Asia] -PoolName [nlpool,blockmasters,starpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [[AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your Wallet] -Donate .5
+```
 https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Second.png)
