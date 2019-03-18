@@ -29,7 +29,7 @@ Items inside of [brackets] are meant to be selected by user.
 ```
 SWARM has the ability to mine a single algorithm or coin, if supported on the pool you selected.
 It will go through all stored miners capable of mining your choice, and then select the best one.
-Below is a sample for x16 / RVN
+Below is a sample for x16 / RVN. If you wish to mine with auto-exchange to BTC, omit -Coin argument.
 
 -RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r -Coin RVN -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5
 ```
