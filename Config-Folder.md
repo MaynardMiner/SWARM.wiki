@@ -33,8 +33,8 @@ oc folder contains the default oc settings for SWARM, if you choose to use the
 oc tuning option that is built into SWARM. There is a sample .json which explains 
 how to properly fill out form. By filling out this form- You enable SWARM to 
 manage your oc settings. Leaving it blank, and SWARM will not manage your oc 
-settings. Currently, NVIDIA works for both linux and windows versions. AMD 
-only works within Linux version. There is another wiki available on oc settings.
+settings. Currently, AMD works for both linux and windows versions. NVIDIA works
+for linux and Windows, but fan control does not work for RTX cards.
 ```
 ```
 parameters
