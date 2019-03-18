@@ -19,11 +19,13 @@ How to modify them, and what each parameter means will be explained in detail
 later in this wiki.
 ```
 ```
-naming
-Naming contains the configuration for pool naming. Most of the pools use the 
+pools
+Pools contains the configuration for pool naming. Most of the pools use the 
 same name for algorithms, but if they change, the naming convention is different, 
 or a new algorithm appears: This file determines what algorithms/naming conventions 
-to search for across pools. Users can add or remove items as necessary.
+to search for across pools. Users can add or remove items as necessary. Users can also
+prohibit certain algorithms or certain miners from a pool in pool-algos.json. As well
+as set HiveOS names for HiveOS website.
 ```
 ```
 oc
