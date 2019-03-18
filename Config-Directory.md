@@ -64,7 +64,7 @@ initiates a download/update- The information contained in these .jsons are
 used to gather miners online and build SWARM.
 ```
 
-Modifying miners:
+**Modifying miners:**
 
 Within the miners folder, contains 1 file for each miner within SWARM. This .json is the configuration file. Within this file is the .json parameters which are the default settings of the miners. For NVIDIA, since it is capable of running multiple device group- there is 1 configuration for each NVIDIA device group. If you wish to modify NVIDIA2, you would locate the NVIDIA2 settings, and modify them there:
 
