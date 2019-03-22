@@ -68,9 +68,17 @@ Allows you to view the current available miners, along with the current specifie
 
 ```version update [miner] [exectuable] [version number] [uri]```
 
-That is the proper command schema to update a miner. To give an example:
+That is the proper command schema to update a miner. The ``[miner]`` should be the name of
+the miner as pulled from ``version query`` command. If you wish to download from SWARM repository
+of miners (in case it was posted a miner was updated), ``source`` can be used in place of ``[uri]``
+
+To give an example:
 
 ```version update enemy z-enemy 1.20 https://github.com/MaynardMiner/MM.Compiled-Miners/releases/download/v4.0/z-enemy-Linux9-1.tar.gz```
+
+or to load from SWARM repository:
+
+```version update enemy z-enemy 1.20 source```
 
 Rules for updating miner:
 
