@@ -55,7 +55,78 @@ Response
 
 Example:
 
-[{"GPU0":{"fans":"75","hashrate":"0.001","temperature":"69"}},{"GPU1":{"fans":"75","hashrate":"7114.77","temperature":"69"}},{"GPU2":{"fans":"75","hashrate":"0.001","temperature":"72"}},{"GPU3":{"fans":"75","hashrate":"7400.83","temperature":"63"}},{"GPU4":{"fans":"75","hashrate":"0.001","temperature":"66"}},{"GPU5":{"fans":"75","hashrate":"7317.26","temperature":"66"}},{"GPU6":{"fans":"75","hashrate":"7312.13","temperature":"70"}},{"GPU7":{"fans":"75","hashrate":"7391.74","temperature":"64"}},{"GPU8":{"fans":"75","hashrate":"7217.69","temperature":"66"}},{"GPU9":{"fans":"75","hashrate":"0.001","temperature":"73"}},{"GPU10":{"fans":"75","hashrate":"0.001","temperature":"71"}},{"GPU11":{"fans":"75","hashrate":"7255.27","temperature":"68"}},{"GPU12":{"fans":"75","hashrate":"0.001","temperature":"61"}},{"Algorithm":"x17"},{"Uptime":"297"},{"Hash_Units":"khs"},{"Accepted":"54"},{"Rejected":"0"}]
+[
+{
+ "GPU0":
+  {
+   "fans":"75",
+   "hashrate":"0.001",
+   "temperature":"69"
+  }
+},
+{
+ "GPU1":
+  {
+   "fans":"75",
+   "hashrate":"7114.77",
+   "temperature":"69"
+   }
+},
+{
+ "GPU2":
+  {
+   "fans":"75",
+   "hashrate":"0.001",
+   "temperature":"72"
+  }
+},
+{
+ "GPU3":
+  {
+   "fans":"75",
+   "hashrate":"7400.83",
+   "temperature":"63"
+  }
+},
+{
+ "GPU4":
+  {
+   "fans":"75",
+   "hashrate":"0.001",
+   "temperature":"66"
+  }
+},
+{
+ "GPU5":
+  {
+   "fans":"75",
+   "hashrate":"7317.26",
+   "temperature":"66"
+  }
+},
+{
+ "GPU6":
+  {
+   "fans":"75",
+   "hashrate":"7312.13",
+   "temperature":"70"
+  }
+},
+{
+ "Algorithm":"argon2d-dyn"
+},
+{
+ "Uptime":"183"
+},
+{
+ "Hash_Units":"khs"
+}
+{
+ "Accepted":"54"
+},
+{
+ "Rejected":"0"
+}]
 ```
 
 ```
