@@ -170,7 +170,24 @@ Example:
 "JsonFile":null,
 "LogGPUS":"none",
 "FirstBad":null,
-"Prestart":["export LD_LIBRARY_PATH=C:\\Users\\Mayna\\Documents\\GitHub\\SWARM\\build\\export","export GPU_MAX_HEAP_SIZE=100","export GPU_USE_SYNC_OBJECTS=1","export GPU_SINGLE_ALLOC_PERCENT=100","export GPU_MAX_ALLOC_PERCENT=100"],"ocpl":null,"ocdpm":"","ocv":"","occore":"","ocmem":"","ocmdpm":"","ocpower":null,"ocfans":"","ethpill":null,"pilldelay":null,"Host":null,"User":null,"CommandFile":null,"Profit":"bench","Power":0,"Fiat_Day":"bench","Log":"C:\\Users\\Mayna\\Documents\\GitHub\\SWARM\\logs\\AMD1.log","Strike":false}
+"Prestart":["export LD_LIBRARY_PATH=C:\\Users\\Mayna\\Documents\\GitHub\\SWARM\\build\\export","export GPU_MAX_HEAP_SIZE=100","export GPU_USE_SYNC_OBJECTS=1","export GPU_SINGLE_ALLOC_PERCENT=100","export GPU_MAX_ALLOC_PERCENT=100"],
+"ocpl":null,
+"ocdpm":"",
+"ocv":"",
+"occore":"",
+"ocmem":"",
+"ocmdpm":"",
+"ocpower":null,
+"ocfans":"",
+"ethpill":null,
+"pilldelay":null,
+"Host":null,
+"User":null,
+"CommandFile":null,
+"Profit":0.000330999084774573,
+"Power":0.000232126449395317776,
+"Fiat_Day":1.33,
+"Log":"C:\\Users\\Mayna\\Documents\\GitHub\\SWARM\\logs\\AMD1.log","Strike":false}
   }]
  }
 ]
