@@ -25,7 +25,21 @@ Response
      Array of ALL current pool and miner configurations.
 
 Example:
-     [ { "Power": 0.0, "Pool_Estimate": 2.21445E-11, "Type": "NVIDIA2", "Miner": "TRex-2", "Name": "x22i", "Arguments": "-a x22i -o stratum+tcp://blockmasters.co:3223 --api-bind-telnet 0.0.0.0:4069 --api-bind-http 0.0.0.0:4072 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ", "HashRates": null, "Profits": null, "Algo": "x22i", "Fullname": "x22i", "MinerPool": "blockmasters" }, { "Power": 0.0, "Pool_Estimate": 1.135035E-10, "Type": "NVIDIA2", "Miner": "CryptoDredge-2", "Name": "neoscrypt", "Arguments": "-a neoscrypt -o stratum+tcp://neoscrypt.mine.ahashpool.com:4233 -b 0.0.0.0:4069 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ", "HashRates": null, "Profits": null, "Algo": "neoscrypt", "Fullname": "neoscrypt", "MinerPool": "ahashpool" } ]
+     [ 
+       "NVIDIA2":[{    ##Device Group
+        "Power": 0.00008930731017545172,  ##Power Consuption, In BTC
+        "Pool_Estimate": 2.21445E-11, ##Pool Quote In BTC for Algorithm / Coin
+        "Type": "NVIDIA2", ##Device Group
+        "Miner": "trex-2", ##This Miner Combination
+        "Name": "x22i", ##The Name of the Miner Combination's SYMBOL (Can be coin symbol or algorithm)
+        "Arguments": "-a x22i -o stratum+tcp://blockmasters.co:3223 --api-bind-telnet 0.0.0.0:4069 --api-bind-http 0.0.0.0:4072 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ", ##This Miner Combination's Arguments
+        "HashRates": 12201560.7579051, ##This Miner Combination's Arguments
+        "Profits": 1.9714855352506141E-05, ##This Miner's Current Estimated Profit
+        "Algo": "x22i", ##The Name of the Miner Combination's Algorithm
+        "Fullname": "x22i", ##The fullname of the Miner Combination's symbol (full coin name or algorithm)
+        "MinerPool": "blockmasters" ##This Miner Combinations's pool
+       } ]
+      ]
 ```
 
 ```
