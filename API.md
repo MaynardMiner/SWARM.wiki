@@ -35,7 +35,7 @@ Example:
 
         "Arguments": "-a x22i -o stratum+tcp://blockmasters.co:3223 --api-bind-telnet 0.0.0.0:4069 --api-bind-http 0.0.0.0:4072 -u 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -p c=BTC,ID=MKVITO2 ", ##This Miner Combination's Arguments
 
-        "HashRates": 12201560.7579051, ##This Miner Combination's Arguments
+        "HashRates": 12201560.7579051, ##Registered Hashrate
         "Profits": 1.9714855352506141E-05, ##This Miner's Current Estimated Profit
         "Algo": "x22i", ##The Name of the Miner Combination's Algorithm
         "Fullname": "x22i", ##The fullname of the Miner Combination's symbol (full coin name or algorithm)
