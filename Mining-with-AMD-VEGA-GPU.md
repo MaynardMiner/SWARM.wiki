@@ -12,4 +12,14 @@ Some miners may not support Vega cards, and some may be unstable. The miners tha
 
 Overclocking in linux for Vegas are currently not supported. However, it is supported with Windows version.
 
+Overclocking:
+
+-CPU intensive algorithms require a reduced core clock of around 1150mhz. A good example of this is lyra2v3. If you experience crashes / miners not closing on exit: Your card is likely 'soft' crashing.
+
+-I have safely pushed memory to 1050 mhz. The issue with overclocking memory I have noticed, is that it decreases time between thermal throttling. So increasing performance, and seeing higher hashrates will often be temporary as you will thermal throttle more often. You could go higher than 1050 likely, but personally for the most part due to the thermal throttling, I don't see a point. However, your cards may perform differently.
+
+-I can offer no suggestions on voltage. It varies from card to card. My suggestion is to start at stock, and slowly decrease until you lose stability.
+
+-Fans: The highest most comfortable setting you can place them on, and leave them there. Thermal throttling is an enemy of Vega.
+
 It is recommended to use your manufacturer's default bios, but ensure it is up to date.
