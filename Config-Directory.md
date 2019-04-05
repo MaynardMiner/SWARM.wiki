@@ -63,6 +63,16 @@ This contains the path/url information for all miners in SWARM. When SWARM
 initiates a download/update- The information contained in these .jsons are 
 used to gather miners online and build SWARM.
 ```
+```
+wallets
+wallets.json allows users to be more specific with altwallets, allowing users
+to specify altwallets specific towards pools. An example of this: Users could
+hypothetically mine to their RVN wallet while on zergpool, but mine to their
+Litecoin wallet while on zpool. There is instructions in wallets.json on how
+to add these altcoin wallets. Note: -AltWallet parameter/argument overrides these
+settings, so that you can force bind an altwallet remotely. If you utilize
+wallets.json- you should omit -AltWallet and -AltPassword from your arguments.
+```
 
 **Modifying miners:**
 
