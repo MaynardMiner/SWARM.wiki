@@ -4,7 +4,7 @@ All background miners in SWARM are ran with default settings. You may experience
 
 **Arguments vs. Configs**
 
-There are items in the config folder to which specify the same parameters as arguments. For example, ``-Altwallet1`` is an argument, but in wallet.json there is an Altwallet setting. In the event that that both is set, Arguments will ALWAYS override any config if there is a conflict. Arguments have a higher precedence than any config setting.
+There are items in the config folder to which specify the same parameters as arguments. For example, ``-Altwallet1`` is an argument, but in wallet.json there is an Altwallet setting. In the event that both are set, Arguments will ALWAYS override any config if there is a conflict. Arguments have a higher precedence than any config setting.
 
 **Config Folder**
 
