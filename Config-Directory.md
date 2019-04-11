@@ -2,6 +2,9 @@
 
 All background miners in SWARM are ran with default settings. You may experience better hashrates/performance modifying each miner. This is a simple explanation on how to modify miners. Ultimately, you must consult the readme's or run the miner with a -h or --help to view all available parameters.
 
+**Arguments vs. Configs**
+There are items in the config folder to which specify the same parameters as arguments. For example, ``-Altwallet1`` is an argument, but in wallet.json there is an Altwallet setting. In the event that that both is set, Arguments will ALWAYS override any config if there is a conflict. Arguments have a higher precedence than any config setting.
+
 **Config Folder**
 
 The folder labeled "config" contains all the possible user adjustable configurations within SWARM. SWARM can be heavily modified to user specifications. Each folder contains a certain configuration for SWARM. I will quickly explain each folder and its related settings:
