@@ -18,6 +18,7 @@ SWARM will always have auto algorithm switching activated. Auto-Algorithm will g
 
 
 **Auto Coin**
+
 By using the argument ``-Auto_Coin Yes`` you will enable auto_coin switching. Auto_Coin switching is a method in which SWARM will gather data on individual coins, and then self-determine what you should be mining, specific to a coin and not an algorithm switching port.
 
 *Pros:*
