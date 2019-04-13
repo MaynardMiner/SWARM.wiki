@@ -13,7 +13,7 @@ Section 2: Management-
    * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
    * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
-   * [Strategies])(https://github.com/MaynardMiner/SWARM/wiki/Strategies)
+   * [Strategies](https://github.com/MaynardMiner/SWARM/wiki/Strategies)
 
 Section 3: Updating- 
    * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
