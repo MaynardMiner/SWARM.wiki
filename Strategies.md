@@ -2,7 +2,7 @@
 
 Swarm has different strategies or methods this article is to give users a quick rundown of what approaches they can take.
 
-**Auto Algo**
+## Auto Algo ##
 
 SWARM will always have auto algorithm switching activated. Auto-Algorithm will gather data from the pools you have specified for algorithms, and calculated which algorithm is best to mine on. The design of the pools in SWARM are created in a manner that when you switch to that pools algorithm, the pool will automatically distribute blocks for your rig to work on, which is usually calculated to be the most profitable.
 
@@ -17,7 +17,7 @@ SWARM will always have auto algorithm switching activated. Auto-Algorithm will g
 * Data is based on averages, and 5 minute historical. May not actually reflect best option, but usually does.
 
 
-**Auto Coin**
+## Auto Coin ##
 
 By using the argument ``-Auto_Coin Yes`` you will enable auto_coin switching. Auto_Coin switching is a method in which SWARM will gather data on individual coins, and then self-determine what you should be mining, specific to a coin and not an algorithm switching port.
 
@@ -34,7 +34,7 @@ By using the argument ``-Auto_Coin Yes`` you will enable auto_coin switching. Au
 * Not all Pools support this.
 
 
-**Stat Time Frames**
+## Stat Time Frames ##
 
 *Stat_Algo*
 
@@ -46,7 +46,7 @@ Same as algo, but for auto_coin switching.
 
 The pros and cons are fairly clear- The longer the time frame, the more consistent the returns, but the maximum ceiling of potential returns is lowered.
 
-**There are a lot of pools...What should I use?**
+## There are a lot of pools...What should I use? ##
 
 This is the most highly asked question I receive. My answer to that is, I won't answer.
 
@@ -63,3 +63,5 @@ I, as a developer wish to remain impartial as to which pools to use, and which t
 -Research your cards, the algorithms they are best at vs. the algorithms on the pools.
 
 -Limit the total number of pools you utilize, and conduct trials.
+
+-Join SWARM discord channel, ask fellow users.
