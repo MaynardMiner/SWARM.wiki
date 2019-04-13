@@ -2,13 +2,13 @@ As of Next Release (2.1.6)
 
 I am going to start including .git with the release. This will increase the release size, but it will give users the option with commands to switch to a particular development branch via a command, in case you see or I point out a fix was made, and haven't release yet, OR you want to roll back a release, in example you were using a beta version, and would like to go back to the last official version.
 
-Requirements:
+**Requirements:*
 
 -Git must be installed on machine.
 * Windows: https://git-scm.com/download/win
 * Linux/HiveOS: ```sudo apt-get install git```
 
-In order to activate:
+**In order to activate**
 
 1.) Navigate to the directory SWARM is stored in. (with cmd.exe if using windows).
 2.) Run the following commands:
@@ -20,9 +20,9 @@ git remote update
 
 There are three active branches that exist on Repository:
 
-master (the main branch, containing the latest release).
-beta_testing (the beta branch, containing the latest beta release).
-alpha_testing (my personal development branch all changes hit here first. WARNING: may not be functional at times)
+``master`` (the main branch, containing the latest release).
+``beta_testing`` (the beta branch, containing the latest beta release).
+``alpha_testing`` (my personal development branch all changes hit here first. WARNING: may not be functional at times)
 
 That will initialize your SWARM into a git repository that you can now work with. Before running the next commands, it is always advised miner is closed:
 
