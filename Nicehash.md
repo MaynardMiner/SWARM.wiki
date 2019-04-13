@@ -18,7 +18,15 @@ You have the option to using a normal BTC address for nicehash. However, the fee
 
 **NiceHash Algorithms**
 
-Nicehash has algorithms that other pools do not, like ethash,cryptonight,cuckaroo29,cuckatoo31,mtp. Depending on platform it is highly advised to research on how to best mine these algorithms, as the grin algorithms can be fairly profitable for NVIDIA cards, and ethash/crpytonight can be fairy profitable for AMD cards....But only if your settings are right.
+Nicehash has algorithms that other pools do not, like 
+```
+ethash
+cryptonight
+cuckaroo29
+cuckatoo31
+mtp 
+```
+Depending on platform it is highly advised to research on how to best mine these algorithms, as the grin algorithms can be fairly profitable for NVIDIA cards, and ethash/crpytonight can be fairy profitable for AMD cards....But only if your settings are right.
 
 However, note that these algorithms are specialized, and if you have issues, you should make sure that these algorithms are supported for your cards.
 
