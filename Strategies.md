@@ -30,7 +30,7 @@ By using the argument ``-Auto_Coin Yes`` you will enable auto_coin switching. Au
 *Cons*
 * If coins has issues, you will be the first to suffer.
 * Algo-switching ports "live" switch to the most profitable item in that bracket.
-* Since you are target specific coins rather than a set of coins on an algorithm- You suffer from market backlash more.
+* Since you are targeting specific coins rather than a set of coins on an algorithm- You suffer from market backlash more.
 * Not all Pools support this.
 
 
