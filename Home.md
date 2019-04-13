@@ -7,6 +7,7 @@ Section 1: Setup-
    * [Windows Setup](https://github.com/MaynardMiner/SWARM/wiki/Windows-HiveOS)
    * [Configuration](https://github.com/MaynardMiner/SWARM/wiki/Config-Directory)
    * [Batch File/Bash/HiveOS Arguments](https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration))
+   * [Nicehash](https://github.com/MaynardMiner/SWARM/wiki/Nicehash)
 
 Section 2: Management-
    * [Hive-OS](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-management)
