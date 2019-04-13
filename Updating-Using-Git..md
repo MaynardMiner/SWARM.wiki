@@ -24,7 +24,9 @@ There are three active branches that exist on Repository:
 ``beta_testing`` (the beta branch, containing the latest beta release).
 ``alpha_testing`` (my personal development branch all changes hit here first. WARNING: may not be functional at times)
 
-That will initialize your SWARM into a git repository that you can now work with. Before running the next commands, it is always advised miner is closed:
+That will initialize your SWARM into a git repository that you can now work with. 
+
+3.) Before running the next commands, it is always advised miner is closed:
 
 ```
 git stash
