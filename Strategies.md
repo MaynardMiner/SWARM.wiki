@@ -46,3 +46,15 @@ Same as algo, but for auto_coin switching.
 
 The pros and cons are fairly clear- The longer the time frame, the more consistent the returns, but the maximum ceiling of potential returns is lowered.
 
+**There are a lot of pools...What should I use?**
+
+This is the most highly asked question I receive. My answer to that is, I won't answer.
+
+I, as a developer wish to remain impartial as to which pools to use, and which to not use, and offer no bias to any single pool. The advice I can give is this:
+
+-Don't judge a pool on its site.
+-Read very carefully into the payment structures.
+-Join the pool discord channels, and search for users which may have complaints.
+-Research Yiimp pools, and how they operate.
+-Research your cards, the algorithms they are best at vs. the algorithms on the pools.
+-Limit the total number of pools you utilize, and conduct trials.
