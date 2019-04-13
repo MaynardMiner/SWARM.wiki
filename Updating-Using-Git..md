@@ -5,8 +5,8 @@ I am going to start including .git with the release. This will increase the rele
 Requirements:
 
 -Git must be installed on machine.
-     Windows: https://git-scm.com/download/win
-     Linux/HiveOS: ```sudo apt-get install git```
+* Windows: https://git-scm.com/download/win
+* Linux/HiveOS: ```sudo apt-get install git```
 
 In order to activate:
 
