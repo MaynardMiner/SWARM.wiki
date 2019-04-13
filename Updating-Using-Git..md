@@ -8,7 +8,7 @@ I am going to start including .git with the release. This will increase the rele
 * Windows: https://git-scm.com/download/win
 * Linux/HiveOS: ```sudo apt-get install git```
 
-**In order to activate**
+**Activating Git And Updating Repository**
 
 1.) Navigate to the directory SWARM is stored in. (with cmd.exe if using windows).
 2.) Run the following commands:
