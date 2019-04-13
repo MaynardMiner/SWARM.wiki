@@ -16,6 +16,7 @@ Section 2: Management-
 
 Section 3: Updating- 
    * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
+   * [Updating Using Git](https://github.com/MaynardMiner/SWARM/wiki/Updating-Using-Git)
 
 Section 4: Additional Information-
    * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
