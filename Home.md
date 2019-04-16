@@ -10,7 +10,7 @@ Section 1: Setup-
    * [Nicehash](https://github.com/MaynardMiner/SWARM/wiki/Nicehash)
 
 Section 2: Management-
-   * [Hive-OS](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-management)
+   * [SWARM Commands and Suggested Apps To Use](https://github.com/MaynardMiner/SWARM/wiki/Commands-&-Suggested-Apps)
    * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
    * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
