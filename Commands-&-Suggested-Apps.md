@@ -17,23 +17,23 @@ SWARM has some integrated commands, that allows you to manage and view statics a
 
 These are commands that can be done through the ```run command``` feature on HiveOS, meaning they can be performed remotely:
 
-```active``` or ```get active```
+```get active```
 
 This command gives you a list of running and previously ran miners. It also notifies you of recent miners that have failed. It is useful for viewing arguments of these said miners to help the user troubleshoot issues. It also give you an idea of the amount of run time each miner has had.
 
-```stats``` or ```get stats``` or ```get stats lite```
+```get stats``` or ```get stats lite```
 
 This command is give you a list of stats for your selected algorithms, along with their profitability. By defining the ```-CoinExchange``` <a href="https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)">argument</a>, it will allow you to see the profitability with a coin of your own choosing. These stats are captured when the database is loaded- It is not real time. These stats are based on the api of the pools you have specified, and I cannot guarantee their complete accuracy, as most pools are not accurate due to exchange times/block reward times/wallet issues which are beyond the scope of SWARM. ```get stats lite``` compresses the data, making it a little easier to read on HiveOS mobile website app. As of 2.0.1- If you add a number to ``get stats`` or ``get stats lite``, it will show only the top number of miners. So ``get stats 5`` will show you the top 5 best miners.
 
-```get-screen [type]```
+```get screen [type]```
 
 This command will let you view remotely/locally the last 100 lines from the background miner log. For example:
 
-```get-screen NVIDIA1```
+```get screen NVIDIA1```
 
 Will show you the mining screen of the miner that NVIDIA1 is running.
 
-```get-screen CPU```
+```get screen CPU```
 
 Will show you the mining screen of the miner that CPU is running.
 
@@ -45,7 +45,7 @@ Launching this command will reset the benchmark for the algorithm specified, whi
 ``benchmark miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
 ``benchmark all`` resets everything.
 
-```get-oc``` 
+```get oc``` 
 
 Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for Algorithm Tuning.
 
