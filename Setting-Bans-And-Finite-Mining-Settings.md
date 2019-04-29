@@ -7,9 +7,9 @@ Swarm has its own ban system, to remove miners that don't seem to work well. How
 ``-Bans x16r:z-enemy-1,gminer-1,x22i:nlpool``
 
 This will do the following:
--Ban x16r on z-enemy-1
--Ban the miner gminer-1
--Ban x22i from nlpool
+* Ban x16r on z-enemy-1
+* Ban the miner gminer-1
+* Ban x22i from nlpool
 
 Using as arguments means it is temporary, if you remove the arguments the bans are gone.
 
