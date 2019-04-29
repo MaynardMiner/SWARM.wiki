@@ -4,7 +4,7 @@ Swarm has its own ban system, to remove miners that don't seem to work well. How
 
 # As Argument #
 
--Bans x16r:z-enemy-1,gminer-1,x22i:nlpool
+``-Bans x16r:z-enemy-1,gminer-1,x22i:nlpool``
 
 This will do the following:
 -Ban x16r on z-enemy-1
@@ -17,11 +17,11 @@ Using as arguments means it is temporary, if you remove the arguments the bans a
 
 As Command:
 
-bans add x16r:z-enemy-1,gminer-1,x22i:nlpool
+``bans add x16r:z-enemy-1,gminer-1,x22i:nlpool``
 
 This will permanently ban those items. Meaning it will transfer on updates, and require them to be removed.
 
-bans remove x16r:z-enemy-1,gminer-1,x22i:nlpool
+``bans remove x16r:z-enemy-1,gminer-1,x22i:nlpool``
 
 ## Mining A Finite Set of Coins/Algorithms  ##
 
