@@ -15,6 +15,7 @@ Section 2: Management-
    * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
    * [Strategies](https://github.com/MaynardMiner/SWARM/wiki/Strategies)
+   * [Ban And Finite Mining](https://github.com/MaynardMiner/SWARM/wiki/Setting-Bans-And-Finite-Mining-Settings)
 
 Section 3: Updating- 
    * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
