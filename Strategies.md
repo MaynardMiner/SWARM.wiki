@@ -46,6 +46,10 @@ Same as algo, but for auto_coin switching.
 
 The pros and cons are fairly clear- The longer the time frame, the more consistent the returns, but the maximum ceiling of potential returns is lowered.
 
+## Volume Argument ##
+
+When a user uses ``-Volume Yes``, SWARM will place a bias on pools based on hashrates. It will favor pools with more hashrate, by penalizing pools that have less. Unfortunately, the drawback to this, is it does slightly create a compounding factor of pricing, due to the fact that other modified may reduce this stat further, such as ``miner fees``.
+
 ## There are a lot of pools...What should I use? ##
 
 This is the most highly asked question I receive. My answer to that is, I won't answer.
