@@ -11,12 +11,6 @@ There are items in the config folder to which specify the same parameters as arg
 The folder labeled "config" contains all the possible user adjustable configurations within SWARM. SWARM can be heavily modified to user specifications. Each folder contains a certain configuration for SWARM. I will quickly explain each folder and its related settings:
 
 ```
-ASIC
-This is the folder for setting up ASIC configurations, which is still in alpha 
-stages of development. When it is completed, a separate wiki will be available 
-to explain how to use SWARM to mine with ASIC miners.
-```
-```
 miners
 The miners folder contains the configuration files for all miners within SWARM. 
 How to modify them, and what each parameter means will be explained in detail 
