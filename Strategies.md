@@ -50,6 +50,10 @@ The pros and cons are fairly clear- The longer the time frame, the more consiste
 
 When a user uses ``-Volume Yes``, SWARM will place a bias on pools based on hashrates. It will favor pools with more hashrate, by penalizing pools that have less. This is based by a % against the pool with the highest hashrate, and is indicated by the ``Vol.`` figure on the stats screen.
 
+-Nicehash is not calculated in this equation, as it is irrelevant. (Per Per Rental)
+-Whaleburg is not calculated in this equation, as it is irrelevant. (PPS+)
+-If Vol. is 0.00 on screen, it indicates pool has highest hashrate.
+
 ## There are a lot of pools...What should I use? ##
 
 This is the most highly asked question I receive. My answer to that is, I won't answer.
