@@ -4,12 +4,14 @@ Swarm has its own ban system, to remove miners that don't seem to work well. How
 
 # As Argument #
 
-``-Bans x16r:z-enemy-1,gminer-1,x22i:nlpool``
+``-Bans x16r:z-enemy-1,gminer-1,x22i:nlpool,grincuckatoo31:NVIDIA3,veil``
 
 This will do the following:
 * Ban x16r on z-enemy-1
 * Ban the miner gminer-1
 * Ban x22i from nlpool
+* Ban grincuckatoo31 from NVIDIA3 device group
+* Ban veil altogether.
 
 Using as arguments means it is temporary, if you remove the arguments the bans are gone.
 
