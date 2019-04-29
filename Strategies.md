@@ -48,7 +48,7 @@ The pros and cons are fairly clear- The longer the time frame, the more consiste
 
 ## Volume Argument ##
 
-When a user uses ``-Volume Yes``, SWARM will place a bias on pools based on hashrates. It will favor pools with more hashrate, by penalizing pools that have less. Unfortunately, the drawback to this, is it does slightly create a compounding factor of pricing, due to the fact that other modified may reduce this stat further, such as ``miner fees``.
+When a user uses ``-Volume Yes``, SWARM will place a bias on pools based on hashrates. It will favor pools with more hashrate, by penalizing pools that have less. This is based by a % against the pool with the highest hashrate, and is indicated by the ``Vol.`` figure on the stats screen.
 
 ## There are a lot of pools...What should I use? ##
 
