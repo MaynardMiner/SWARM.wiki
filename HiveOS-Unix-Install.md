@@ -1,6 +1,6 @@
-**Remote Install On Hive**
+### Remote Install On Hive ##
 
-Simple Install Instructions (HIVEOS):
+# Simple Install Instructions (HIVEOS): #
 
 Important note: SWARM can do older drivers if ``-Cuda 9.2`` is specified, but the miners out now that support it are limited. It is recommend to update your NVIDIA drivers prior to using SWARM.
 
@@ -24,7 +24,7 @@ Items inside of [brackets] are meant to be selected by user. The brackets[] shou
 -RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
 ```
 
-**SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING:**
+### SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING ###
 
 ```
 SWARM has the ability to mine a single algorithm or coin, if supported on the pool you selected.
