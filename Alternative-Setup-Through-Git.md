@@ -1,4 +1,4 @@
-# Alternative Setup Through Git #
+# Using Git To Download SWARM #
 
 ### Windows ###
 
