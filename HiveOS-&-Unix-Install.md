@@ -40,7 +40,7 @@ https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Second.png)
 
-## Setup for (Ubuntu/Unix)##
+## Setup for (Ubuntu/Unix) ##
 
 BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES INSTALLING THE HIVEOS VERSION:
 
