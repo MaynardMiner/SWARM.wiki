@@ -50,6 +50,36 @@ Screen:
 
 ``sudo apt-get install screen``
 
+rocm-smi (AMD)
+
+``https://github.com/RadeonOpenCompute/ROC-smi``
+
+nvidia-smi (NVIDIA - Should come with drivers)
+
+wolfamdctrl (also known as ohgodatool, AMD)
+
+``https://github.com/kilo17/OhGodATool``
+
+lspci
+
+``sudo apt-get install lspci``
+
+lscpu
+
+``sudo apt-get install lscpu``
+
+start-stop-daemon
+
+``sudo apt-get install start-stop-daemon``
+
+libc-ares2
+
+``sudo apt-get install libc-ares2``
+
+libuv1
+
+``sudo apt-get install libuv1``
+
 Installing Powershell:
 
 ``wget https://github.com/PowerShell/PowerShell/releases/download/v6.1.0/powershell-6.1.0-linux-x64.tar.gz -O 
