@@ -44,7 +44,7 @@ https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
 BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES INSTALLING THE HIVEOS VERSION:
 
-SWARM requires two further dependencies (beyond dependencies required for background miners- See their github to determine them).
+SWARM requires these dependencies (beyond dependencies required for background miners- See their github to determine them).
 
 Screen:
 
