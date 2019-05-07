@@ -3,7 +3,9 @@ As of 1.6.2 SWARM windows version works with HiveOS to give you remote control o
 Dependencies:
 
 Windows USERS: SWARM now requires latest .NET and Powershell Core:
+
     https://github.com/PowerShell/PowerShell/releases
+
     https://dotnet.microsoft.com/download/dotnet-framework/net472
 
 **SUPER IMPORTANT NOTE!! READ THIS:**
