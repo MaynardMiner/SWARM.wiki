@@ -46,7 +46,11 @@ BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES 
 
 SWARM requires these dependencies (beyond dependencies required for background miners- See their github to determine them).
 
-Screen:
+wget (with the ability to handle https)
+
+``http://www.linuxfromscratch.org/blfs/view/svn/basicnet/wget.html``
+
+screen
 
 ``sudo apt-get install screen``
 
