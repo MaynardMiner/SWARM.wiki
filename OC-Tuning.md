@@ -1,4 +1,4 @@
-# Initializing / Starting OC Tuning #
+# Initializing / Starting OC Tuning / Default Settings #
 
 The first step to enabling OC Tuning, is to set your default settings. Default settings are used when there is no specific algorithm profile available. It also enables OC Tuning altogether.
 
@@ -186,141 +186,109 @@ Another Working Example, using HiveOS Compatible Settings:
 Note: Regardless of checking "Aggressive OC: Aggressive settings will ALWAYS be used.
 ```
 
+# Setting Algorithm Specific Settings
 
-ETHPill for dagger algos:
+## oc-algos.json ##
 
-```
-"ethash": {
-    "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75",
-    "Core": "100 100 100 100 100 100 100 100 100 100 100 100 100",
-    "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000",
-    "ETHPill": "Yes",
-    "PillDelay": "1"
-  },
-```
+In the same location as the oc-defaults.json, is the oc-algos.json. This sheet allows users to specify specific algorithm profiles for each algorithm available in SWARM. Here are the basic rules:
 
-For Algorithms: They are located within each miner.json in the miners folder.
-You can choose to leave blank, such as below: If you do, MM.Hash will use "default" settings above.
+# NVIDIA
 
-```
-  "aergo": { 
-    "Power": "", 
-    "Core": "", 
-    "Memory": "" 
-   } 
-```
+-If you wish to set only 1 value (just power), it is recommended to set all values. (power, core, memory, fans)
+-Stock values for Core and Memory are 0
+-Negative values can be set for Core and Memory.
+-Windows values for memory are halved. Memory 1000 in linux is Memory 500 in Windows.
+-If you do not wish to use the ETH pill for that algorithm- leave EthPill: ""
+-If you DO wish to use ETH pill for that algorithm- Set ETHPill "Yes"
+-If you wish to create a delay between ETHPill and miner start- Use "PillDelay": ""
+-If you do not fill out the profile: Default settings are used.
 
-If you wish to only modify power- You MUST specify core and memory as well: "stock" profile is 0
+# AMD
 
-```
-  "aeon": { 
-  "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-  "Core": "0 0 0 0 0 0 0 0 0 0 0 0 0", 
-  "Memory": "0 0 0 0 0 0 0 0 0 0 0 0" 
-  }
-``` 
+-All rules regarding defaults apply the same to each algorithm.
+-If you do not fill out the profile: Default settings are used.
 
 
-If you want to modify core or memory- You MUST modify BOTH, even if you wish to leave at default. "stock" profile is 0. Power could be left empty- but it will be set to the previous algorithm...So The best method is to always specify power to be safe.
+Here are some examples (Assuming oc-defaults have been filled out as instructed above):
 
 ```
-  "allium": { 
-    "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-    "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-    "Memory": "0 0 0 0 0 0 0 0 0 0 0 0 0" 
-   } 
-```
+-Type NVIDIA1,NVIDIA2 -GPUDevices1 0,4 -GPUDevices2 1,2,3
 
-Here is a full example of all three settings in use:
-
-```
-  "balloon": { 
-    "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-    "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-    "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
-} 
-```
-
-
-Note for Previous Windows users: Unix memory settings operate differently: Times your previous windows settings by two to get same settings for unix.
-
-Memory below is +1000, that would be +500 in Windows.
-
-```
-  "bitcore": { 
-  "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-  "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-  "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
-   } 
-```
-
-These settings can be changed while miner is running. If you are using HiveOS: You WILL not see oc settings applied, there is no api for OC settings
-
-To veiw oc settings remotely- Use ```get-oc``` command.
-
-
-```
-  "blake2s": { 
-    "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-    "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-    "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
-} 
-```
-
-Note On 'get-oc' command. OC settings are applied just before miner launch. 'stats' and 'active' are refreshed AFTER miner launch. so depending on what phase of miner launch you are on: they may be different. If they are, wait 20 seconds, and check again to confirm they match.
+    "ethash": {
+        "NVIDIA1": {
+            "Power": "150",   #Since only 1 value used, sets for all cards: Both card 0 and card 4
+            "Core": "100",
+            "Memory": "500",
+            "Fans": "75",
+            "ETHPill": "Yes",
+            "PillDelay": "1"
+        },
+        "NVIDIA2": {
+            "Power": "75 175 150",  ##Values for card 1 2 and 3
+            "Core": "100 90 0",
+            "Memory": "1000 750 900",
+            "Fans": "75 75 80",
+            "ETHPill": "Yes",
+            "PillDelay": "1"
+        },
+        "NVIDIA3": {
+            "Power": "",
+            "Core": "",
+            "Memory": "",
+            "Fans": "",
+            "ETHPill": "",
+            "PillDelay": ""
+        },
+        "AMD1": {
+            "fans": "",
+            "v": "",
+            "dpm": "",
+            "mem": "",
+            "mdpm": "",
+            "core": ""
+        }
+    },
 
 ```
-  "c11": { 
-  "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-  "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-  "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
-}
-```
-
-oc-settings are applied during the start of "logdata" screen. The only way to see it operate is to quick swith to the screen when "clearing screen" comes up on MM.Hash.
 
 ```
-  "cryptonight": { 
-  "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
-  "Core": "125 125 125 100 100 100 125 100 100 125 125 100 100", 
-  "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
-} 
+-Type AMD1
+
+   (Cards were RX580 RX580 RX580)
+
+    "ethash": {
+        "NVIDIA1": {
+            "Power": "",
+            "Core": ""
+            "Memory": "",
+            "Fans": "",
+            "ETHPill": ""
+            "PillDelay": ""
+        },
+        "NVIDIA2": {
+            "Power": "",
+            "Core": "",
+            "Memory": "",
+            "Fans": "",
+            "ETHPill": "",
+            "PillDelay": ""
+        },
+        "NVIDIA3": {
+            "Power": "",
+            "Core": "",
+            "Memory": "",
+            "Fans": "",
+            "ETHPill": "",
+            "PillDelay": ""
+        },
+        "AMD1": {
+            "fans": "80 80 80",
+            "v": "1150 1150 1150",
+            "dpm": "",
+            "mem": "1200 1200 1200",
+            "mdpm": "2 2 2",
+            "core": "1150 1150 1150"
+        }
+    },
+
 ```
-
-FOR WINDOWS (as of 1.9.4):
-
--"dpm" "mpdm" does not specify the p-states in Windows- It is the voltage:
-
-   "mdpm" of 950 will specify a mem voltage of 950 in Windows
-   "dpm" of 900 will specify a core voltage of 900 in Windows.
-            You must specify dpm and mdpm in windows!
-
--For windows: Setting V is setting power target. The scheme to do so is as followed:
-     
-     -2 means negative
-     -1 means positive
-     -number proceeding 1 or 2 is the setting.
-
-     Example
-     V: 222 means you are setting a power target of -22%
-     V: 122 means you are setting a power target of +22%
-                 You Must use 1 or 2!
-
-For Windows- Voltages will be applied to the last state, aggressive undervolting is ignored- Power Targets Can.
-Linux version will aggressively undervolt by default.
-
-SUPER IMPORTANT!!!
-
-Miners in SWARM for AMD are not like ethash and cryptonight. You will experience constant failures
-and crashing if you attempt to undervolt a lot. It is highly reccommended to start at default settings,
-and then adjust your oc accordingly.
-
-SWARM will gather card model, and if it returns a p3 memory state- It will choose that state in windows. All
-other cards will choose p2 memory state.
-
-
-FOR LINUX:
-
-Works as HiveOS intended. All parameters will OC accordingly.
-     SWARM does not support Vega OC yet for HiveOS!
-
