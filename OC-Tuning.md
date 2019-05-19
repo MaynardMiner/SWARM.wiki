@@ -192,7 +192,7 @@ Note: Regardless of checking "Aggressive OC: Aggressive settings will ALWAYS be 
 
 In the same location as the oc-defaults.json, is the oc-algos.json. This sheet allows users to specify specific algorithm profiles for each algorithm available in SWARM. Here are the basic rules:
 
-# NVIDIA
+### NVIDIA
 
 -If you wish to set only 1 value (just power), it is recommended to set all values. (power, core, memory, fans)
 -Stock values for Core and Memory are 0
@@ -203,11 +203,12 @@ In the same location as the oc-defaults.json, is the oc-algos.json. This sheet a
 -If you wish to create a delay between ETHPill and miner start- Use "PillDelay": ""
 -If you do not fill out the profile: Default settings are used.
 
-# AMD
+### AMD
 
 -All rules regarding defaults apply the same to each algorithm.
 -If you do not fill out the profile: Default settings are used.
 
+## Examples
 
 Here are some examples (Assuming oc-defaults have been filled out as instructed above):
 
