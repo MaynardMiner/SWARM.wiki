@@ -109,8 +109,7 @@ mdpm: "",
 
 (Note: This method cannot be used in HiveOS, due to the ";" that is used.)
 
-
-FAN SPEEDS
+### Fan Settings
 
 You can set the Fan level for each Fan State, as per HiveOS operation.
 Optionally- You can set a fan curve by using a ";" between each value. This does not work in HiveOS.
