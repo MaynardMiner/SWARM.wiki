@@ -1,9 +1,9 @@
-## Initializing / Starting OC Tuning ##
+# Initializing / Starting OC Tuning #
 Leave "Cards": "" To not use OC tuning.
 
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
-## NVIDIA Example
+### NVIDIA Example
 ```
 { 
   "Cards": "1070 1070 1070 1050ti 1050ti 1050ti 1070 1050ti 1050ti 1070 1070 1050ti 1050ti" 
@@ -40,7 +40,7 @@ Here is a sample for Multiple device groups:
 ```
 Whenever there is no specific profile- These settings will be used to set OC. OC is done synchronously, and is timed to be done when GPUs are not working.
 
-### AMD Example (Linux).
+### AMD Example (Linux). ###
 
 ```
 { 
