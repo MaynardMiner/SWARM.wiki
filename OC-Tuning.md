@@ -193,20 +193,18 @@ Note: Regardless of checking "Aggressive OC: Aggressive settings will ALWAYS be 
 In the same location as the oc-defaults.json, is the oc-algos.json. This sheet allows users to specify specific algorithm profiles for each algorithm available in SWARM. Here are the basic rules:
 
 ### NVIDIA
-
--If you wish to set only 1 value (just power), it is recommended to set all values. (power, core, memory, fans)
--Stock values for Core and Memory are 0
--Negative values can be set for Core and Memory.
--Windows values for memory are halved. Memory 1000 in linux is Memory 500 in Windows.
--If you do not wish to use the ETH pill for that algorithm- leave EthPill: ""
--If you DO wish to use ETH pill for that algorithm- Set ETHPill "Yes"
--If you wish to create a delay between ETHPill and miner start- Use "PillDelay": ""
--If you do not fill out the profile: Default settings are used.
+* If you wish to set only 1 value (just power), it is recommended to set all values. (power, core, memory, fans)
+* Stock values for Core and Memory are 0
+* Negative values can be set for Core and Memory.
+* Windows values for memory are halved. Memory 1000 in linux is Memory 500 in Windows.
+* If you do not wish to use the ETH pill for that algorithm- leave EthPill: ""
+* If you DO wish to use ETH pill for that algorithm- Set ETHPill "Yes"
+* If you wish to create a delay between ETHPill and miner start- Use "PillDelay": ""
+* If you do not fill out the profile: Default settings are used.
 
 ### AMD
-
--All rules regarding defaults apply the same to each algorithm.
--If you do not fill out the profile: Default settings are used.
+* All rules regarding defaults apply the same to each algorithm.
+* If you do not fill out the profile: Default settings are used.
 
 ## Examples
 
