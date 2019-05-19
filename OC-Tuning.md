@@ -42,6 +42,8 @@ Whenever there is no specific profile- These settings will be used to set OC. OC
 
 ### AMD Example (Linux). ###
 
+This is identical to HiveOS aggressive overclocking:
+
 ```
 { 
   "Cards": "RX580 RX580 Vega56 Vega64" 
