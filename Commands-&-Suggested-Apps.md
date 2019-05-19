@@ -134,6 +134,16 @@ this command allows users to instantly pull up a screen that shows the backgroun
 
 This command allows users to instantly open the LogData screen, which is the script that is monitoring miners in which hashrates MUST be read via logs, and have no working API features. This command is mainly used for debugging, but is useful in helping the user troubleshoot stat issues that may occur from certain miners.
 
+``nview``
+
+Flags: -OnChange -N
+
+Example: 
+
+``nview get stats -N 30 -OnChange``
+
+This command will allow you to run a command ever "n" seconds, where "n" is the -N parameter. If you specify the -OnChange flag, SWARM will only update screen if the output is different from previous.
+
 Here is an example photo of ```stats``` when correctly set up on site, to give you an idea of SWARM's remote capabilities:
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/Build/Data/unknown.png)
