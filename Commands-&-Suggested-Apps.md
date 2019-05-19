@@ -82,10 +82,6 @@ or to load from SWARM repository:
 
 Rules for updating miner:
 
--Miners and their contents must be packaged in a folder.
-
--folder must match basename leaf of uri, in the above example: z-enemy-Linux9-1 (CASE SENSITIVE!)
-
 -Compression must be tar.gz for linux, or .zip in windows.
 
 ``get``
