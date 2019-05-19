@@ -58,7 +58,77 @@ Whenever there is no specific profile- These settings will be used to set OC. OC
     }
 ```
 
+## AMD Example (Windows):
 
+AMD Windows works differently:
+
+CPU And Memory voltages are set across all P-States by default. You have three methods in which you can set overclock:
+
+Method 1: by dpm
+
+By specifying dpm, SWARM will use that P-State voltage as reference, and will set all voltages to the same voltage as state. By using
+
+```
+dpm: 5 5 5 5
+```
+
+P-states 1-7 will use the same voltage as P-State 5. If you do not wish to use this method. DO NOT SET dpm!
+
+Method 2: By Core Memory and Mdpm:
+
+```
+example:
+
+core: 1200 1200 1200 1200
+memory: 1100 1100 1000 1100
+mpdm: 2 2 2 2
+```
+
+With this setting, you are setting the Core Clock for all P-States to 1200. You are setting Memory Clock for all P-States to 1100. You are setting all memory P-States to use the same voltage as Memory P-State 2.
+
+Method 3:
+
+You can set memory voltage and memory frequency together parameter:
+
+```
+example:
+
+dpm:
+v: "825 825 825 825 825 825",
+core: "1150 1150 1150 1150 1150 1150",
+memory: "2000;775 2000;775 2000;775 2000;775 2000;775 2000;775",
+mdpm: "",
+```
+
+-Sets Core voltage for all states to 825
+-Sets Core Clock to all states to 1150
+-Sets Memory Clock to all states to 2000
+-Sets Memory Voltage to all states to 775
+
+(Note: This method cannot be used in HiveOS, due to the ";" that is used.)
+
+
+FAN SPEEDS
+
+You can set the Fan level for each Fan State separated by ;. The temperatures for the states are preset to a reasonable default which is:
+
+```
+     P0: 55C P1: 60C P2: 65C P3:68C P4:70C
+```
+
+So when P0 temperature is reached 55C the fan speed will be set to the first value, when 60C to the second value and so on. You can set one value for all GPUs or distinct values for each GPU.
+
+    Full example which is working okay for RX580:
+
+    "default_AMD1": {
+      "dpm": "",
+      "v": "825 825 825 825 825 825",
+      "core": "1150 1150 1150 1150 1150 1150",
+      "memory": "2000;775 2000;775 2000;775 2000;775 2000;775 2000;775",
+      "mdpm": "",
+      "fans": "20;30;50;65;80",
+      "target_temps": "60 60 60 60 60 60"  ## This parameter is manually added.
+    }
 
 
 
