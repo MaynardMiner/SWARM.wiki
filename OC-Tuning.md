@@ -90,7 +90,7 @@ With this setting, you are setting the Core Clock for all P-States to 1200. You 
 
 ### Method 3:
 
-You can set memory voltage and memory frequency together parameter:
+You can set memory voltage and memory frequency together using ";". This does not work in HiveOS!
 
 ```
 example:
