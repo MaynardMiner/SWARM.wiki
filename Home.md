@@ -13,6 +13,7 @@ Section 1: Setup-
 Section 2: Management-
    * [SWARM Commands and Suggested Apps To Use](https://github.com/MaynardMiner/SWARM/wiki/Commands-&-Suggested-Apps)
    * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
+   * [HiveOS OC Tuning](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-OC-Tuning)
    * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
    * [Strategies](https://github.com/MaynardMiner/SWARM/wiki/Strategies)
