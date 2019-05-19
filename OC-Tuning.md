@@ -9,13 +9,6 @@ IMPORTANT NOTE: Obviously the OC-Nvidia.conf file is a huge file. It may be smar
   "Cards": "1070 1070 1070 1050ti 1050ti 1050ti 1070 1050ti 1050ti 1070 1070 1050ti 1050ti" 
 ```
 
-If you would like swarm to start fans on Windows startup- enter fan in % here:
-
-```
-"windows fan start": "70 70 75 75 70 75 70 70 75 70 70 70 70",
-```
-
-
 If Cards Is Not Empty: Defaults MUST Be Specified For ALL Cards! You cannot leave blank! "default" is settings used for algorithms left without any oc settings. Have "Cards" set will essentially "turn on" OC-Tuning
 
 ```
