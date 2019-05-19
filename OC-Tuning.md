@@ -1,5 +1,8 @@
 # Initializing / Starting OC Tuning #
-Leave "Cards": "" To not use OC tuning.
+
+The first step to enabling OC Tuning, is to set your default settings. Default settings are used when there is no specific algorithm profile available. It also enables OC Tuning altogether.
+
+Leave "Cards": "" To not use OC tuning, or to turn it off.
 
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
@@ -16,6 +19,18 @@ If Cards Is Not Empty: Defaults MUST Be Specified For ALL Cards! You cannot leav
      "Power": "150 150 150 75 75 75 150 75 75 150 150 75 75", 
      "Core": "100 100 100 100 100 100 100 100 100 100 100 100 100", 
      "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
+     "Fans": "75 75 75 75 75 75 75 75 75 75 75 75 75"
+     } 
+```
+
+You may elect to use only 1 value, which will set all cards to that value:
+
+```
+"default_NVIDIA1": {
+     "Power": "150", 
+     "Core": "100", 
+     "Memory": "100"
+     "Fans": "75 75 75 75 75 75 75 75 75 75 75 75 75"
      } 
 ```
 
@@ -38,7 +53,26 @@ Here is a sample for Multiple device groups:
         "Fans": "80 80"
     },
 ```
-Whenever there is no specific profile- These settings will be used to set OC. OC is done synchronously, and is timed to be done when GPUs are not working.
+
+Again, setting one value will set all cards in that group to specified value:
+
+``-Type NVIDIA1,NVIDIA2 -GPUDevices1 0,4 -GPUDevices2 1,2,3``
+
+```
+    "Cards": "1080ti 1070 1070 1070 1080ti",  ##List all cards
+    "default_NVIDIA1": {
+        "Power": "175",    ## Cards For NVIDIA1, which is 0,4
+        "Core": "100",
+        "Memory": "1000",
+        "Fans": "80"
+    },
+    "default_NVIDIA2": {
+        "Power": "150",   ## Cards for NVIDIA2, which is 1,2,3
+        "Core": "100",
+        "Memory": "1000",
+        "Fans": "80"
+    },
+```
 
 ## AMD Example (Linux). ##
 
@@ -60,6 +94,8 @@ This is identical to HiveOS aggressive overclocking:
     }
 ```
 
+Note: Singular values CAN be used.
+
 ## AMD Example (Windows):
 
 AMD Windows works differently:
@@ -68,7 +104,7 @@ CPU And Memory voltages are set across all P-States by default. You have three m
 
 ### Method 1: by dpm
 
-By specifying dpm, SWARM will use that P-State voltage as reference, and will set all voltages to the same voltage as state. By using
+By specifying dpm, SWARM will use that P-State voltage as reference, and will set all voltages to the same voltage as state. By using-
 
 ```
 dpm: 5 5 5 5
@@ -121,6 +157,7 @@ The temperatures for the states are preset to a reasonable default which is:
 
 So when P0 temperature is reached 55C the fan speed will be set to the first value, when 60C to the second value and so on. You can set one value for all GPUs or distinct values for each GPU.
 
+```
     Full example which is working okay for RX580:
 
     "default_AMD1": {
@@ -129,11 +166,25 @@ So when P0 temperature is reached 55C the fan speed will be set to the first val
       "core": "1150 1150 1150 1150 1150 1150",
       "memory": "2000;775 2000;775 2000;775 2000;775 2000;775 2000;775",
       "mdpm": "",
-      "fans": "20;30;50;65;80",
-      "target_temps": "60 60 60 60 60 60"  ## This parameter is manually added.
+      "fans": "20;30;50;65;80", ## Works for all cards
+      "target_temps": "60 60 60 60 60 60"  ## This parameter is manually added, but can be used.
+    }
+```
+
+```
+Another Working Example, using HiveOS Compatible Settings:
+
+    "default_AMD1": {
+      "dpm": "",
+      "v": "825 825 825 825 825 825",
+      "core": "1150 1150 1150 1150 1150 1150",
+      "memory": "2000 2000 2000 2000 2000 2000",
+      "mdpm": "2 2 2 2 2 2",
+      "fans": "80 80 80 80 80 80", ## Works for all cards
     }
 
-
+Note: Regardless of checking "Aggressive OC: Aggressive settings will ALWAYS be used.
+```
 
 
 ETHPill for dagger algos:
