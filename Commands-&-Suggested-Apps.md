@@ -102,6 +102,20 @@ Some useful commands to list here:
 
 Note: Not all ``get`` commands are finished. If you wish one expedited, contact developer.
 
+``bans``
+
+``bans`` allows you to remotely add a ban to your worker. It works by specifying [algorithm]:[pool/type/miner].
+
+example:
+
+``bans add cuckatoo31:NVIDIA1``
+``bans remove cuckaroo29:nicehash``
+
+You can specify a global ban, which works for everything, not just a specific pool/type/miner
+
+``bans add equihash_150/5``
+``bans remove veil``
+
 ``ps``
 
 ``ps`` is a powerful command for windows, that allows the user to run their own cmd/powershell command
@@ -122,15 +136,15 @@ start a process, like say turn on your VNC software, by using the cmd.exe action
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
 
-```mine```
+```mine``` (linux only)
 
 This command opens miner window. It is faster than typing the screen command. Also allows you to open window remotely if HiveOS profile is setup correctly.
 
-```pidinfo```
+```pidinfo``` (linux only)
 
 this command allows users to instantly pull up a screen that shows the background monitoring of SWARM, and its miner watchdog. This command is mainly used for debugging, but can be helpful if you are noticing issues with a miner being restarted constantly or crashing.
 
-```logdata```
+```background`` (linux only)
 
 This command allows users to instantly open the LogData screen, which is the script that is monitoring miners in which hashrates MUST be read via logs, and have no working API features. This command is mainly used for debugging, but is useful in helping the user troubleshoot stat issues that may occur from certain miners.
 
@@ -142,7 +156,7 @@ Example:
 
 ``nview get stats -N 30 -OnChange``
 
-This command will allow you to run a command ever "n" seconds, where "n" is the -N parameter. If you specify the -OnChange flag, SWARM will only update screen if the output is different from previous.
+This command will allow you to run a command every "n" seconds, where "n" is the -N parameter. If you specify the -OnChange flag, SWARM will only update screen if the output is different from previous.
 
 Here is an example photo of ```stats``` when correctly set up on site, to give you an idea of SWARM's remote capabilities:
 
