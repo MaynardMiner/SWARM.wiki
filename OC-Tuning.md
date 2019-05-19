@@ -3,7 +3,7 @@ Leave "Cards": "" To not use OC tuning.
 
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
-### NVIDIA Example
+## NVIDIA Example
 ```
 { 
   "Cards": "1070 1070 1070 1050ti 1050ti 1050ti 1070 1050ti 1050ti 1070 1070 1050ti 1050ti" 
@@ -40,7 +40,7 @@ Here is a sample for Multiple device groups:
 ```
 Whenever there is no specific profile- These settings will be used to set OC. OC is done synchronously, and is timed to be done when GPUs are not working.
 
-### AMD Example (Linux). ###
+## AMD Example (Linux). ##
 
 This is identical to HiveOS aggressive overclocking:
 
@@ -66,7 +66,7 @@ AMD Windows works differently:
 
 CPU And Memory voltages are set across all P-States by default. You have three methods in which you can set overclock:
 
-Method 1: by dpm
+### Method 1: by dpm
 
 By specifying dpm, SWARM will use that P-State voltage as reference, and will set all voltages to the same voltage as state. By using
 
@@ -76,7 +76,7 @@ dpm: 5 5 5 5
 
 P-states 1-7 will use the same voltage as P-State 5. If you do not wish to use this method. DO NOT SET dpm!
 
-Method 2: By Core Memory and Mdpm:
+### Method 2: By Core Memory and Mdpm:
 
 ```
 example:
@@ -88,7 +88,7 @@ mpdm: 2 2 2 2
 
 With this setting, you are setting the Core Clock for all P-States to 1200. You are setting Memory Clock for all P-States to 1100. You are setting all memory P-States to use the same voltage as Memory P-State 2.
 
-Method 3:
+### Method 3:
 
 You can set memory voltage and memory frequency together parameter:
 
@@ -112,7 +112,9 @@ mdpm: "",
 
 FAN SPEEDS
 
-You can set the Fan level for each Fan State separated by ;. The temperatures for the states are preset to a reasonable default which is:
+You can set the Fan level for each Fan State, as per HiveOS operation.
+Optionally- You can set a fan curve by using a ";" between each value. This does not work in HiveOS.
+The temperatures for the states are preset to a reasonable default which is:
 
 ```
      P0: 55C P1: 60C P2: 65C P3:68C P4:70C
