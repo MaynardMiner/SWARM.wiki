@@ -156,4 +156,4 @@ This command will allow you to run a command every "n" seconds, where "n" is the
 
 Here is an example photo of ```stats``` when correctly set up on site, to give you an idea of SWARM's remote capabilities:
 
-![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/Build/Data/unknown.png)
+![alt text](https://github.com/MaynardMiner/SWARM/blob/master/build/data/unknown.png)
