@@ -1,9 +1,5 @@
 Notes On OC-Configuration: Leave "Cards": "" To not use OC tuning.
 
-AMD: OC works in linux version, but now Windows.
-
-NVIDIA: OC works in both versions.
-
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
 IMPORTANT NOTE: Obviously the OC-Nvidia.conf file is a huge file. It may be smart to save the blank copy before editing in case you are like me, and are prone to making typos. All { } [ ]" " : , characters must remain in tact, or miner will generate errors!
