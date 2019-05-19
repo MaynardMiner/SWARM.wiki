@@ -1,0 +1,24 @@
+# Using HiveOS Algorithm Profiles For OC #
+
+## Requirements ##
+
+ -API Key made that is bound to the same IP address as your worker.
+ -Arguments -Type NVIDIA2,NVIDIA3 is not used. 
+ -No OC profiles in SWARM is set.
+ -Cannot use -Type AMD1,NVIDIA2 together.
+ -SWARM can be only miner in use on HiveOS.
+
+
+## Setup ##
+
+After generating api key through HiveOS account settings- Place that copied key into an argument in SWARM
+
+   ``-API_Key [You API Generated Key]``
+
+
+## Usage ##
+
+Swarm will contact HiveOS if the algorithm set by HiveOS is not the algorithm it is switching to.
+If no algorithm is specified- SWARM will set HiveOS's oc profile to its default profile.
+SWARM will check oc logs for up to 15 seconds after sending oc change notification to HiveOS.
+If the logs have not changed- It gives up, and continues.
