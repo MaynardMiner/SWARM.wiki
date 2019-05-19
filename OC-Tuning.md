@@ -47,6 +47,16 @@ Whenever there is no specific profile- These settings will be used to set OC. OC
   "Cards": "RX580 RX580 Vega56 Vega64" 
 ```
 
+```
+    "default_AMD1": {
+        "dpm": "5 5 5 5",
+        "v": "925 925 1100 1100",
+        "core": "1150 1150 1250 1250",
+        "mem": "1200 1200 1100 1100",
+        "mdpm": "2 2 3 3",
+        "fans": "75 75 80 80"
+    }
+```
 
 
 
