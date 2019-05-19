@@ -1,15 +1,15 @@
-Notes On OC-Configuration: Leave "Cards": "" To not use OC tuning.
+## Initializing / Starting OC Tuning ##
+Leave "Cards": "" To not use OC tuning.
 
 For Cards: Enter as shown below in "Cards" example P-Model Cards Must Be Specified As Such: P106-100 P106-090 P104-100 P102-100 If you require more p-model cards- Contact Developer.
 
-IMPORTANT NOTE: Obviously the OC-Nvidia.conf file is a huge file. It may be smart to save the blank copy before editing in case you are like me, and are prone to making typos. All { } [ ]" " : , characters must remain in tact, or miner will generate errors!
-
+## NVIDIA Example
 ```
 { 
   "Cards": "1070 1070 1070 1050ti 1050ti 1050ti 1070 1050ti 1050ti 1070 1070 1050ti 1050ti" 
 ```
 
-If Cards Is Not Empty: Defaults MUST Be Specified For ALL Cards! You cannot leave blank! "default" is settings used for algorithms left without any oc settings. Have "Cards" set will essentially "turn on" OC-Tuning
+If Cards Is Not Empty: Defaults MUST Be Specified For ALL Cards! You cannot leave blank! "default" is settings used for algorithms left without any oc settings. Have "Cards" set will essentially "turn on" OC-Tuning.
 
 ```
 "default_NVIDIA1": {
@@ -18,6 +18,40 @@ If Cards Is Not Empty: Defaults MUST Be Specified For ALL Cards! You cannot leav
      "Memory": "1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000" 
      } 
 ```
+
+Here is a sample for Multiple device groups: 
+
+``-Type NVIDIA1,NVIDIA2 -GPUDevices1 0,4 -GPUDevices2 1,2,3``
+
+```
+    "Cards": "1080ti 1070 1070 1070 1080ti",  ##List all cards
+    "default_NVIDIA1": {
+        "Power": "175 175",    ## Cards For NVIDIA1, which is 0,4
+        "Core": "100 100",
+        "Memory": "1000 1000",
+        "Fans": "80 80"
+    },
+    "default_NVIDIA2": {
+        "Power": "150 150 150",   ## Cards for NVIDIA2, which is 1,2,3
+        "Core": "100 100",
+        "Memory": "1000 1000",
+        "Fans": "80 80"
+    },
+```
+Whenever there is no specific profile- These settings will be used to set OC. OC is done synchronously, and is timed to be done when GPUs are not working.
+
+### AMD Example (Linux).
+
+```
+{ 
+  "Cards": "RX580 RX580 Vega56 Vega64" 
+```
+
+
+
+
+
+
 
 ETHPill for dagger algos:
 
