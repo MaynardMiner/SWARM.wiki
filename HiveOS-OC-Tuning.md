@@ -11,6 +11,10 @@
 
 ## Setup ##
 
+First you must generate an API key- On Website, navigate to:
+
+Account > Authentication Tokens > Personal Tokens > Generate new Personal API-Token
+
 After generating api key through HiveOS account settings- Place that copied key into an argument in SWARM
 
    ``-API_Key [You API Generated Key]``
