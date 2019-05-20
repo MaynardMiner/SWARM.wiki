@@ -2,11 +2,13 @@
 
 ## Requirements ##
 
+ (Note- These are HiveOS limitations, not SWARM limitations.)
+
  * HiveOS Personal API-Token.
  * Arguments -Type NVIDIA2,NVIDIA3 is not used. 
  * No OC profiles in SWARM is set.
  * Cannot use -Type AMD1,NVIDIA2 together.
- * SWARM can be only miner in use on HiveOS.
+ * SWARM can be only miner in use on worker.
 
 
 ## Setup ##
