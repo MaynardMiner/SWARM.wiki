@@ -2,7 +2,7 @@
 
 ## Requirements ##
 
- * API Key made that is bound to the same IP address as your worker.
+ * HiveOS Personal API-Token.
  * Arguments -Type NVIDIA2,NVIDIA3 is not used. 
  * No OC profiles in SWARM is set.
  * Cannot use -Type AMD1,NVIDIA2 together.
