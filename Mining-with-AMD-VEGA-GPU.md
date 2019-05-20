@@ -1,6 +1,6 @@
 **AMD VEGA**
 
-It is possible to mine with AMD Vega Gpu's with SWARM. With HiveOS, you would use the special Vega image. Windows requires drivers 19.1.1+ (installed over 18.6.1).
+It is possible to mine with AMD Vega Gpu's with SWARM. With HiveOS, you would use the special Vega image. Windows requires drivers 19.1.1+.
 
 SWARM requires no further optimization while using that image- SWARM will auto-detect, and work accordingly.
 
