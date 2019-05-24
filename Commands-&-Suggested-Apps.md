@@ -51,11 +51,11 @@ Launching this commands allows you to get the current NVIDIA oc settings for the
 
 ```clear_profits```
 
-This setting will clear all historical pool profit stats for miner. It does not clear benchmarks, only pool historical data.
+This setting will clear all historical pool profit stats for miner. It does not clear benchmarks, only pool historical data. NOTE: SHOULD ONLY RUN WHEN SWARM IS NOT RUNNING!
 
 ```clear_watts```
 
-This setting will reset the watt/day, and restore it to default/original. This is only applicable if ```-WattOMeter Yes``` was specified.
+This setting will reset the watt/day, and restore it to default/original. This is only applicable if ```-WattOMeter Yes``` was specified. NOTE: SHOULD ONLY RUN WHEN SWARM IS NOT RUNNING!
 
 ```version```
 ```[ Commands: query update ]```
