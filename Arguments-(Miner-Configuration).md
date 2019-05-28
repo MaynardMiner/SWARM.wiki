@@ -26,8 +26,16 @@ A full list of arguments is here:
 
 If you wish to use HiveOS, add ``-Farm_Hash xxxxxxxxxxxxxxxxxxxxxxx`` , Once Background agent launches, worker should appear in HiveOS. You can then create a flight sheet for SWARM, and launch it.
 
-Note on additional arguments for AMD:
+## JSON Configuration ##
 
--If you are experiencing issue with AMD:
+SWARM can run using a .json instead of arguments.
 
-Use ``-CLPlatform [0,1,2]``, and that may help. The issue may be that SWARM is incorrectly detecting CLplatform. However, I have had no recent reports of it doing so.
+### [SWARM default JSON config file](https://github.com/MaynardMiner/SWARM/blob/master/config/parameters/default.json)
+
+## HiveOS Flight Sheet ##
+
+HiveOS Flight can accept a .json for arguments. Upon starting, it will create a file name config.json in main directory, which is what SWARM will use for user parameters.
+
+## Manual Start ##
+
+If using Windows or Linux, and you are not using HiveOS flight sheets, you can still use .json. You only need to simply create the file "config.json" but copy/pasting the contents of default.json (listed above), and changing parameters to your desired setup.
