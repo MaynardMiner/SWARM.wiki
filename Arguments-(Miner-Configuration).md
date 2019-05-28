@@ -1,6 +1,4 @@
-
-
-Miner Arguments
+##SWARM Arguments##
 
 Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box (HiveOS).
 
@@ -18,7 +16,7 @@ Open SWARM.bat file, and edit arguments. Launch the .bat file. SWARM will handle
 
 A full list of arguments is here:
 
-[SWARM help file for arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt)
+### [SWARM help file for arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt) ###
 
 ### Sample Starting Arguments ###
 
