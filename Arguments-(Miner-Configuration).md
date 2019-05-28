@@ -1,4 +1,6 @@
-##SWARM Arguments##
+# A full list of arguments is here: #
+
+SWARM help file for arguments
 
 Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box (HiveOS).
 
