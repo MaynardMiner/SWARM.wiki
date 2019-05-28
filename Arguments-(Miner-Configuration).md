@@ -1,4 +1,4 @@
-### FOR A FULL LIST OF ARGUMENTS: PLEASE GO HERE-#
+### FOR A FULL LIST OF ARGUMENTS: PLEASE GO HERE-
 
 ### [SWARM help file for arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt) ###
 
