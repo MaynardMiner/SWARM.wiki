@@ -12,8 +12,7 @@ Here is the code you have made:
 
 ```
 invoke-expression "nvidia-smi" | Tee-Object -Variable NVSMI | Out-Null
-$NVSMI | Out-Host
-$NVSMI | Out-File ".\nvsmi_data.txt" -Append
+$NVSMI | Out-Host | Out-File ".\nvsmi_data.txt" -Append
 ```
 
 You would like this to run in a loop.
