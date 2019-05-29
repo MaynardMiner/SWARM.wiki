@@ -6,7 +6,7 @@ Powershell uses a system of modules to add/remove functions and features to its 
 
 ### Use/Case Demonstration.
 
-Lets say you wish to document NVIDIA GPU activity, over time. You would like to create a script that will occasionally record ``nvidia-smi`` and write it to file. Instead of writing a separate script that run independently of SWARM, SWARM give you the ability to add this codebase directly to SWARM via the ``modules`` command.
+Lets say you wish to document NVIDIA GPU activity, over time. You would like to create a script that will occasionally record ``nvidia-smi`` and write it to file. Instead of writing a separate script that runs independently of SWARM, SWARM gives you the ability to add this codebase directly to SWARM via the ``modules`` command.
 
 Here is the code you have made:
 
