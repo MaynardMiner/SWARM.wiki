@@ -33,3 +33,4 @@ Section 5: Developing-
    * [API](https://github.com/MaynardMiner/SWARM/wiki/API)
    * [Developer's Corner](https://github.com/MaynardMiner/SWARM/wiki/Developer's-Corner)
    * [Developing Fee](https://github.com/MaynardMiner/SWARM/wiki/Developer-Fee)
+   * [Using Modules](https://github.com/MaynardMiner/SWARM/wiki/Modules)
