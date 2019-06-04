@@ -10,11 +10,11 @@ Coin/Wallet is irrelevant. You can basically enter whatever you want. Then navig
 
 From there you should see this window. Pool and URL are setup with arguments. However, Hive 2.0 requires those fields to not be empty. You can simply enter anything there. See photo below on how to setup miner. Just insert the name of the latest release, and the release tar.gz file link. Then insert your arguments in the bottom box:
 
-**FULL ARGUMENT LIST:**
+## FULL ARGUMENT LIST: ##
 
 https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
-**SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING:**
+## SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING: ##
 
 ```
 Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed
