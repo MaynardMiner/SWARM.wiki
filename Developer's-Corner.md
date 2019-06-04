@@ -1,3 +1,5 @@
+**Note: Some items in this article may be depreciated. I will update soon. Post Issue if you have a question on developing / adding SWARM to your project. **
+
 SWARM is capable of working in any *nix OS. Here are the fine points to work in integration:
 
 **Free Space**
