@@ -20,7 +20,7 @@ Open SWARM.bat file, and edit arguments. Launch the .bat file. SWARM will handle
 
 **NOTE** All arguments in [] are meant to be selected by user. I am simply listing the common options that can be used.
 
-``-RigName1 Swarm -Location [US/Europe/Asia] -PoolName [blockmasters,nlpool,ahashpool,blazepool,hashrefinery,phiphipool,zergpool,zpool] -Type [[AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Donate .5``
+``-RigName1 Swarm -Location [US/Europe/Asia] -PoolName [blockmasters,nlpool,ahashpool,blazepool,hashrefinery,phiphipool,zergpool,zpool] -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Donate .5``
 
 If you wish to use HiveOS, add ``-Farm_Hash xxxxxxxxxxxxxxxxxxxxxxx`` , Once Background agent launches, worker should appear in HiveOS. You can then create a flight sheet for SWARM, and launch it.
 
