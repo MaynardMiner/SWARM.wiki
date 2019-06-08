@@ -68,3 +68,4 @@ SWARM is setup just like you would any other miner. The only difference is that 
 ## Helpful Resources:
 * [SWARM Arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt)
 * [Commands through ssh](https://github.com/MaynardMiner/SWARM/wiki/Commands-&-Suggested-Apps)
+* [Understanding Config Directory](https://github.com/MaynardMiner/SWARM/wiki/Config-Directory)
