@@ -1,3 +1,5 @@
+##Helpful Apps
+
 In order to maximize performance of SWARM within HiveOS, you need to be able to modify/change SWARM files and settings. There are two applications that make this easy to do (These are suggest for OS's with a display installed. SMOS not advised!):
 
 ```
