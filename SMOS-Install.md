@@ -63,3 +63,7 @@ SWARM is setup just like you would any other miner. The only difference is that 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/smos.png)
 
 [photo link (To see full size)](https://github.com/MaynardMiner/SWARM/blob/master/build/data/smos.png)
+
+
+## Helpful Resources:
+* [SWARM Arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt)
