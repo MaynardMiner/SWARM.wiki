@@ -4,6 +4,7 @@
 
 Section 1: Setup-
    * [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-&-Unix-Install)
+   * [SMOS Setup](https://github.com/MaynardMiner/SWARM/wiki/SMOS-Install)
    * [Alternative Setup With Git](https://github.com/MaynardMiner/SWARM/wiki/Alternative-Setup-Through-Git)
    * [Windows Setup](https://github.com/MaynardMiner/SWARM/wiki/Windows-HiveOS)
    * [Configuration](https://github.com/MaynardMiner/SWARM/wiki/Config-Directory)
