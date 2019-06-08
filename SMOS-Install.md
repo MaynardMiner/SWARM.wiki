@@ -27,7 +27,7 @@ cd SWARM
 sudo ./install.sh
 ```
 
-SWARM is now installed on OS. Commands can be ran, and accepted, however SWARM itself will not start- It us must be activated.
+SWARM is now installed on OS. Commands can be ran, and accepted, however SWARM itself will not start- It must be activated.
 
 ## USING SWARM:
 
