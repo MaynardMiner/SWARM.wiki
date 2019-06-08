@@ -1,4 +1,4 @@
-# SWARM on SMOS:
+# SWARM on SMOS: (Will be implemented version 2.3.9)
 
 ## Installing SWARM On Simple Miner OS:
 
