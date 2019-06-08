@@ -1,4 +1,4 @@
-##Helpful Apps
+# Helpful Apps
 
 In order to maximize performance of SWARM within HiveOS, you need to be able to modify/change SWARM files and settings. There are two applications that make this easy to do (These are suggest for OS's with a display installed. SMOS not advised!):
 
@@ -11,11 +11,11 @@ sudo apt-get install gedit
 
 ```nautilus``` is a basic version of a file manager, comparable to Windows File Manager. Running the command in terminal opens a file manager that lets you navigate to /hive/custom/[SWARM.Version] to edit miner files easily as if you were working out of a Windows computer. By right clicking on a file, and selecting ```open with > gedit```, you are able to open a simple text based editor that allows you to change or customize files within SWARM.
 
-**Commands**
+# Commands
 
 SWARM has some integrated commands, that allows you to manage and view statics and debug/troubleshoot. It was designed in a manner in which it can be done remotely through HiveOS. These are the current command list. To use, simply type them into a terminal in your HiveOS while SWARM is running.
 
-**Remote Commands**
+## Remote Commands
 
 These are commands that can be done through the ```run command``` feature on HiveOS, meaning they can be performed remotely:
 
@@ -127,10 +127,10 @@ To use ``ps``
 This will allow you to run the get-process cmdlet from powershell, returning a list of processes.
 
 Note: Only commands that close and return output are allowed. If you run an executable, SWARM will wait until
-the exectuable finishes before continuing forward. This will take your worker offline. However you can still
+the executable finishes before continuing forward. This will take your worker offline. However you can still
 start a process, like say turn on your VNC software, by using the cmd.exe action ``ps start /c [path/to/exe]``.
 
-***Local Commands***
+## Local Commands
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
 
