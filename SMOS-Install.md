@@ -53,3 +53,11 @@ sudo set_swarm off
 ```
 
 When the rig is restarted- SWARM will no longer work / run. You must set it back on to use again.
+
+## SimpleMining.net
+
+### Group Config
+
+SWARM is setup just like you would any other miner. The only difference is that the miner does not matter. You can use any miner, the only thing that is important is setting the arguments. Here is a photo as example:
+
+![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/smos.png)
