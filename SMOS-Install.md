@@ -28,3 +28,28 @@ sudo ./install.sh
 ```
 
 SWARM is not installed on OS.
+
+## USING SWARM:
+
+### Activating SWARM
+
+SWARM can be turned on and off. Turning on SWARM, and the selected miner will be ignored, and SWARM will be ran instead. Using the supplied arguments/config from SMOS. While SWARM is activated: NO OTHER MINER will work! You must deactivate SWARM in order to use other miners again!
+
+### Turning SWARM ON:
+
+```
+### Activate SWARM
+sudo set_swarm on
+```
+When the rig is restarted- SWARM will start instead of any other miner.
+
+### Turning SWARM OFF:
+
+The process is identical-
+
+```
+### Deactivate SWARM
+sudo set_swarm off
+```
+
+When the rig is restarted- SWARM will no longer work / run. You must set it back on to use again.
