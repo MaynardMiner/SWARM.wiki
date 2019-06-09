@@ -2,6 +2,21 @@
 
 ## Installing SWARM On Simple Miner OS:
 
+SWARM should work on any operating system. However, due to the nature of how simple mining OS works, and how it start/runs miners- I developed 'alternative' scripts that will allow SWARM to integrate with SMOS. SWARM 'modifies' the code, which does the following:
+
+1.) Starts an instance of pwsh in order to start the script.
+2.) Deliberately 'skips' over removing temp miner dir, and downloading miner again. SWARM handles this internally.
+3.) modifies config.json sent by simplemining.net to set the miner path to /root/SWARM/startup.ps1.
+4.) /root/swarm_mode.txt is generated. When the contents of file is "Yes", SWARM is on. "No", SWARM is off.
+5.) xminer.sh is changed to xminer_old.sh, and a modified script is injected. xminer_old reverts back to xminer.sh when SWARM is off.
+
+**Note on SWARM runtime:**
+* SWARM commands are all root commands, and therefor require root privileges.
+* Example: ``get stats`` should be ran as ``sudo get stats``.
+* SWARM's main screen is assigned ownership by ``miner``, as SMOS normally operates.
+* SWARM's other screens, such as mining screens, background agent, and oc are owned by ``sudo``.
+* Running ``sudo screen -ls`` allows you to see active screen from SWARM. ``screen -r [name]`` attaches them.
+
 Running SWARM on SMOS is fairly easy- Here is step-by-step command to do so:
 
 ### Remove Previous Versions: 
