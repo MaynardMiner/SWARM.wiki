@@ -83,6 +83,13 @@ SWARM is setup just like you would any other miner. The only difference is that 
 
 [photo link (To see full size)](https://github.com/MaynardMiner/SWARM/blob/master/build/data/smos.png)
 
+## Why does everything run in root?
+
+I have had many people ask my why SWARM must operate in root. There are features such as ``-SWARM_MODE`` that will synchronize time with other users. Also, SWARM has the ability to control OC, and record GPU information, so if which require root privileges. SWARM also creates symlinks, exports libraries, and does other things that may require elevated privileges.
+
+The most important reason, is that SWARM generates scripts for each machine it is working on, and does it on demand. This allows users to test settings, and run miners independently of SWARM with SWARM settings to trouble shoot issues.
+
+SWARM is meant to work with as many OS's possible, and the easiest way to do this is to simply design it to operate with root privileges. The codebase is transparent, and open sourced- No hacks or viruses.
 
 ## Helpful Resources:
 * [SWARM Arguments](https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt)
