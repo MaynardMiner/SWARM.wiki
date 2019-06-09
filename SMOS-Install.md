@@ -33,7 +33,7 @@ SWARM is now installed on OS. Commands can be ran, and accepted, however SWARM i
 
 ### Activating SWARM
 
-SWARM can be turned on and off. Turning on SWARM, and the selected miner will be ignored, and SWARM will be ran instead. Using the supplied arguments/config from SMOS. While SWARM is activated: NO OTHER MINER will work! You must deactivate SWARM in order to use other miners again!
+SWARM can be turned on and off. Turning on SWARM, and the selected miner will be ignored, and SWARM will be ran instead- Using the supplied arguments/config from SMOS. While SWARM is activated: NO OTHER MINER will work! You must deactivate SWARM in order to use other miners again!
 
 ### Turning SWARM ON:
 
