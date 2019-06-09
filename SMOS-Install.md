@@ -5,9 +5,13 @@
 SWARM should work on any operating system. However, due to the nature of how simple mining OS works, and how it start/runs miners- I developed 'alternative' scripts that will allow SWARM to integrate with SMOS. SWARM 'modifies' the code, which does the following:
 
 1.) Starts an instance of pwsh in order to start the script.
+
 2.) Deliberately 'skips' over removing temp miner dir, and downloading miner again. SWARM handles this internally.
+
 3.) modifies config.json sent by simplemining.net to set the miner path to /root/SWARM/startup.ps1.
+
 4.) /root/swarm_mode.txt is generated. When the contents of file is "Yes", SWARM is on. "No", SWARM is off.
+
 5.) xminer.sh is changed to xminer_old.sh, and a modified script is injected. xminer_old reverts back to xminer.sh when SWARM is off.
 
 **Note on SWARM runtime:**
