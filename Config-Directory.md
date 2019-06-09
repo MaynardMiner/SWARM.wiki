@@ -129,13 +129,16 @@ Oc is for oc tuning. Consult the oc wiki for how to set the default oc, and acti
 ```
 Protip:
 
-SWARM has a feature in which during benchmarking, it pulls the log file (if available), 
-and searches for any lines that contain the works difficulty or algorithm.
+SWARM has a feature in which during benchmarking, it pulls the log file 
+(if available), and searches for any lines that contain the works 
+difficulty or intensity.
 
 If it find any, it saves a log of these lines.
 
-The location of these small logs are within the miner file, located in the bin folder.
+The location of these small logs are within the miner file, 
+located in the bin folder.
 
-This does not work for all miners, but it may help you see what default intensities, and
-difficulties the miner was running at, which is useful for helping you fine tune your miners.
+This does not work for all miners, but it may help you see what default 
+intensities, anddifficulties the miner was running at, which is useful 
+for helping you fine tune your miners.
 ```
