@@ -2,7 +2,7 @@
 
 ## Installing SWARM On Simple Miner OS:
 
-SWARM should work on any operating system. However, due to the nature of how simple mining OS works, and how it start/runs miners- I developed 'alternative' scripts that will allow SWARM to integrate with SMOS. SWARM 'modifies' the code, which does the following:
+SWARM should work on any operating system. However, due to the nature of how simple mining OS works, and how it start/runs miners- I developed 'alternative' scripts that will allow SWARM to integrate with SMOS. SWARM 'modifies' small pieces of the SMOS codebase, which does the following:
 
 1.) Starts an instance of pwsh in order to start the script.
 
