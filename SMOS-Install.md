@@ -14,7 +14,7 @@ SWARM should work on any operating system. However, due to the nature of how sim
 
 5.) xminer.sh is changed to xminer_old.sh, and a modified script is injected. xminer_old reverts back to xminer.sh when SWARM is off.
 
-**Note on SWARM runtime:**
+**Notes on SWARM runtime:**
 * SWARM commands are all root commands, and therefor require root privileges.
 * Example: ``get stats`` should be ran as ``sudo get stats``.
 * SWARM's main screen is assigned ownership by ``miner``, as SMOS normally operates.
