@@ -85,7 +85,7 @@ SWARM is setup just like you would any other miner. The only difference is that 
 
 ## Why does everything run in root?
 
-I have had many people ask my why SWARM must operate in root. There are features such as ``-SWARM_MODE`` that will synchronize time with other users. Also, SWARM has the ability to control OC, and record GPU information, so if which require root privileges. SWARM also creates symlinks, exports libraries, and does other things that may require elevated privileges.
+I have had many people ask my why SWARM must operate in root. There are features such as ``-SWARM_MODE`` that will synchronize time with other users. Also, SWARM has the ability to control OC, and record GPU information, which may require root privileges. SWARM also creates symlinks, exports libraries, and does other things that may require elevated privileges.
 
 The most important reason, is that SWARM generates scripts for each machine it is working on, and does it on demand. This allows users to test settings, and run miners independently of SWARM with SWARM settings to trouble shoot issues.
 
