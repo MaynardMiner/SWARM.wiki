@@ -11,30 +11,35 @@ There are items in the config folder to which specify the same parameters as arg
 The folder labeled "config" contains all the possible user adjustable configurations within SWARM. SWARM can be heavily modified to user specifications. Each folder contains a certain configuration for SWARM. I will quickly explain each folder and its related settings:
 
 ```
+asic
+This allows you to set multiple asic rigs for SWARM to control. This is detailed in another wiki article.
+```
+
+```
 miners
 The miners folder contains the configuration files for all miners within SWARM. 
-How to modify them, and what each parameter means will be explained in detail 
-later in this wiki.
+How to modify them, can be found in the README.md located in the directory. It
+is also detailed further in another wiki article.
 ```
+
 ```
 pools
 Pools contains the configuration for pool naming. Most of the pools use the 
 same name for algorithms, but if they change, the naming convention is different, 
 or a new algorithm appears: This file determines what algorithms/naming conventions 
-to search for across pools. Users can add or remove items as necessary. Users can also
-prohibit certain algorithms or certain miners from a pool in pool-algos.json. As well
-as set HiveOS names for HiveOS website. User created BANS are stored here, as they
-are instituted at the Pool Level.
+to search for across pools. Some pools use different names as other, this file covers
+these different names. Also, specific bans for miners/device group/pools can be set here.
 ```
+
 ```
 oc
 oc folder contains the default oc settings for SWARM, if you choose to use the 
 oc tuning option that is built into SWARM. There is a sample .json which explains 
 how to properly fill out form. By filling out this form- You enable SWARM to 
 manage your oc settings. Leaving it blank, and SWARM will not manage your oc 
-settings. Currently, AMD works for both linux and windows versions. NVIDIA works
-for linux and Windows, but fan control does not work for RTX cards.
+settings. It is detailed in the README.md located in the folder.
 ```
+
 ```
 parameters
 parameters are the recorded user arguments for SWARM. There can be up to three 
@@ -56,12 +61,14 @@ each algorithm, if the user specified -WattOMeter Yes. Users can also manually
 modify this .json, including changing the Kw/Hr parameter. There is another wiki 
 available on power settings.
 ```
+
 ```
 update
 This contains the path/url information for all miners in SWARM. When SWARM 
 initiates a download/update- The information contained in these .jsons are 
 used to gather miners online and build SWARM.
 ```
+
 ```
 wallets
 wallets.json allows users to be more specific with altwallets, allowing users
