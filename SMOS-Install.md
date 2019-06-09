@@ -19,7 +19,7 @@ SWARM should work on any operating system. However, due to the nature of how sim
 * Example: ``get stats`` should be ran as ``sudo get stats``.
 * SWARM's main screen is assigned ownership by ``miner``, as SMOS normally operates.
 * SWARM's other screens, such as mining screens, background agent, and oc are owned by ``root``.
-* Running ``sudo screen -ls`` allows you to see active screen from SWARM. ``screen -r [name]`` attaches them.
+* Running ``sudo screen -ls`` allows you to see active screen from SWARM. ``sudo screen -r [name]`` attaches them.
 
 Running SWARM on SMOS is fairly easy- Here is step-by-step command to do so:
 
