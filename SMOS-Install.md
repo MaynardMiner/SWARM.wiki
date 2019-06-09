@@ -12,7 +12,7 @@ SWARM should work on any operating system. However, due to the nature of how sim
 
 4.) /root/swarm_mode.txt is generated. When the contents of file is "Yes", SWARM is on. "No", SWARM is off.
 
-5.) xminer.sh is changed to xminer_old.sh, and a modified script is injected. xminer_old reverts back to xminer.sh when SWARM is off.
+5.) xminer.sh is changed to xminer_old.sh, and a modified script is injected. xminer_old reverts back to xminer.sh when SWARM is off. ``sudo set_swarm off``
 
 **Notes on SWARM runtime:**
 * SWARM commands are all root commands, and therefor require root privileges.
