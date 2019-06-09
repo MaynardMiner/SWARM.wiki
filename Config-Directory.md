@@ -12,7 +12,8 @@ The folder labeled "config" contains all the possible user adjustable configurat
 
 ```
 asic
-This allows you to set multiple asic rigs for SWARM to control. This is detailed in another wiki article.
+This allows you to set multiple asic rigs for SWARM to control. 
+This is detailed in another wiki article.
 ```
 
 ```
@@ -28,7 +29,8 @@ Pools contains the configuration for pool naming. Most of the pools use the
 same name for algorithms, but if they change, the naming convention is different, 
 or a new algorithm appears: This file determines what algorithms/naming conventions 
 to search for across pools. Some pools use different names as other, this file covers
-these different names. Also, specific bans for miners/device group/pools can be set here.
+these different names. Also, specific bans for miners/device group/pools 
+can be set here.
 ```
 
 ```
