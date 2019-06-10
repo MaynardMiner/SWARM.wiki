@@ -4,9 +4,9 @@
 
 Miner arguments are added to either ```swarm```(UNIX), ```SWARM.bat```(Windows), or on miner flight sheet in extra config arguments box (HiveOS).
 
-### HIVEOS ###
+### HIVEOS/SMOS ###
 
-No launch necessary. HiveOS launched program for you. You simply need to add arguments to your flight sheet. If you are lost on which arguments to use / add- both ./swarm and ./swarm.bat have "cheat" sheet of starting arguments.
+No launch necessary. HiveOS launched program for you. You simply need to add arguments to your flight sheet/Group. If you are lost on which arguments to use / add- both ./swarm and ./swarm.bat have "cheat" sheet of starting arguments.
 
 ### Linux ###
 
