@@ -227,13 +227,15 @@ Users are able to run most of the commands they would through command line using
 Examples:
 
 ```
-http://localhost:4099/clear_watts
+/clear_watts
 ```
 
 ```
-http://localhost:4099/get&stats
+/get&stats
 ```
 
 ```
-http://localhost:4099/benchmark&miner&t-rex-1
+/benchmark&miner&t-rex-1
 ```
+
+All output of the command executed will return back in .json format.
