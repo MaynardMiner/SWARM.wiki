@@ -224,18 +224,12 @@ Example:
 
 Users are able to run most of the commands they would through command line using html API. If the command would normally require spaces, you would 'fill' in the spaces with "&"
 
-Examples:
+### Examples:
 
-```
-/clear_watts
-```
+``/clear_watts``
 
-```
-/get&stats
-```
+``/get&stats``
 
-```
-/benchmark&miner&t-rex-1
-```
+``/benchmark&miner&t-rex-1``
 
 All output of the command executed will return back in .json format.
