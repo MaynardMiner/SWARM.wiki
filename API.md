@@ -219,7 +219,7 @@ Example:
     ]
    }
 ]
-
+```
 ## Commands Through API
 
 Users are able to run most of the commands they would through command line using html API. If the command would normally require spaces, you would 'fill' in the spaces with "&"
