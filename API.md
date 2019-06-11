@@ -1,16 +1,16 @@
-**SWARM API**
+# SWARM API
 
-**Endpoints**
+## Endpoints
 
 http://localhost:4099
 
-**Global security**
+### Global security
 
 if -APIPassword argument is set, then new endpoint becomes:
 
 http://localhost:4099/[password]/
 
-**Remote Endpoint (if -Remote yes was set)**
+### Remote Endpoint (if -Remote yes was set)
 
 http://ip.address:4099/[password]/
 
@@ -219,3 +219,21 @@ Example:
     ]
    }
 ]
+
+## Commands Through API
+
+Users are able to run most of the commands they would through command line using html API. If the command would normally require spaces, you would 'fill' in the spaces with "&"
+
+Examples:
+
+```
+http://localhost:4099/clear_watts
+```
+
+```
+http://localhost:4099/get&stats
+```
+
+```
+http://localhost:4099/benchmark&miner&t-rex-1
+```
