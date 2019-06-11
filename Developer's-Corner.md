@@ -108,7 +108,7 @@ Most configuration details are changed/formatted into .json within the config fo
 
 **API Stats**
 
-As of 1.8.7 ``http://localhost:4099/getats`` will produce the current stats of the miner's SWARM is using. This is easier than attempting to gather the miner stats yourself. See API section of Wiki for more details.
+As of 1.8.7 ``http://localhost:4099/getstats`` will produce the current stats of the miner's SWARM is using. This is easier than attempting to gather the miner stats yourself. See API section of Wiki for more details. This is assuming user has enabled HTML api.
 
 **Lite Mode**
 
