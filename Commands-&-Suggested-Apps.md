@@ -68,7 +68,7 @@ version allows you to remotely view/update current mining applications with SWAR
 
 Allows you to view the current available miners, along with the current specified version.
 
-```version update [miner] [exectuable] [version number] [uri]```
+```version update [miner] [version number] [uri]```
 
 That is the proper command schema to update a miner. The ``[miner]`` should be the name of
 the miner as pulled from ``version query`` command. If you wish to download from SWARM repository
