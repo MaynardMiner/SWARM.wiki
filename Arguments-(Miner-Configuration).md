@@ -22,7 +22,7 @@ Open SWARM.bat file, and edit arguments. Launch the .bat file. SWARM will handle
 
 ``-RigName1 Swarm -Location [US/Europe/Asia] -PoolName [blockmasters,nlpool,ahashpool,blazepool,hashrefinery,phiphipool,zergpool,zpool] -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Donate .5``
 
-If you wish to use HiveOS, add ``-Farm_Hash xxxxxxxxxxxxxxxxxxxxxxx`` , Once Background agent launches, worker should appear in HiveOS. You can then create a flight sheet for SWARM, and launch it.
+If you wish to use HiveOS, add ``-Hive_Hash xxxxxxxxxxxxxxxxxxxxxxx`` , Once Background agent launches, worker should appear in HiveOS. You can then create a flight sheet for SWARM, and launch it.
 
 ## JSON Configuration ##
 
