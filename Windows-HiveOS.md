@@ -16,7 +16,7 @@ To start SWARM and synchronize with HiveOS- You must do the following:
  
 Open .bat file:
 
--Specify ``-Farm_Hash`` argument with your farm's farm hash. See HiveOS website on how to attain your account's farm hash.
+-Specify ``-Hive_Hash`` argument with your farm's farm hash. See HiveOS website on how to attain your account's farm hash.
 
 -Adjust/modify remaining arguments to your specifications.
 
