@@ -14,6 +14,12 @@
 ![](https://github.com/MaynardMiner/SWARM/blob/master/build/data/zerg1.png)
 
 ## Configure Custom Miner
+* In Photo above, click on the yellow "setup miner config"
+* Go to latest SWARM release, copy link for tar.gz for
+  that release (recommend to not use releases marked "pre-release")
+  [SWARM RELEASES GO HERE](https://github.com/MaynardMiner/SWARM/releases)
 
+* You will see a window like the following:
+  ![](https://github.com/MaynardMiner/SWARM/blob/master/build/data/zerg2.png)
 
-
+  * This is a key for the window:
