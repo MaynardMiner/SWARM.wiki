@@ -7,6 +7,7 @@
   * Follow instructions to install HiveOS onto rig.
     * Note: Linux can be overwhelming for first time users,
       but it becomes fairly easy to use once learning the basics.
+      However, sometimes the hardest part is getting started.
       There is a discord support group to help users, both HiveOS
       and SWARM (see readme).
 
