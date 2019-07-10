@@ -35,12 +35,15 @@
 * In the Custom Miner Window at bottom, there is "Extra Config Arguments" section. 
 * This is the section that you will enter arguments for SWARM.
 
-** WHAT YOU WILL NEED / KEY FOR ARGUMENTS **
+**WHAT YOU WILL NEED / KEY FOR ARGUMENTS**
 
-[YOUR BTC WALLET] = Your BTC address
-[YOUR GPU TYPE] = Either AMD1 or NVIDIA1. If using both, then this is AMD1,NVIDIA2.
-[YOUR RIG NICKNAME] = The name you wish to give to your rig for zergpool.
-[YOUR LOCATION] = Either of the following (only one): EUROPE, US , ASIA.
+**[YOUR BTC WALLET] = Your BTC address**
+
+**[YOUR GPU TYPE] = Either AMD1 or NVIDIA1. If using both, then this is AMD1,NVIDIA2.**
+
+**[YOUR RIG NICKNAME] = The name you wish to give to your rig for zergpool.**
+
+**[YOUR LOCATION] = Either of the following (only one): EUROPE, US , ASIA.**
 
 Once you have figured out these items- You will fill "Extra Config Arguments" box with the following:
 
