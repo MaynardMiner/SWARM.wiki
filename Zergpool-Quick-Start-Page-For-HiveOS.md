@@ -65,7 +65,7 @@ If you wish to use LTC, you can use. However, you will have to add ``-PasswordCu
 that the wallet is LTC wallet. By default -PasswordCurrency1 is BTC
 
 ```
--Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -PasswordCurrency1 LTC
+-Wallet1 3CDJNfdWX8m2NwuGUV3nhXHXEeLygMXoAj -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -PasswordCurrency1 LTC
 ```
 
 ## Save flight sheet and launch
