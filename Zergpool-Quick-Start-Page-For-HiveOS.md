@@ -47,12 +47,12 @@
 
 Once you have figured out these items- You will fill "Extra Config Arguments" box with the following:
 
--Wallet1 [YOUR BTC WALLET] -Type [YOUR GPU TYPE] -Rigname1 [YOUR RIG NICKNAME] -PoolName zergpool -Donate .5
+-Wallet1 [YOUR BTC WALLET] -Type [YOUR GPU TYPE] -Rigname1 [YOUR RIG NICKNAME] -PoolName zergpool -Donate .5 -Location [YOUR LOCATION]
 
 A full example:
 
 ```
--Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5
+-Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -Location US
 ```
 
 If you wish to use LTC, you can use -AltWallet1 and -AltPassword1 arguments. (Must still specify -Wallet1, even
