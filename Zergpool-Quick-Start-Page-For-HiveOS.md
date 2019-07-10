@@ -4,6 +4,11 @@
 * Go To: https://the.hiveos.farm/login
   * Make a new account.
   * Start a new farm.
+  * Follow instructions to install HiveOS onto rig.
+    * Note: Linux can be overwhelming for first time users,
+      but it becomes fairly easy to use once learning the basics.
+      There is a discord support group to help users, both HiveOS
+      and SWARM (see readme).
 
 ## Create Your First Flight Sheet
 * Coin : Can be anything. (BTC suggested)
