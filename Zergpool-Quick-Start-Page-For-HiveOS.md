@@ -22,4 +22,51 @@
 * You will see a window like the following:
   ![](https://github.com/MaynardMiner/SWARM/blob/master/build/data/zerg2.png)
 
-  * This is a key for the window:
+  * This is step-by-step how to edit window:
+    * Paste the tar.gz release in the "Installation URL" section
+      * This will auto-complete the "Miner Name" window.
+    * Leave Hash Algorithm Empty.
+    * Wallet and worker template- enter "none" (anything can be entered here, but cannot be blank)
+    * Pool Url- enter "none" (anything can be entered here, but cannot be blank.)
+    * Pass- enter "none" (anything can be entered here, but cannot be blank.)
+    * Last section: Extra Config Arguments, see next section.
+
+## Arguments
+* In the Custom Miner Window at bottom, there is "Extra Config Arguments" section. 
+* This is the section that you will enter arguments for SWARM.
+
+** WHAT YOU WILL NEED / KEY FOR ARGUMENTS **
+
+[YOUR BTC WALLET] = Your BTC address
+[YOUR GPU TYPE] = Either AMD1 or NVIDIA1. If using both, then this is AMD1,NVIDIA2.
+[YOUR RIG NICKNAME] = The name you wish to give to your rig for zergpool.
+[YOUR LOCATION] = Either of the following (only one): EUROPE, US , ASIA.
+
+Once you have figured out these items- You will fill "Extra Config Arguments" box with the following:
+
+-Wallet1 [YOUR BTC WALLET] -Type [YOUR GPU TYPE] -Rigname1 [YOUR RIG NICKNAME] -PoolName zergpool -Donate .5
+
+A full example:
+
+```
+-Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5
+```
+
+If you wish to use LTC, you can use -AltWallet1 and -AltPassword1 arguments. (Must still specify -Wallet1, even
+if it not being used!)
+
+```
+-Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -AltWallet1 78bcf537fe46102782ab65ce848512b583f53535466db86f856c318cf690f24a -AltPassword1 LTC
+```
+
+## Save flight sheet and launch
+* "Click "Create Flight Sheet" button. The flight sheet is now saved on your farm.
+
+### To Launch
+* Install HiveOS onto your mining rig.
+* Start your mining rig, and wait for it to connect to your farm.
+* Go to the rig, go to the "Flight Sheet" tab.
+* Select your flight sheet, and apply it to rig, by clicking the "Rocket" icon.
+
+SWARM should install. In awhile (may take a few minutes), you should see SWARM begin the process of
+benchmarking miners, and hashrates on your worker.
