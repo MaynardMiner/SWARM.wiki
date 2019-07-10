@@ -29,7 +29,7 @@
     * Wallet and worker template- enter "none" (anything can be entered here, but cannot be blank)
     * Pool Url- enter "none" (anything can be entered here, but cannot be blank.)
     * Pass- enter "none" (anything can be entered here, but cannot be blank.)
-    * Last section: Extra Config Arguments, see next section.
+    * Extra Config Arguments- see next section. (MUST NOT BE EMPTY!)
 
 ## Arguments
 * In the Custom Miner Window at bottom, there is "Extra Config Arguments" section. 
