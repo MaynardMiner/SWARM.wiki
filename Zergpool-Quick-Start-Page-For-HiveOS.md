@@ -55,11 +55,11 @@ A full example:
 -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -Location US
 ```
 
-If you wish to use LTC, you can use -AltWallet1 and -AltPassword1 arguments. (Must still specify -Wallet1, even
-if it not being used!)
+If you wish to use LTC, you can use. However, you will have to add ``-PasswordCurrency1 LTC`` to let SWARM know
+that the wallet is LTC wallet. By default -PasswordCurrency1 is BTC
 
 ```
--Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -AltWallet1 78bcf537fe46102782ab65ce848512b583f53535466db86f856c318cf690f24a -AltPassword1 LTC
+-Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type NVIDIA1 -Rigname1 zerg_swarm -PoolName zergpool -Donate .5 -PasswordCurrency1 LTC
 ```
 
 ## Save flight sheet and launch
@@ -73,3 +73,6 @@ if it not being used!)
 
 SWARM should install. In awhile (may take a few minutes), you should see SWARM begin the process of
 benchmarking miners, and hashrates on your worker.
+
+This is meant to be a simple guide to get you running. However, SWARM has hundreds of configuration options, along
+with commands to view extra data. It is recommended to continue reading the rest of the wiki after starting.
