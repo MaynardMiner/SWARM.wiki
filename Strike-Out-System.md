@@ -65,3 +65,12 @@ To reset all timeouts:
  These commands can be done remotely.
 
 ``-Timeout`` parameter will automatically reset all the current bans every [x] hours, where [x] is the integer specified. This will cause all miners that were banned/timed out to be benchmarked.
+
+The number of time required before swarm blocks/prohibits miners can be adjusted with arguments like
+
+``-Rejections``
+``-AlgoBanCount``
+``-PoolBanCount``
+``-MinerBanCount``
+
+See each respective argument in Swarm_Help.txt for more details.
