@@ -143,3 +143,46 @@ The ``get asic`` command should begin to work shortly after starting SWARM (when
 -ASIC may not be supported.
 
 If you discover that your ASIC does not run cgminer/bfgminer- create an issue in github with the miner your ASIC uses, I will look into making it compatible.
+
+## Running SWARM directly on ASIC.
+
+This is untested/not supported:
+
+First download powershell:
+
+```
+# Make a /tmp download if it does not exist:
+sudo mkdir /tmp
+
+# Download the powershell '.tar.gz' archive
+curl -L -o /tmp/powershell.tar.gz https://github.com/PowerShell/PowerShell/releases/download/v6.2.0/powershell-6.2.0-linux-x64.tar.gz
+
+# Create the target folder where powershell will be placed
+sudo mkdir -p /opt/microsoft/powershell/6.2.0
+
+# Expand powershell to the target folder
+sudo tar zxf /tmp/powershell.tar.gz -C /opt/microsoft/powershell/6.2.0
+
+# Set execute permissions
+sudo chmod +x /opt/microsoft/powershell/6.2.0/pwsh
+
+# Create the symbolic link that points to pwsh
+sudo ln -s /opt/microsoft/powershell/6.2.0/pwsh /usr/bin/pwsh
+```
+
+Next you would install SWARM:
+
+```
+# Download SWARM
+curl -L -o /tmp/SWARM.tar.gz https://github.com/MaynardMiner/SWARM/releases/tag/v2.5.4
+
+# Extract SWARM
+sudo tar zxf /tmp/powershell.tar.gz
+
+# Install SWARM
+cd SWARM.2.4.5
+pwsh -command "./install.ps1"
+chmod 777 -R $HOME/.local/share/powershell
+```
+
+Lastly, you would edit /SWARM.2.5.4/swarm with your arguments, and then run.
