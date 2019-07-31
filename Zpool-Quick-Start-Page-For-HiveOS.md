@@ -10,6 +10,7 @@
       However, sometimes the hardest part is getting started.
       There is a discord support group to help users, both HiveOS
       and SWARM (see README.md in SWARM repository).
+    * Mining in Linux often creates better performance of miners. However, be careful to monitor temperatures, and ensure your motherboard is setup for linux (windows options disabled, and legacy boot on).
 
 ## Create Your First Flight Sheet
 * Coin : Can be anything. (BTC suggested)
