@@ -134,3 +134,12 @@ Active Pool User = 1FpuMha1QPaWS4PTPZpU1zGRzKMevnDpwg
 Active Pool Work Difficulty = 4000
 Active Pool Works = 437
 ```
+
+The ``get asic`` command should begin to work shortly after starting SWARM (when you get to the Pool phase). If ``get asic`` does not work, then either:
+
+-ASIC port is not set to 4028
+-Routing between ASIC and SWARM is being blocked by firewall.
+-API arguments are missing from ASIC.
+-ASIC may not be supported.
+
+If you discover that your ASIC does not run cgminer/bfgminer- create an issue in github with the miner your ASIC uses, I will look into making it compatible.
