@@ -5,6 +5,7 @@
 Section 1: Setup-
    * [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-&-Unix-Install)
    * [SMOS Setup](https://github.com/MaynardMiner/SWARM/wiki/SMOS-Install)
+   * [ASIC Setup](https://github.com/MaynardMiner/SWARM/wiki/ASIC-setup)
    * [Alternative Setup With Git](https://github.com/MaynardMiner/SWARM/wiki/Alternative-Setup-Through-Git)
    * [Windows Setup](https://github.com/MaynardMiner/SWARM/wiki/Windows-HiveOS)
    * [Configuration](https://github.com/MaynardMiner/SWARM/wiki/Config-Directory)
@@ -20,7 +21,6 @@ Section 2: Management-
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
    * [Strategies](https://github.com/MaynardMiner/SWARM/wiki/Strategies)
    * [Bans And Finite Mining](https://github.com/MaynardMiner/SWARM/wiki/Setting-Bans-And-Finite-Mining-Settings)
-   * [ASIC Setup](https://github.com/MaynardMiner/SWARM/wiki/ASIC-setup)
 
 Section 3: Updating- 
    * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
