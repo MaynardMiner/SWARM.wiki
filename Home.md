@@ -11,6 +11,7 @@ Section 1: Setup-
    * [Batch File/Bash/HiveOS Arguments](https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration))
    * [Nicehash](https://github.com/MaynardMiner/SWARM/wiki/Nicehash)
 
+
 Section 2: Management-
    * [SWARM Commands and Suggested Apps To Use](https://github.com/MaynardMiner/SWARM/wiki/Commands-&-Suggested-Apps)
    * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
@@ -19,6 +20,7 @@ Section 2: Management-
    * [Miner Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Strike-Out-System)
    * [Strategies](https://github.com/MaynardMiner/SWARM/wiki/Strategies)
    * [Bans And Finite Mining](https://github.com/MaynardMiner/SWARM/wiki/Setting-Bans-And-Finite-Mining-Settings)
+   * [ASIC Setup](https://github.com/MaynardMiner/SWARM/wiki/ASIC-setup)
 
 Section 3: Updating- 
    * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
