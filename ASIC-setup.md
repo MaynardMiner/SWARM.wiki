@@ -185,4 +185,4 @@ pwsh -command "./install.ps1"
 chmod 777 -R $HOME/.local/share/powershell
 ```
 
-Lastly, you would edit /SWARM.2.5.4/swarm with your arguments, and then run.
+Lastly, you would edit /SWARM.2.5.4/swarm with your arguments, and then run. ASICS are too varied in their designs to guarantee that this will work. However, know that attempting to do this, will not damage your ASIC.
