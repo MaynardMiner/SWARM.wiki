@@ -33,6 +33,15 @@ Use ``swarm_batch benchmark miner [minername]``
 
 All SWARM rigs will automatically force benchmark that miner.
 
+### Scenario
+
+A new miner is available, and you want to update your farm all at once.
+
+### Solution
+``swarm_batch version update [miner name] [version] [link]``
+
+Single command to upgrade your entire farm with the new miner.
+
 ## Restrictions:
 * ``swarm_batch`` can run some HiveOS native commands, but not all of them. I do not support this, but you can try.
 * ``swarm_batch`` works by finding all rigs running a flight sheet with ``SWARM`` as the miner name. It will not work
