@@ -15,7 +15,7 @@ Section 1: Setup-
 
 Section 2: Management-
    * [SWARM Commands and Suggested Apps To Use](https://github.com/MaynardMiner/SWARM/wiki/Commands-&-Suggested-Apps)
-   * [Using swarm_batch for entire farm commands](https://github.com/MaynardMiner/SWARM/wiki/swarm_batch---Single-Command-Execution-To-All-Rigs.)
+   * [Using swarm_batch For Entire Farm Commands](https://github.com/MaynardMiner/SWARM/wiki/swarm_batch---Single-Command-Execution-To-All-Rigs.)
    * [Overclocking](https://github.com/MaynardMiner/SWARM/wiki/OC-Tuning)
    * [HiveOS OC Tuning](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-OC-Tuning)
    * [Power Monitoring](https://github.com/MaynardMiner/SWARM/wiki/Watt-Calculation)
