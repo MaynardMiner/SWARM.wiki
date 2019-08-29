@@ -3,9 +3,9 @@
 ## API Key & HiveOS
 
 ``swarm_batch`` requires the following arguments set to work:
-``-API_Key``
-``-Hive_Hash``
-``-HiveOS Yes`` (default is it is turned on)
+* ``-API_Key``
+* ``-Hive_Hash``
+* ``-HiveOS Yes`` (default is it is turned on)
 
 ## Running Commands
 
