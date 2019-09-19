@@ -54,6 +54,11 @@ When a user uses ``-Volume Yes``, SWARM will place a bias on pools based on hash
 -Whaleburg is not calculated in this equation, as it is irrelevant. (PPS+)
 -If Vol. is 0.00 on screen, it indicates pool has highest hashrate.
 
+
+## Historical_Bias Argument ##
+
+Historical Bias only works for ``auto_algo``. It will not work for ``auto_coin``. Historical Bias works by calculating the % difference between 24 estimate, and 24 hour actual, and creating an EMA based on each pull from pool, and then penalizes current estimates based on that result. This way you are factoring realistic pool returns vs. its historical returns. The time frame you pull stats from the pool (5 minutes, 15 minutes, hourly, 4-hour, daily) determines the moving average you are using, so you could use as long term of data you want based on your ``-Interval`` argument. If you use a higher interval, you should probably adjust your ``-Stat_Algo`` timeframe to a period close to your ``-Interval`` argument.
+
 ## There are a lot of pools...What should I use? ##
 
 This is the most highly asked question I receive. My answer to that is, I won't answer.
