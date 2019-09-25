@@ -25,7 +25,6 @@ Below is an example stat of an algorithm pool stat:
 }
 ```
 
-```
 ## Definitions:
 
 ### Live 
