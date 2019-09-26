@@ -71,7 +71,7 @@ There are a few extra arguments for ASIC.
 Here is a sample argument list for reference:
 
 ```
--RigName1 Swarm -Location US -PoolName zergpool,zpool,nicehash -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type ASIC ASIC_IP 192.168.1.100:myasic -ASIC_ALGO sha256 -Donate .5 -Auto_Coin Yes
+-RigName1 Swarm -Location US -PoolName zergpool,zpool,nicehash -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -Type ASIC -ASIC_IP 192.168.1.100:myasic -ASIC_ALGO sha256 -Donate .5 -Auto_Coin Yes
 ```
 
 -Auto_Coin yes is preferred, due to the fact ASIC only mine a few algorithms.
