@@ -12,6 +12,9 @@ From there you should see this window. Pool and URL are setup with arguments. Ho
 
 ## FULL ARGUMENT LIST: ##
 
+## NOTE: AS OF 2.7.0, Arguments Are Not Required When First Starting SWARM! Starting SWARM Without 'Extra Config Arguments' Will Begin
+Guided Help, In Which After A Few Questions- You are Mining! ##
+
 https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
 ## SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING: ##
