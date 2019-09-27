@@ -19,6 +19,8 @@ SWARM has some integrated commands, that allows you to manage and view statics a
 
 These are commands that can be done through the ```run command``` feature on HiveOS, meaning they can be performed remotely:
 
+## Get Commands
+
 ```get active```
 
 This command gives you a list of running and previously ran miners. It also notifies you of recent miners that have failed. It is useful for viewing arguments of these said miners to help the user troubleshoot issues. It also give you an idea of the amount of run time each miner has had.
@@ -39,6 +41,20 @@ Will show you the mining screen of the miner that NVIDIA1 is running.
 
 Will show you the mining screen of the miner that CPU is running.
 
+```get oc``` 
+
+Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for Algorithm Tuning. This only displays local oc in config folder.
+
+```get charts```
+
+Shows charts for each stat.
+
+```get help```
+
+Shows help article for SWARM.
+
+### Bench Command
+
 ```bench algorithm [algorithm]```
 
 Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again. This will also clear any/all bans on the algorithm. If you wish to clear all pool bans:
@@ -47,9 +63,7 @@ Launching this command will reset the benchmark for the algorithm specified, whi
 ``bench miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
 ``bench all`` resets everything.
 
-```get oc``` 
-
-Launching this commands allows you to get the current NVIDIA oc settings for the algorithm specified, to verify that they were set correctly. This primarily used if you are using the oc capabilities of SWARM for Algorithm Tuning.
+### Clearing Stats
 
 ```clear_profits```
 
@@ -58,6 +72,8 @@ This setting will clear all historical pool profit stats for miner. It does not 
 ```clear_watts```
 
 This setting will reset the watt/day, and restore it to default/original. This is only applicable if ```-WattOMeter Yes``` was specified. NOTE: SHOULD ONLY RUN WHEN SWARM IS NOT RUNNING!
+
+### Version Command
 
 ```version```
 ```[ Commands: query update ]```
@@ -82,19 +98,7 @@ Rules for updating miner:
 
 -Compression must be tar.gz for linux, or .zip in windows.
 
-``get``
-
-get is part of the new ``get add remove`` scheme of commands. To see what get can do, and how to use it, type:
-
-``get help``
-
-Some useful commands to list here:
-``get screen``
-``get benchmarks``
-``get stats``
-``get active``
-
-Note: Not all ``get`` commands are finished. If you wish one expedited, contact developer.
+### Bans Command
 
 ``bans``
 
@@ -109,6 +113,8 @@ You can specify a global ban, which works for everything, not just a specific po
 
 ``bans add equihash_150/5``
 ``bans remove veil``
+
+### PS Command (Windows)
 
 ``ps``
 
@@ -126,17 +132,13 @@ Note: Only commands that close and return output are allowed. If you run an exec
 the executable finishes before continuing forward. This will take your worker offline. However you can still
 start a process, like say turn on your VNC software, by using the cmd.exe action ``ps start /c [path/to/exe]``.
 
-## Local Commands
+### Local Commands
 
 These are commands that can only be performed ***locally***. Running these commands through HiveOS will crash your miner! Most of these commands are mainly for troubleshooting/debugging. However, to help you understand how SWARM works, and what's going on in the background- I made it so that background processes can be reviewed.
 
 ```mine``` (linux only)
 
 This command opens miner window. It is faster than typing the screen command. Also allows you to open window remotely if HiveOS profile is setup correctly.
-
-```pidinfo``` (linux only)
-
-this command allows users to instantly pull up a screen that shows the background monitoring of SWARM, and its miner watchdog. This command is mainly used for debugging, but can be helpful if you are noticing issues with a miner being restarted constantly or crashing.
 
 ```background`` (linux only)
 
