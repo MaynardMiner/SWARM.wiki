@@ -19,7 +19,7 @@ SWARM has some integrated commands, that allows you to manage and view statics a
 
 These are commands that can be done through the ```run command``` feature on HiveOS, meaning they can be performed remotely:
 
-## Get Commands
+### Get Commands
 
 ```get active```
 
