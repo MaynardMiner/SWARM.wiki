@@ -39,13 +39,13 @@ Will show you the mining screen of the miner that NVIDIA1 is running.
 
 Will show you the mining screen of the miner that CPU is running.
 
-```benchmark algorithm [algorithm]```
+```bench algorithm [algorithm]```
 
 Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again. This will also clear any/all bans on the algorithm. If you wish to clear all pool bans:
 
-``benchmark timeout`` will remove only pool bans, and keep hashrates that were not removed.
-``benchmark miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
-``benchmark all`` resets everything.
+``bench bans`` will remove only pool bans, and keep hashrates that were not removed.
+``bench miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
+``bench all`` resets everything.
 
 ```get oc``` 
 
