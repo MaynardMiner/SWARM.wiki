@@ -140,7 +140,7 @@ These are commands that can only be performed ***locally***. Running these comma
 
 This command opens miner window. It is faster than typing the screen command. Also allows you to open window remotely if HiveOS profile is setup correctly.
 
-```background`` (linux only)
+```background``` (linux only)
 
 This command allows users to instantly open the LogData screen, which is the script that is monitoring miners in which hashrates MUST be read via logs, and have no working API features. This command is mainly used for debugging, but is useful in helping the user troubleshoot stat issues that may occur from certain miners.
 
