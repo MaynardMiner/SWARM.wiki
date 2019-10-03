@@ -1,6 +1,6 @@
 # Remote Install On Hive #
 
-##NOTE Fresh install/reset on HiveOS:
+## NOTE Fresh install/reset on HiveOS:
 * Remove SWARM from custom miner downloads:
 ```
 rm -rf /hive/miners/custom/downloads/SWARM.[your version].linux.tar.gz
