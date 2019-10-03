@@ -1,5 +1,16 @@
 # Remote Install On Hive #
 
+##NOTE Fresh install/reset on HiveOS:
+* Remove SWARM from custom miner downloads:
+```
+rm -rf /hive/miners/custom/downloads/SWARM.[your version].linux.tar.gz
+```
+* Remove SWARM from custom miner directory:
+```
+rm -rf /hive/miners/custom/SWARM.[your version].linux
+```
+* After that, restart SWARM, it will download fresh again.
+
 ## Simple Install Instructions (HIVEOS): ##
 
 This is an example of how to remote install/update miner. It is the fastest way to get going. Simply enter tar.gz file name from latest release. Then insert link for tar.gz. Next in wallet/worker templates enter 'blah'. Lastly, your setup arguments go in the last box, labeled extra config arguments. After that, you are are good to go! See wiki on proper argument use. Here is a photo of setup:
