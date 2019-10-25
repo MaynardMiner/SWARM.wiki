@@ -98,12 +98,12 @@ I, as a developer wish to remain impartial as to which pools to use, and which t
     validation, and faster iterations of the loop. Again, in most cases this isn't important, but in some
     circumstances it can be.
   * Memory: As crypto technology increases, its focus to prevent ASIC decentralization has relied on increasing
-    memory use, and the importance of memory, as it is the most expensive part of an ASIC. There are some algorithms
-    in which contain randomized functions that require the program that actually is executed on the GPU to be compiled
-    on demand. Memory is very critical for these functions, and bottlenecking can cause issues both with miners and
-    your performance. Using programs like ``top`` to monitor RAM use, and enabling swap file or virtual memory can help,
-    but bare in mind it is not always the size of the memory that is required, but the speed can be very important as
-    well, both on PC and GPU.
+    memory use, and the importance of memory, as it is the most expensive part/time consuming of an ASIC design. There are 
+    some algorithms in which contain randomized functions that require the program that actually is executed on the GPU to 
+    be compiled on demand. Memory is very critical for these functions, and bottle necking can cause issues both with 
+    miners and your performance. Using programs like ``top`` to monitor RAM use, and enabling swap file or virtual memory 
+    can help, but bare in mind it is not always the size of the memory that is required, but the speed can be very 
+    important as well, both on PC and GPU.
   * Optimization. It has been found that most miners are set with very generic setting. Over the past year, private 
     developers have really focused on-pinpointing settings for certain model cards, to get users to use their software.
     However, this always isn't beneficial to you, as your card could have a certain issue with a particular setting. 
