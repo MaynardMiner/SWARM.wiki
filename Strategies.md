@@ -116,7 +116,7 @@ I, as a developer wish to remain impartial as to which pools to use, and which t
     the best drivers for the most profitable setups. Just bare in mind SWARM relies on at least CUDA 9.0 and ADL 
     overdriveN to get GPU temps, fans, and power.
 * 24 hour losers: This is a big issue that people fail to understand. MINING IS LUCK BASED!!! I will say it again:
-  MINING IS LUCK BASED!! The data SWARM is getting is usually accurate, but probable does not me definite. However,
+  MINING IS LUCK BASED!! The data SWARM is getting is usually accurate, but probable does not mean definite. However,
   There is a big problem I get from users, in which they use profit switching software for a few days, say their profit
   is horrible, and regard profit switching as pointless. THIS IS NOT AN ACCURATE WAY TO GAUGE PROFITABILITY. I have had
   months in which I did horrible, barely covered my costs. But then I had a couple months in which I covered my costs
