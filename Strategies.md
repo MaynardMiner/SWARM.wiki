@@ -78,3 +78,72 @@ I, as a developer wish to remain impartial as to which pools to use, and which t
 -Limit the total number of pools you utilize, and conduct trials.
 
 -Join SWARM discord channel, ask fellow users.
+
+## Notes Regarding Returns And Biases:
+* Be careful with algorithms that have a very low hashrate. Rejections are very important for them.
+  If an algorithm does 4 h/s, and 1 of them is a rejection, that is effectively a 25% profit loss.
+  SWARM can only measure hashrate and its direct profitability. We are working on figuring out how
+  to factor valid shares into equation.
+* Be careful again with algorithm that have a very low hashrate, and the report from pool. Algorithms
+  like cuckoo are based on graphs, and the miner can only estimate how many graphs you are performing.
+  What the pool says you are doing is more important, and they are not always the same.
+* Do your homework: Follow the algorithms you are mining, and their 24 hour actual returns. SWARM can only
+  monitor short term trends, weekly data is beyond both SWARM, and the data the pool provides. If you see
+  an algorithm for a week that the pool says it makes 0.05 BTC, but then every day for that week it returns
+  0.038 daily - Its an indication that either the pool's hashrate is too low to find blocks consistently,
+  or the market pricing for the algorithm is flawed.
+* Check your setup- I have users with same model gpus with same oc mining completely different items. Why is this?
+  * CPU speed: While in most cases it is not important, most work that the gpu's do are pushed to the cpu for
+    validation, in which the cpu determines whether or not the nonce is good. A faster cpu will allow faster
+    validation, and faster iterations of the loop. Again, in most cases this isn't important, but in some
+    circumstances it can be.
+  * Memory: As crypto technology increases, its focus to prevent ASIC decentralization has relied on increasing
+    memory use, and the importance of memory, as it is the most expensive part of an ASIC. There are some algorithms
+    in which contain randomized functions that require the program that actually is executed on the GPU to be compiled
+    on demand. Memory is very critical for these functions, and bottlenecking can cause issues both with miners and
+    your performance. Using programs like ``top`` to monitor RAM use, and enabling swap file or virtual memory can help,
+    but bare in mind it is not always the size of the memory that is required, but the speed can be very important as
+    well, both on PC and GPU.
+  * Optimization. It has been found that most miners are set with very generic setting. Over the past year, private 
+    developers have really focused on-pinpointing settings for certain model cards, to get users to use their software.
+    However, this always isn't beneficial to you, as your card could have a certain issue with a particular setting. 
+    Sometimes reading miner instructions, and tweaking their setting can dramatically increase performance. SWARM will
+    try to record settings like ``intensity`` and ``difficulty``, and output it to a file within the bin folder of the
+    miner to help you learn what the miner is set at by default.
+  * Drivers. This is always an issue. Some miners are developed with a certain CUDA version, but other miners are 
+    developed with a different CUDA version. SWARM cannot switch between CUDA libraries. Unfortunately, there is not
+    much that can be done with this. If you have the time - Try to play around with miners and drivers, and then use
+    the best drivers for the most profitable setups. Just bare in mind SWARM relies on at least CUDA 9.0 and ADL 
+    overdriveN to get GPU temps, fans, and power.
+* 24 hour losers: This is a big issue that people fail to understand. MINING IS LUCK BASED!!! I will say it again:
+  MINING IS LUCK BASED!! The data SWARM is getting is usually accurate, but probable does not me definite. However,
+  There is a big problem I get from users, in which they use profit switching software for a few days, say their profit
+  is horrible, and regard profit switching as pointless. THIS IS NOT AN ACCURATE WAY TO GAUGE PROFITABILITY. I have had
+  months in which I did horrible, barely covered my costs. But then I had a couple months in which I covered my costs
+  from the losing month, and then made double. You can't base profitability on just a few days worth of data. If you
+  plan to implement a new strategy, it should be with the mindset of doing so for at least a month. The great thing
+  about SWARM, is that it allows you to DIVIDE your rig, so you can take samples of what SWARM does against another
+  miner. THIS IS INTENTIONAL, AND DELIBERATE DESIGN THAT IS ENCOURAGED TO HEDGE SAMPLING!
+* FEES. There are pools that take their fee out when the reward comes. There are pools that claim the same fee, but
+  then remove the fee from each miner's reward, which if you think about it- Is compounding the actual fee. Research
+  a pool's fee structure, ask other users. I do not wish to speak ill against any pool in SWARM, but not all pools are
+  equal.
+* CHEATING. I used to believe that pool's will manipulate their stats. I do not believe that is the case. However, some
+  pools pay attention to the accuracy of their stats than other pools. Things like automating their divisor, and providing
+  extra data to help users determine accuracy. Then there are some pools that put little effort in monitoring there stats, 
+  and their accuracy. SWARM relies on the data from pools, and the speed in the data is gathered in order to stay 
+  relevant- it is nearly impossible to confirm whether it is accurate or reliable. However, I would not assume it is a
+  pool cheating, as its very hard for a pool to do, and if they do cheat- They are opening a door of having their own
+  pool manipulated (some can cheat the cheater). Its more the amount of diligence they perform to keep the accuracy of 
+  their pool data that should be questioned.
+* PPS vs. PPLNS. PPLNS is not good for profit switching. If you look at SWARM, and say "Why isn't monerocean being used?"
+  or "Why isn't Mining Pool Hub here?", the answer is because mathematically switching onto their pool from another, or 
+  moving off the pool will DRAMATICALLY cause a lost of profits. Actually, it benefits them to have you do this, because
+  they place the fees on you for rewards for doing so. This is why these pools are not in SWARM, and why I will not add
+  them. I'm not saying PPLNS is bad, or unfair- It is actually quite fair for people who like to loyally mine on a single
+  pool. However, loyalty promotes centralization, which is why I personally avoid supporting such pools. But I am aware of 
+  the converse argument of pool hopping, and why PPLNS exists.
+* NEW IS NOT ALWAYS best. People tend to flock to new things- New algorithms, new miners, new technology. Remember that
+  when something new comes out, it is an exploration, that will likely have issues. New bugs, new problems, compatibility-
+  You may say to yourself "Wow, this new thing is going to be amazing!", but that is assuming that everything works out.
+  Be scientific, approach everything with healthy skepticism.
