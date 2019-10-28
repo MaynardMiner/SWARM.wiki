@@ -28,6 +28,7 @@ By using the argument ``-Auto_Coin Yes`` you will enable auto_coin switching. Au
 * Allows fine tuning of ASIC switching, where they are only able to mine a single algorithm (usually).
 
 *Cons*
+* Coin pricing is MUCH more volatile. It may be prudent to use a higher stat time frame.
 * If coins has issues, you will be the first to suffer.
 * Algo-switching ports "live" switch to the most profitable item in that bracket.
 * Since you are targeting specific coins rather than a set of coins on an algorithm- You suffer from market backlash more.
