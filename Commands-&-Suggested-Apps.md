@@ -114,23 +114,17 @@ You can specify a global ban, which works for everything, not just a specific po
 ``bans add equihash_150/5``
 ``bans remove veil``
 
-### PS Command (Windows)
+### Powershell Commands (Windows)
 
-``ps``
+Since agent for HiveOS is built/controlled by SWARM, in Windows you can run commands directly through HiveOS's dashboard.
 
-``ps`` is a powerful command for windows, that allows the user to run their own cmd/powershell command
-through HiveOS. ``ps`` allows you to create your own commands, or get information regarding your rig remotely.
-To use ``ps``
+An example of this would be:
 
-``ps [command]``
+``get-process | Where name -eq "pwsh"``
 
-``ps get-process``
+Running this command would get you a list of all processes named 'pwsh'
 
-This will allow you to run the get-process cmdlet from powershell, returning a list of processes.
-
-Note: Only commands that close and return output are allowed. If you run an executable, SWARM will wait until
-the executable finishes before continuing forward. This will take your worker offline. However you can still
-start a process, like say turn on your VNC software, by using the cmd.exe action ``ps start /c [path/to/exe]``.
+THIS ONLY WORKS IN WINDOWS!
 
 ### Local Commands
 
