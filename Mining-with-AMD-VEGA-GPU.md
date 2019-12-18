@@ -28,4 +28,6 @@ It is recommended to use your manufacturer's default bios, but ensure it is up t
 
 This is experience with my personal vega cards. I have had users state that they ran vegas at stock settings, and had no personal issues. For me personally I seem to have issues leaving cards on stock, so I suggest these settings if you experience the same.
 
-Also, sgminers and older miners can be problematic, but that is not just vega cards- That is all AMD cards. You may have to research and find known good settings, or adjust arguments in the command section.
+Also, sgminers and older miners can be problematic, but that is not just vega cards- That is all AMD cards. You may have to research and find known good settings, or adjust arguments in the command section of the miner.json by adding (changing if present) arguments.
+
+Also on WINDOWS- I have had user reports of SWARM not reporting fan/temperature/power. SWARM uses a self-created application called odvii.exe, which uses overdriveN/overdrive5 API's to gather gpu stats. OverdriveNtool does the same. If SWARM is reporting it cannot output fan/power/temps, try running OverdriveNtool in the build\apps folder. If it doesn't start, fails to query drivers- Then you either have a card soft crashing, or an issue with your driver.
