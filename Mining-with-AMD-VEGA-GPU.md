@@ -23,3 +23,9 @@ Overclocking:
 -Fans: The highest most comfortable setting you can place them on, and leave them there. Thermal throttling is an enemy of Vega.
 
 It is recommended to use your manufacturer's default bios, but ensure it is up to date.
+
+### Note 
+
+This is experience with my personal vega cards. I have had users state that they ran vegas at stock settings, and had no personal issues. For me personally I seem to have issues leaving cards on stock, so I suggest these settings if you experience the same.
+
+Also, sgminers and older miners can be problematic, but that is not just vega cards- That is all AMD cards. You may have to research and find known good settings, or adjust arguments in the command section.
