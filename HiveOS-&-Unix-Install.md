@@ -95,28 +95,13 @@ libuv1
 
 ``sudo apt-get install libuv1``
 
-Installing Powershell:
-
-``wget https://github.com/PowerShell/PowerShell/releases/download/v6.1.0/powershell-6.1.0-linux-x64.tar.gz -O 
-/tmp/powershell.tar.gz``
-
-``sudo mkdir -p /opt/microsoft/powershell/6.1.0``
-
-``sudo tar zxf /tmp/powershell.tar.gz -C /opt/microsoft/powershell/6.1.0``
-
-``sudo chmod +x /opt/microsoft/powershell/6.1.0/pwsh``
-
-``sudo ln -s /opt/microsoft/powershell/6.1.0/pwsh /usr/bin/pwsh``
-
-``sudo rm -rf /tmp/powershell.tar.gz``
-
 **If you are using Ubuntu/Unix:**
 
 Open ```swarm``` file. Edit arguments as necessary.
 
-Install swarm commands:
+Install SWARM commands and powershell:
 
-```sudo ./install.sh```
+```sudo ./install_linux.sh```
 
 Note: Depending on flavor, you may have to open ``install.sh`` or ``install.ps1`` and modify commands as necessary to make it work. For example, changing all instances from ``apt`` to ``yum`` for redhat.
 
@@ -124,6 +109,6 @@ Launching Swarm:
 
 ```./swarm``` (Ideally As ROOT)
 
-If you have issues running SWARM in UNIX- See Developer's Corner for explanations on how SWARM works, what it needs to do so, and other tips in getting it to run in your OS.
+If you have issues running SWARM in UNIX- See Developer's Corner for explanations on how SWARM works, what it needs to do so, and other tips in getting it to run in your OS. SWARM was meant to run in root, as it requires the ability to change/chmod/rename files. I can't control this- Some miners don't even properly chmod +x their programs. If you have security concerns, rest assured everything on linux side is 100% open sourced, or uses open sourced and regularly maintained software.
 
 Linux is a very diverse environment. I cannot guarantee it will work right off the bat. However, I guarantee almost no issues while using with Ubuntu 16.04, and Ubuntu 18.04...But I cannot guarantee all miners will work.
