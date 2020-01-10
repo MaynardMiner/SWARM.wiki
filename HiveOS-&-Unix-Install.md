@@ -19,21 +19,7 @@ Coin/Wallet is irrelevant. You can basically enter whatever you want. Then navig
 
 ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/First_Step.png)
 
-From there you should see this window. Pool and URL are setup with arguments. However, Hive 2.0 requires those fields to not be empty. You can simply enter anything there. See photo below on how to setup miner. Just insert the name of the latest release, and the release tar.gz file link. Then insert your arguments in the bottom box:
-
-## FULL ARGUMENT LIST: ##
-
-## NOTE: AS OF 2.7.0, Arguments Are Not Required When First Starting SWARM! Starting SWARM Without 'Extra Config Arguments' Will Begin Guided Help, In Which After A Few Questions- You are Mining! ##
-
-https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
-
-## SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING: ##
-
-```
-Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed
-
--RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
-```
+From there you should see this window. Pool and URL are setup with arguments. However, Hive 2.0 requires those fields to not be empty. You can simply enter anything there. See photo below on how to setup miner. Just insert the name of the latest release, and the release tar.gz file link. Then insert your arguments in the bottom box.
 
 ## Alternative Installation (Locally) ##
 ```
@@ -50,6 +36,20 @@ do this through the HiveOS dashboard remotely.
 ```
 cd /hive/miners/custom/SWARM && git stash
 cd /hive/miners/custom/SWARM && git pull
+```
+
+## FULL ARGUMENT LIST: ##
+
+## NOTE: AS OF 2.7.0, Arguments Are Not Required When First Starting SWARM! Starting SWARM Without 'Extra Config Arguments' Will Begin Guided Help, In Which After A Few Questions- You are Mining! ##
+
+https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
+
+## SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING: ##
+
+```
+Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed
+
+-RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
 ```
 
 ## SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING ##
