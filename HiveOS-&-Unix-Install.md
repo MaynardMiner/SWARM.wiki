@@ -35,6 +35,23 @@ Items inside of [brackets] are meant to be selected by user. The brackets[] shou
 -RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
 ```
 
+## Alternative Installation (Locally) ##
+```
+git clone https://github.com/MaynardMiner/SWARM
+mv SWARM/* /hive/miners/custom/SWARM
+```
+
+Then you omit the Custom Url, and use SWARM as the custom miner name.
+
+The benefit of this, is on a new release, you can just 'pull' changes directly from github. Its
+probably good to stash changes in SWARM, just in case you want to roll back. You could also
+do this through the HiveOS dashboard remotely.
+
+```
+cd /hive/miners/custom/SWARM && git stash
+cd /hive/miners/custom/SWARM && git pull
+```
+
 ## SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING ##
 
 ```
