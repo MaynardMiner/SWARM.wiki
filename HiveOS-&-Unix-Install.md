@@ -84,6 +84,7 @@ miner to work. Depending on your distribution/hardware/setup you may need to mak
 SWARM requires these dependencies (beyond dependencies required for background miners- See their github to determine them).
 
 screen
+
 ``sudo apt-get install screen``
 
 wget (with the ability to handle https)
@@ -120,13 +121,13 @@ Open ```swarm``` file. Edit arguments as necessary.
 
 Install SWARM commands and powershell:
 
-```sudo ./install_linux.sh```
+```sudo ./install_linux```
 
 Note: Depending on flavor, you may have to open ``install.sh`` or ``install.ps1`` and modify commands as necessary to make it work. For example, changing all instances from ``apt`` to ``yum`` for redhat.
 
 Launching Swarm:
 
-```./swarm``` (Ideally As ROOT)
+```sudo ./swarm``` (Ideally As ROOT)
 
 If you have issues running SWARM in UNIX- See Developer's Corner for explanations on how SWARM works, what it needs to do so, and other tips in getting it to run in your OS. SWARM was meant to run in root, as it requires the ability to change/chmod/rename files. I can't control this- Some miners don't even properly chmod +x their programs. If you have security concerns, rest assured everything on linux side is 100% open sourced, or uses open sourced and regularly maintained software.
 
