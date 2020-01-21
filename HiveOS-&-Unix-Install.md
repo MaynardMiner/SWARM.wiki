@@ -83,15 +83,12 @@ miner to work. Depending on your distribution/hardware/setup you may need to mak
 
 SWARM requires these dependencies (beyond dependencies required for background miners- See their github to determine them).
 
+screen
+``sudo apt-get install screen``
+
 wget (with the ability to handle https)
 
 ``http://www.linuxfromscratch.org/blfs/view/svn/basicnet/wget.html``
-
-nvidia-smi (NVIDIA - Should come with drivers)
-
-wolfamdctrl (also known as ohgodatool, AMD)
-
-``https://github.com/kilo17/OhGodATool``
 
 lspci
 
