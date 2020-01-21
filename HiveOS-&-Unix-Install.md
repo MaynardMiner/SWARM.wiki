@@ -111,6 +111,10 @@ libuv1
 
 ``sudo apt-get install libuv1``
 
+python-minimal
+
+``sudo apt-get install python-minimal``
+
 **If you are using Ubuntu/Unix:**
 
 Open ```swarm``` file. Edit arguments as necessary.
