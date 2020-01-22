@@ -4,15 +4,25 @@ I have had multiple users state "I wish I knew how to make changes, or I would h
 
 Here is a step-by-step guide to developing SWARM.
 
-## LINUX
-
 ### 1.) Install Visual Studio Code
 
 https://code.visualstudio.com/Download
 
+### 2.) Install Powershell Extension
+
+Visual Studio Code *MUST* always be ran as root, or else you will get issues with file permissions.
+
+``sudo code --user-data-dir``
+
+Go to extensions window (ctrl + shift + x), type powershell in the search box- click the install button for the powershell extension. Open the folder that you have cloned.
+
 ### 2. Install git & register it
 
-``sudo apt-get install git``
+``sudo apt-get install git``  (linux)
+
+https://git-scm.com/downloads (download and install).
+
+Both linux and windows from either command prompt/terminal-
 
 ``git config --global user.name [username]``
 
@@ -22,23 +32,20 @@ https://code.visualstudio.com/Download
 
 Go to github.com and select the ``fork`` button on the upper right hand of the screen.
 
-
 Now clone your fork.
 
 ```
 git clone https://github.com/[username]/SWARM.git
 ```
 
-This is the file you are developing on. It will turn into SWARM folder.
-
-### 2.) Install Powershell Extension
-
-Visual Studio Code *MUST* always be ran as root, or else you will get issues with file permissions.
-
-``sudo code --user-data-dir``
-
-Go to extensions window, type powershell in the search box- click the install button for the powershell extension.
+This is the file you are developing on. It will turn into SWARM folder in the directory your were in.
 
 You are now ready to code!
 
+Here is a video on how to manage a git in Visual Studio Code:
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/AKNYgP0yEOY/0.jpg)](https://www.youtube.com/watch?v=AKNYgP0yEOY)
+
+Here is a video no how to manage a git from command prompt/terminal, and how to send me a pull request:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/rgbCcBNZcdQ/0.jpg)](https://www.youtube.com/watch?v=rgbCcBNZcdQ)
