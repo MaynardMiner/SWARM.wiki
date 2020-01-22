@@ -40,7 +40,7 @@ Now clone your fork.
 git clone https://github.com/[username]/SWARM.git
 ```
 
-This is the file you are developing on. It will turn into SWARM folder in the directory your were in.
+It will download and turn into SWARM folder in the directory your were in.
 
 You are now ready to code!
 
