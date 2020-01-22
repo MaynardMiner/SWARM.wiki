@@ -18,7 +18,7 @@ Windows: run exe as administrator.
 
 Go to extensions window (ctrl + shift + x), type powershell in the search box- click the install button for the powershell extension. If you open SWARM, and click on some of the files- it should all be color coded and ready to go! Even if you don't code - This is a great way to manage your configs, since it will let you know of typos and issues.
 
-### 3.) Install git & register it
+### 3.) Install ``git`` & Register It
 
 ``sudo apt-get install git``  (linux)
 
