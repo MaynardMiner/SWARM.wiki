@@ -41,4 +41,4 @@ Go to extensions window, type powershell in the search box- click the install bu
 
 You are now ready to code!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AKNYgP0yEOY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/AKNYgP0yEOY/0.jpg)](https://www.youtube.com/watch?v=AKNYgP0yEOY)
