@@ -2,7 +2,7 @@
 
 I have had multiple users state "I wish I knew how to make changes, or I would help you.". It is actually super simple to make changes.
 
-Here is a step-by-step guide to developing SWARM.
+Here is a step-by-step guide to developing SWARM with videos explaining very simply how git works.
 
 ### 1.) Install Visual Studio Code
 
@@ -18,7 +18,7 @@ Windows: run exe as administrator.
 
 Go to extensions window (ctrl + shift + x), type powershell in the search box- click the install button for the powershell extension. Open the folder that you have cloned.
 
-### 2. Install git & register it
+### 3.) Install git & register it
 
 ``sudo apt-get install git``  (linux)
 
@@ -30,7 +30,7 @@ Both linux and windows from either command prompt/terminal-
 
 ``git config --global user.email [email]``
 
-## 3.) Fork SWARM
+## 4.) Fork SWARM
 
 Go to github.com and select the ``fork`` button on the upper right hand of the screen.
 
