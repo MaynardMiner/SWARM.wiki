@@ -12,7 +12,9 @@ https://code.visualstudio.com/Download
 
 Visual Studio Code *MUST* always be ran as root, or else you will get issues with file permissions.
 
-``sudo code --user-data-dir``
+Linux: ``sudo code --user-data-dir``
+
+Windows: run exe as administrator.
 
 Go to extensions window (ctrl + shift + x), type powershell in the search box- click the install button for the powershell extension. Open the folder that you have cloned.
 
