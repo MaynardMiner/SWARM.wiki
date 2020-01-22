@@ -76,7 +76,7 @@ BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES 
 
 **IMPORTANT NOTE PLEASE READ**: 
 
-Some miners require libcurl.so.3 lib, which is part of 16.04 Ubuntu. Newer versions of libcurl (libcurl4) will cause some miners to not work. SWARM handles this by attempting to add ``export libcurl-compat.so.3.0.0``. You may need to attain a copy of this library for your distribution, and add to your lib folder (example: /usr/local/lib). SWARM will automatically attempt to export it, if it is required for miner.
+Some miners require libcurl.so.3 lib, which is part of 16.04 Ubuntu. Newer versions of libcurl (libcurl4) will cause some miners to not work. SWARM handles this by attempting to add ``export LD_PRELOAD=libcurl-compat.so.3.0.0``. You may need to attain a copy of this library for your distribution, and add to your lib folder (example: /usr/lib/x86_64-linux-gnu/). SWARM will automatically attempt to export it, if it is required for miner.
 
 Also, when SWARM first starts- it exports .\build\export.tar.gz to .\build\export. These are libs generally required for
 miner to work. Depending on your distribution/hardware/setup you may need to make/build your own libs in place of the ones packed. If you make your own lib, it is suggested to add it to the export folder in place of the lib that is unpacked.
