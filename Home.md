@@ -38,3 +38,4 @@ Section 5: Developing-
    * [Developer's Corner](https://github.com/MaynardMiner/SWARM/wiki/Developer's-Corner)
    * [Developing Fee](https://github.com/MaynardMiner/SWARM/wiki/Developer-Fee)
    * [Using Modules](https://github.com/MaynardMiner/SWARM/wiki/Modules)
+   * [How To Send Me Code Suggestions/Changes](https://github.com/MaynardMiner/SWARM/wiki/How-To-Upload-A-Code-Change)
