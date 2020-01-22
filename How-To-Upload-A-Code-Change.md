@@ -32,7 +32,7 @@ Both linux and windows from either command prompt/terminal-
 
 ## 4.) Fork SWARM
 
-Go to github.com and select the ``fork`` button on the upper right hand of the screen.
+Go to github.com and select the ``fork`` button on the upper right hand of the screen of my repository.
 
 Now clone your fork.
 
