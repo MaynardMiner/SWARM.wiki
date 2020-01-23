@@ -31,7 +31,7 @@ git config --global user.email [email]
 **ALWAYS** run 
 
 ```
-install_linux
+sudo install_linux
 ```
 
 after update
