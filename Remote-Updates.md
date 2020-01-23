@@ -21,3 +21,12 @@ using ``get update`` command will run through the routine of dowloading new SWAR
 
 if you are using HiveOS feature- You can insert the new SWARM link, and miner should begin the update process. If it doesn't after a couple of minutes- You can click the Rocket Launch icon. It is important to note that restarting SWARM will not trigger an update. It will only trigger if you update the flight sheet WHILE SWARM is running, or by clicking the
 rocket launch icon. This is deliberate in design.
+
+***Other***
+
+If using a different Operating system than HiveOS or Windows, there is only one option:
+
+[Updating Using Git](https://github.com/MaynardMiner/SWARM/wiki/Updating-Using-Git)
+
+You should do this with SWARM NOT running, and ALWAYS run ``install_linux`` for
+command/path changes and updates.
