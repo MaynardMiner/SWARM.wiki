@@ -41,16 +41,4 @@ Then you can launch SWARM, and it should do the rest.
 
 # Using git to update #
 
-1.) Stash current changes to SWARM. All of the configs are set as .gitignore, so it will not reset your config.
-```
-cd [dir/to/SWARM/]
-git stash
-```
-
-2.) Pull
-```
-cd [dir/to/SWARM/]
-git pull
-```
-
-You are now using latest version of SWARM.
+[Updating Using Git](https://github.com/MaynardMiner/SWARM/wiki/Updating-Using-Git)
