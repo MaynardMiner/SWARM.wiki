@@ -18,3 +18,6 @@ This is the safest and effective way to remote install miner. There may be other
 ***Windows***
 
 using ``get update`` command will run through the routine of dowloading new SWARM version, transferring your old settings, and then removing old version.
+
+if you are using HiveOS feature- You can insert the new SWARM link, and miner should begin the update process. If it doesn't after a couple of minutes- You can click the Rocket Launch icon. It is important to note that restarting SWARM will not trigger an update. It will only trigger if you update the flight sheet WHILE SWARM is running, or by clicking the
+rocket launch icon. This is deliberate in design.
