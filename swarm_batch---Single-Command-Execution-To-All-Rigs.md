@@ -48,4 +48,4 @@ Single command to upgrade your entire farm with the new miner.
    for all rigs.
 * Use only remote commands, or commands that will exit and return data. If you try to run a command that starts a
   program for example, all your rigs will go offline as agent will wait until the program closes.
-* Commands work across windows and linux versions. In circumstances in which you are running a command like updating a miner- You will update the link for both windows and linux, meaning one of them will be wrong.
+* Commands work across windows and linux versions. However commands ran in windows rigs will only run across windows rigs. Command ran on a HiveOS rig, will only send to HiveOS rigs. This is to prevent issues like updating a miner, in which is OS specific.
