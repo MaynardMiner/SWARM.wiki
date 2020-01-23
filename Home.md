@@ -24,7 +24,7 @@ Section 2: Management-
    * [Bans And Finite Mining](https://github.com/MaynardMiner/SWARM/wiki/Setting-Bans-And-Finite-Mining-Settings)
 
 Section 3: Updating- 
-   * [Remote Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
+   * [Updating](https://github.com/MaynardMiner/SWARM/wiki/Remote-Updates)
    * [Updating Using Git](https://github.com/MaynardMiner/SWARM/wiki/Updating-Using-Git)
 
 Section 4: Additional Information-
