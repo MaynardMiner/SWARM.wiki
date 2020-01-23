@@ -1,7 +1,3 @@
-As of Next Release (2.1.6)
-
-I am going to start including .git with the release. This will increase the release size, but it will give users the option with commands to switch to a particular development branch via a command, in case you see or I point out a fix was made, and haven't release yet, OR you want to roll back a release, in example you were using a beta version, and would like to go back to the last official version.
-
 **Requirements**
 
 -Git must be installed on machine.
