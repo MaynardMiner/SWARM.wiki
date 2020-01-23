@@ -34,4 +34,4 @@ git config --global user.email [email]
 sudo install_linux
 ```
 
-after update
+after update if using linux version.
