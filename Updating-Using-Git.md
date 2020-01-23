@@ -27,3 +27,11 @@ It may be prudent to have a github account setup in git:
 git config --global user.name [username]
 git config --global user.email [email]
 ```
+
+**ALWAYS** run 
+
+```
+install_linux
+```
+
+after update
