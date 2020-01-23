@@ -6,6 +6,9 @@
 
 1.) Before running the next commands, it is always advised miner is closed:
 
+It is always advised to stash your changes prior to switching/pulling a branch, to avoid errors. And
+checkout...just in case:
+
 ```
 git stash
 git checkout master
@@ -18,5 +21,3 @@ It may be prudent to have a github account setup in git:
 git config --global user.name [username]
 git config --global user.email [email]
 ```
-
-It is always advised to stash your changes prior to switching/pulling a branch, to avoid errors.
