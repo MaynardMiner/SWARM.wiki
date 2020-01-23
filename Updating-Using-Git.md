@@ -1,6 +1,6 @@
 **Requirements**
 
--Git must be installed on machine.
+Git must be installed on machine.
 * Windows: https://git-scm.com/download/win
 * Linux/HiveOS: ```sudo apt-get install git```
 
