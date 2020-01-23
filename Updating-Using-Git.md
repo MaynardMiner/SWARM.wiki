@@ -4,7 +4,7 @@ Git must be installed on machine.
 * Windows: https://git-scm.com/download/win
 * Linux/HiveOS: ```sudo apt-get install git```
 
-1.) Before running the next commands, it is always advised miner is closed:
+Before running the next commands, it is always advised miner is closed:
 
 It is always advised to stash your changes prior to switching/pulling a branch, to avoid errors. And
 checkout...just in case:
