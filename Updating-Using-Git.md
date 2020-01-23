@@ -30,7 +30,7 @@ That will initialize your SWARM into a git repository that you can now work with
 
 ```
 git stash
-git checkout [name of branch]
+git checkout master
 git pull
 ```
 
