@@ -21,7 +21,7 @@ At startup, after SWARM has detected settings, you should see the following mess
 
 "Saying Hello To HiveOS"
 
-![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Win_Hive1.png)
+![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Win_hive1.png)
 
 If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker! 
 
