@@ -21,7 +21,41 @@ At startup, after SWARM has detected settings, you should see the following mess
 
 "Saying Hello To HiveOS"
 
-If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker!
+If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker! Here is an example output of Rig.Conf:
+
+```
+### MINERS HIVE CONFIG ################################
+
+#URL where hive server is
+HIVE_HOST_URL="http://api.hiveos.farm"
+
+#Id of the rig, numeric value from admin panel
+RIG_ID=554767
+
+#Rig passord as in admin panel
+RIG_PASSWD="l9NBneE5"
+
+#Rig hostname and worker name for pool
+WORKER_NAME="MaynardVII"
+
+#Id of the farm
+FARM_ID=79395
+
+#Selected miners
+MINER=custom
+MINER2=
+
+#Rig timezone
+TIMEZONE="America/New_York"
+
+#Watchdog
+WD_ENABLED=0
+
+#Hive Shell server host
+HSSH_SRV="shell.hiveos.farm"
+
+#Options
+```
 
 SWARM's main logo will appear, and then another window will open- This is agent window that works independently of SWARM to gather stats and information for HiveOS. It does not close when SWARM closes, because this way you can still communicate with HiveOS's server. Once this window is open- There is now communication between SWARM and HiveOS.
 
