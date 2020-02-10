@@ -30,19 +30,19 @@ If it succeeded, miner should print its response, which should be the normal hel
 HIVE_HOST_URL="http://api.hiveos.farm"
 
 #Id of the rig, numeric value from admin panel
-RIG_ID=554767
+RIG_ID=[removed]
 
 #Rig passord as in admin panel
-RIG_PASSWD="l9NBneE5"
+RIG_PASSWD=[removed]
 
 #Rig hostname and worker name for pool
 WORKER_NAME="MaynardVII"
 
 #Id of the farm
-FARM_ID=79395
+FARM_ID=
 
 #Selected miners
-MINER=custom
+MINER=claymore
 MINER2=
 
 #Rig timezone
