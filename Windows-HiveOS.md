@@ -13,11 +13,11 @@ Windows USERS: SWARM now requires latest .NET and Powershell Core:
 **Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.**
 
 To start SWARM and synchronize with HiveOS- You must do the following:
-
-Start SWARM.bat, and follow instructions on setup. Once it is completed- Close window and start SWARM again.
-If there is issues, try restarting computer to refresh environment variables, and run SWARM.bat again.
-The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
+* Start SWARM.bat, and follow instructions on setup. 
+* The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
 arguments section' for setting up a custom miner. Copy/Save the arguments for later.
+* Once it is completed- Close window and start SWARM again.
+* If there is issues, try restarting computer to refresh environment variables, and run SWARM.bat again.
 
 At startup, after SWARM has detected settings, you should see the following message:
 
@@ -26,6 +26,9 @@ At startup, after SWARM has detected settings, you should see the following mess
 If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker!
 
 SWARM's main logo will appear, and then another window will open- This is agent window that works independently of SWARM to gather stats and information for HiveOS. It does not close when SWARM closes, because this way you can still communicate with HiveOS's server. Once this window is open- There is now communication between SWARM and HiveOS.
+
+If you go to HiveOS's website, and your farm - The worker should be there. It is ready for setting up a flight sheet
+for SWARM.
 
 Now you will set up a flight sheet for your worker and/or farm, specifying SWARM as the miner along with arguments you wish to use with SWARM. Then you will apply that flight sheet to your worker, like you would with any other HiveOS miner. See HiveOS install wiki here on how to set it up: https://github.com/MaynardMiner/SWARM/wiki/HiveOS-Unix-Install.
 
