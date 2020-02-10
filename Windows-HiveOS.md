@@ -21,7 +21,9 @@ At startup, after SWARM has detected settings, you should see the following mess
 
 "Saying Hello To HiveOS"
 
-If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker! Here is an example output of Rig.Conf:
+If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker! 
+
+Here is an example output of Rig.Conf:
 
 ```
 ### MINERS HIVE CONFIG ################################
