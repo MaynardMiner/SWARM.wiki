@@ -36,7 +36,7 @@ RIG_ID=[removed]
 RIG_PASSWD=[removed]
 
 #Rig hostname and worker name for pool
-WORKER_NAME="MaynardVII"
+WORKER_NAME="rig1"
 
 #Id of the farm
 FARM_ID=
