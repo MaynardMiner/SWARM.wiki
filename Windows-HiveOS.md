@@ -39,7 +39,7 @@ RIG_PASSWD=[removed]
 WORKER_NAME="rig1"
 
 #Id of the farm
-FARM_ID=
+FARM_ID=[removed]
 
 #Selected miners
 MINER=claymore
