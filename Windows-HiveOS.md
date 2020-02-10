@@ -13,14 +13,13 @@ Windows USERS: SWARM now requires latest .NET and Powershell Core:
 **Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.**
 
 To start SWARM and synchronize with HiveOS- You must do the following:
- 
-Open .bat file:
 
--Specify ``-Hive_Hash`` argument with your farm's farm hash. See HiveOS website on how to attain your account's farm hash.
+Start SWARM.bat, and follow instructions on setup. Once it is completed- Close window and start SWARM again.
+If there is issues, try restarting computer to refresh environment variables, and run SWARM.bat again.
+The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
+arguments section' for setting up a custom miner. Copy/Save the arguments for later.
 
--Adjust/modify remaining arguments to your specifications.
-
-This will enable HiveOS stats to HiveOS website. At startup, you should see the following message:
+At startup, after SWARM has detected settings, you should see the following message:
 
 "Saying Hello To HiveOS"
 
