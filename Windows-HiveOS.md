@@ -6,8 +6,6 @@ Windows USERS: SWARM now requires latest .NET and Powershell Core:
 
     https://github.com/PowerShell/PowerShell/releases
 
-    https://dotnet.microsoft.com/download/dotnet-framework/net472
-
 **SUPER IMPORTANT NOTE!! READ THIS:**
 
 **Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.**
