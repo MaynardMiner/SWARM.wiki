@@ -5,6 +5,7 @@ Dependencies:
 Windows USERS: SWARM now requires latest Powershell Core and C++ Runtime:
 
 https://github.com/PowerShell/PowerShell/releases
+
 https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 
 **SUPER IMPORTANT NOTE!! READ THIS:**
