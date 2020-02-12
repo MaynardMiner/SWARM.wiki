@@ -182,7 +182,7 @@ curl -L -o /tmp/SWARM.tar.gz https://github.com/MaynardMiner/SWARM/releases/tag/
 sudo tar zxf /tmp/powershell.tar.gz -C /swarm
 
 # Install SWARM
-cd swarm
+cd /swarm
 sudo install_linux
 sudo ./swarm
 ```
