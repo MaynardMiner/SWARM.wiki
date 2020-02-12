@@ -68,3 +68,5 @@ Swarm is open sourced- And I try to continuously update repository as bugs are f
 **The algorithm states veil, but I am mining x16rt, what is going on?**
 
 nlpool.nl labels the coin veil independent of other x16rt algorithms due to wallet design, but it is an x16rt algorithm.
+
+There are various changes like this. SWARM uses the official HiveOS naming schema for website, so that you can make oc profiles for each algorithm.
