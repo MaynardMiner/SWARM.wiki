@@ -8,7 +8,7 @@ https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-d
 
 **SUPER IMPORTANT NOTE!! READ THIS:**
 
-**Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats.**
+**Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats and settings.**
 
 To start SWARM and synchronize with HiveOS- You must do the following:
 * Start SWARM.bat, and follow instructions on setup. 
