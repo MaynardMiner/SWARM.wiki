@@ -13,7 +13,8 @@ https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-d
 To start SWARM and synchronize with HiveOS- You must do the following:
 * Start SWARM.bat, and follow instructions on setup. 
 * The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
-arguments section' for setting up a custom miner. Copy/Save the arguments for later.
+  arguments section' for setting up a custom miner. Copy/Save the arguments for later.
+![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Copy_Sample.png)
 * Once it is completed- Close window and start SWARM again.
 * If there is issues, try restarting computer to refresh environment variables, and run SWARM.bat again.
 
