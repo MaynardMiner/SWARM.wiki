@@ -1,6 +1,6 @@
 As of 1.6.2 SWARM windows version works with HiveOS to give you remote control over your windows miner.
 
-SWARM requires latest Powershell Core and C++ Runtimes. Install 2012 C++ Runtime and 2015,2017,2019 Runtime
+SWARM requires latest Powershell Core and C Runtimes. Install 2012 C Runtime and 2015,2017,2019 Runtime
 
 https://github.com/PowerShell/PowerShell/releases
 
