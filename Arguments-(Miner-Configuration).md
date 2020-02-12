@@ -65,7 +65,13 @@ Below is an example of mining two coins, but specifying coin params for RVN to s
 
 ## JSON Configuration ##
 
-SWARM can run using a .json instead of arguments.
+SWARM can run using a .json instead of arguments. Currently Windows requires that the .json is compressed.
+
+You can get a .json of your current parameters with the commands:
+
+``get parameters json``
+
+``get parameters json compressed``
 
 ### [SWARM default JSON config file](https://github.com/MaynardMiner/SWARM/blob/master/config/parameters/default.json)
 
