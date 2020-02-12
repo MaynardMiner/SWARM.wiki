@@ -75,4 +75,6 @@ There are various changes like this. SWARM uses the official HiveOS naming schem
 
 SWARM uses an algebraic equation to calculate the number of 288 periods it should mine within a day to get as close to the developer fee as it possibly can (usually a +/- 10 second deviation) depending on your ``-Interval`` parameter. As of this wiki, the current developer fee is 1.5% daily. At 1.5% with BTC at the price of $10,000 USD, the fastest consumer card on the market 2080ti will be ~0.02 USD a day goes to developer. If you think that is too much, I have nothing to say to you. It may look like SWARM is taking more, because the period changes happen about ~5 hours, but it is very accurate.
 
+At the time of this message, I have hundreds of users but make less than $2.00 a day from them. I ask to consider donating with the -Donate parameter if you find it useful.
+
 There are items in SWARM that checks for tampering of the Developer fee. If you start trying to change SWARM, and it stops working- It is because of this. I keep SWARM open source purely for users to modify to their likely, but if you are going to modify it to cheat the 1.5% fee, I wanted to at least make some kind of challenge to do it.
