@@ -47,7 +47,8 @@ and -Wallet1 to coin you wish to exchange to.
 ## SAMPLE SETUP OF MULTIPLE COINS / ALGORITHMS MINING ##
 
 ```
-SWARM has the ability to mine a finite number of algorithms/coins.
+SWARM has the ability to mine a finite number of algorithms/coins, instead of attempting to
+use all available.
 Below is an example to mine only RVN and XCZ on zergpool.
 
 -RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r,mtp -Coin RVN,XCZ -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
