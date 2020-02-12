@@ -38,7 +38,8 @@ Items inside of [brackets] are meant to be selected by user. The brackets[] shou
 ```
 SWARM has the ability to mine a single algorithm or coin, if supported on the pool you selected.
 It will go through all stored miners capable of mining your choice, and then select the best one.
-Below is a sample for x16 / RVN. If you wish to mine with auto-exchange to BTC, omit -Coin argument.
+Below is a sample for x16 / RVN. If you wish to mine with auto-exchange to BTC, omit -Coin argument
+and use BTC address instead for -Wallet1.
 
 -RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r -Coin RVN -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
 ```
