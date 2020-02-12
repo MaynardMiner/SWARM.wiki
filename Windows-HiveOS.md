@@ -17,15 +17,14 @@ To start SWARM and synchronize with HiveOS- You must do the following:
  
  ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Copy_Sample.png)
 
-    If you forget copy arguments, you can see the newly created config in ".\config\parameters\newarguments.json". After 
-    starting SWARM again without help starting now, you should be able to open a commmand prompt or the SWARM terminal now 
-    on desktop and type:
+*  If you forget copy arguments, you can see the newly created config in ".\config\parameters\newarguments.json". After 
+   starting SWARM again without help starting now, you should be able to open a commmand prompt or the SWARM terminal now 
+   on desktop and type:
   
-    ``get parameters json compressed``
+   ``get parameters json compressed``
 
-    This will print out a compressed .json form of your configs, which is a useful command to know while playing around
-    with SWARM's settings. HiveOS flights sheets can also accept compressed .json instead of arguments.
-
+   This will print out a compressed .json form of your configs, which is a useful command to know while playing around
+   with SWARM's settings. HiveOS flights sheets can also accept compressed .json instead of arguments.
 * Once it is completed- Close window and start SWARM again.
 * If there is issues, try restarting computer to refresh environment variables, and run SWARM.bat again.
 
