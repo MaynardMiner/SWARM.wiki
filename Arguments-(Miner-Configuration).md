@@ -65,6 +65,36 @@ Below is an example of mining two coins, but specifying coin params for RVN to s
 -RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r,mtp -Coin RVN,XCZ -Coin_Params RVN:none:solo:exchange -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
 ```
 
+## BANS ##
+
+While testing, you may find a miner/algorithm/coin/pool is undesirable, but still wish to use everything else.
+This is where the ``-Bans`` argument comes in. There is two different formats for bans:
+
+``-Bans [Item]``
+
+This will place a global ban on a particular item that would normally not otherwise be able to be omitted with
+current parameters. An example of this would be banning a miner altogether.
+
+``-Bans fancyix-1``
+
+This would ban the fancyix-1 from AMD miner list.
+
+Maybe there is just a particular algorithm you wish to not use with that miner. This is where the second format comes into play. You can can use a divider to specify ``[algorithm]:[Item]``
+
+``-Bans x22i:fancyix1``
+
+Now fancyix-1 will still run, but simply not use that algorithm.
+
+You can have as many bans as you want, comma separating each item.
+
+``-Bans x16r:zpool,x22i:fancyix-1,gminer-amd-1``
+
+This will prevent mining x16r on zpool, prevent fancyix-1 mining x22i to be used, and SWARM will not use gminer-amd-1. The names of the items you can ban are simple the names listed in the ``get stats`` screen. Also, when SWARM's AI posts a message to HiveOS such as:
+
+``Ban- x16r:t-rex-1 no hash``
+
+If you notice, x16r:t-rex-1 is in the format you need to cut/copy to your flight sheet to make it permanent.
+
 ## JSON Configuration ##
 
 SWARM can run using a .json instead of arguments. Currently Windows requires that the .json is compressed.
