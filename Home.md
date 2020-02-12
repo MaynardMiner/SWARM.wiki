@@ -28,7 +28,6 @@ Section 3: Updating-
    * [Updating Using Git](https://github.com/MaynardMiner/SWARM/wiki/Updating-Using-Git)
 
 Section 4: Additional Information-
-   * [AMD Vega](https://github.com/MaynardMiner/SWARM/wiki/Mining-with-AMD-VEGA-GPU)
    * [Whalesburg Custom Pool](https://github.com/MaynardMiner/SWARM/wiki/Whalesburg-Pool)
    * [FAQ](https://github.com/MaynardMiner/SWARM/wiki/FAQ)
    * [Photos of Use](https://github.com/MaynardMiner/SWARM/wiki/Pictures-Of-Operation-(Windows))
