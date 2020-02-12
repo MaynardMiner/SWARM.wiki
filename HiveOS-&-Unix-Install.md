@@ -54,6 +54,7 @@ https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed
 
 -RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
+
 ```
 
 ## SAMPLE SETUP OF SINGLE COIN / ALGORITHM MINING ##
@@ -63,7 +64,27 @@ SWARM has the ability to mine a single algorithm or coin, if supported on the po
 It will go through all stored miners capable of mining your choice, and then select the best one.
 Below is a sample for x16 / RVN. If you wish to mine with auto-exchange to BTC, omit -Coin argument.
 
--RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r -Coin RVN -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5
+-RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r -Coin RVN -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
+```
+
+## SAMPLE SETUP OF MULTIPLE COINS / ALGORITHMS MINING ##
+
+```
+SWARM has the ability to mine a finite number of algorithms/coins.
+Below is an example to mine only RVN and XCZ on zergpool.
+
+-RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r,mtp -Coin RVN,XCZ -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
+```
+
+## SAMPLE SETUP OF MULTIPLE COINS / ALGORITHMS MINING WITH SOLO MINING FOR 1 Coin (Auto-Exchange).##
+
+```
+SWARM, on top of the ability to mine certain coins/algorithms (or all of them available), it also allows you
+to solo/party mine coins on pools that allow it, and will switch to solo mode if it is the most profitable.
+
+Below is an example of mining two coins, but specifying coin params for RVN to solo mine w/BTC auto-exchange.
+
+-RigName1 SWARM -Location US -PoolName zergpool -Algorithm x16r,mtp -Coin RVN,XCZ -Coin_Params RVN:none:solo:exchange -Type NVIDIA1 -Wallet1 1RVNsdO6iuwEHfoiuwe123hsdfljk -Donate .5 -Auto_Coin Yes
 ```
 
 further details on argument setup is here:
