@@ -21,7 +21,9 @@ https://www.lifewire.com/how-to-port-forward-4163829
 The steps are thus:
 
 1.) Set a static ip address on both ASIC and computer.
+
 2.) Access router, and find port forwarding option.
+
 3.) Add the ip address of ASIC and remote computer,
     along with the port in question to the list.
 
