@@ -176,15 +176,15 @@ Next you would install SWARM:
 
 ```
 # Download SWARM
-curl -L -o /tmp/SWARM.tar.gz https://github.com/MaynardMiner/SWARM/releases/tag/v2.5.4
+curl -L -o /tmp/SWARM.tar.gz https://github.com/MaynardMiner/SWARM/releases/tag/v[version]
 
 # Extract SWARM
-sudo tar zxf /tmp/powershell.tar.gz
+sudo tar zxf /tmp/powershell.tar.gz -C /swarm
 
 # Install SWARM
-cd SWARM.2.4.5
-pwsh -command "./install.ps1"
-chmod 777 -R $HOME/.local/share/powershell
+cd swarm
+sudo install_linux
+sudo ./swarm
 ```
 
 Lastly, you would edit /SWARM.2.5.4/swarm with your arguments, and then run. ASICS are too varied in their designs to guarantee that this will work. However, know that attempting to do this, will not damage your ASIC.
