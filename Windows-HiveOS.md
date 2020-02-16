@@ -15,7 +15,7 @@ To start SWARM and synchronize with HiveOS- You must do the following:
 * The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
   arguments section' for setting up a custom miner. Copy/Save the arguments for later. 
  
- ![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Copy_Sample.png)
+ ![alt text](https://github.com/MaynardMiner/SWARM_PHOTOS/blob/master/Copy_Sample.png)
 
 *  If you forget copy arguments, you can see the newly created config in ".\config\parameters\newarguments.json". After 
    starting SWARM again without help starting now, you should be able to open a commmand prompt or the SWARM terminal now 
@@ -38,7 +38,7 @@ If you don't see this:
 * verify that you have -Hive_Hash argument set correctly in ``config\parameters\newarguments.json``.
 * try running Hive_Windows_Reset.bat, and deleting the debug folder to remove rig data.
 
-![alt text](https://raw.githubusercontent.com/MaynardMiner/SWARM/master/build/data/Win_hive1.png)
+![alt text](https://github.com/MaynardMiner/SWARM_PHOTOS/blob/master/Win_hive1.png)
 
 If it succeeded, miner should print its response, which should be the normal hello response you would get using HiveOS. It will state is it using default flight sheet, which is Claymore. This is a good sign. It means it has successfully registered your rig as a worker! 
 
