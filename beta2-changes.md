@@ -2,7 +2,7 @@
 
 ## VERY IMPORTANT
 
-SWARM now requires latest beta version of powershell:
+SWARM now requires latest beta version of powershell for upcoming version:
 
 https://github.com/PowerShell/PowerShell/releases/tag/v7.0.0-rc.3
 
