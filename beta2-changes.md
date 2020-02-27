@@ -10,14 +10,18 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
 
 ## CHANGES
 
+* ``-Interval`` parameter is now in minutes, not seconds.
 * ``-Benchmark`` parameter has been removed. Less than 5 minutes will produce inaccurate stats, more than 5 minutes is
-   a waste in time.
-* SWARM will now by default pull stats every 300 seconds (5 minutes)
-* SWARM will only switch miners if these conditions have met:
+   a waste in time. This means that ``-Interval`` ideally should be divisible by 5 (10, 15, 30, 45, etc)., but any value 
+   can be accepted.
+* SWARM will now by default pull stats every 300 seconds (5 minutes).
+* SWARM will only switch miners if one of these conditions have been met:
   * When miners are sorted, it checks and internal stopwatch. If the stop watch has exceeded
     the ``-Interval`` parameter in seconds, it will add all new algos/coins data to the data
     base. If it has not, it will simply refresh/add only the new data for the coins/algos being
     mined. Stats will still be written as normal every 300 seconds.
+  * If Admin trigger is activated.
+  * If donate trigger is activated.
 * SWARM ``-stat_algo`` and ``-stat_coin`` parameters have changed to the following options:
 
 ```
@@ -37,7 +41,7 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
 ```
 
 "MA" means simple moving average.
-"EMA" means weighted moving average. (Smoothed, favors more recent price data in average)
+"EMA" means weighted moving average. (Smoothed, favors more recent price data in average).
 
 * ``-Historical_Bias`` Will work with coins now, but its data will not be accurate until 24 hours
    of data has been collected.
@@ -54,3 +58,6 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
   data by at least 30% (Unless CPU use is high from a miner).
 
 * Fixed Switching_Threshold to work better for coins.
+
+* Miners using both -CoinExchange "ETH" and -Poolname "Whalesburg", SWARM will only grab ETH pricing once to help
+  reduce IP bans from cryptocompare.
