@@ -113,6 +113,9 @@ Avg_Hashrate: Simple 288 period (day) moving average of pool hashrate
 
 Pulls: Reference to the number of pull that have happened in the day.
 
+Historical_Bias: Current deviation between daily estimate MA and 24_hour_actual.
+If weekly values are stored, it will use weekly MA rather than 24 hour.
+
 Start_Of_Day: Beginning of the day in UTC.
 
 Locked: Whether or not stat is locked (future implementation)
