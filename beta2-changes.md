@@ -19,7 +19,8 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
   * When miners are sorted, it checks an internal stopwatch. If the stopwatch has exceeded
     the ``-Interval`` parameter in seconds, it will add all new algos/coins data to the data
     base. If it has not, it will simply refresh/add only the new data for the coins/algos being
-    mined. Stats will still be written as normal every 300 seconds.
+    mined. Stats will still be written as normal every 300 seconds. For the most part- ``-Interval``
+    will behave similarly.
   * If Admin trigger is activated.
   * If donate trigger is activated.
 * SWARM ``-stat_algo`` and ``-stat_coin`` parameters have changed to the following options:
