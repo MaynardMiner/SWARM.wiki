@@ -102,15 +102,27 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
 ```
 
 Live: The price SWARM gathered from the estimate/paying of pool at time of pull.
+
 Active: Either 24_hourBTC for coins, or 24_hour_Actual for algorithms
+
 MA: Simple moving average of the specified time period
+
 EMA: Weighted moving average of the specified time period
+
 Avg_Hashrate: Simple 288 period (day) moving average of pool hashrate
+
 Pulls: Reference to the number of pull that have happened in the day.
+
 Start_Of_Day: Beginning of the day in UTC.
+
 Locked: Whether or not stat is locked (future implementation)
+
 Updated: Last time pool was successfully checked for this item
+
 Daily_Values: container to store 7 periods (week) of Daily_MA estimates
+
 Daily_Actual_Values: container to store 7 periods (week) of actual returns
+
 Daily_Hashrate_Values: container to store 7 periods (week) of daily hashrate average.
-Live_Values: container to store 288 periods (week) of Live estimates.
+
+Live_Values: container to store 288 periods (day) of Live estimates.
