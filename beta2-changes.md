@@ -16,7 +16,7 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
    can be accepted.
 * SWARM will now by default pull stats every 300 seconds (5 minutes).
 * SWARM will only switch miners if one of these conditions have been met:
-  * When miners are sorted, it checks and internal stopwatch. If the stop watch has exceeded
+  * When miners are sorted, it checks an internal stopwatch. If the stop watch has exceeded
     the ``-Interval`` parameter in seconds, it will add all new algos/coins data to the data
     base. If it has not, it will simply refresh/add only the new data for the coins/algos being
     mined. Stats will still be written as normal every 300 seconds.
