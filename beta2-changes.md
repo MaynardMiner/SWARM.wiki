@@ -79,7 +79,7 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
     of time in the Minute_10_EMA. However, because it was only 10 minutes, Minute_15_EMA
     is still valid stat. Therefor, SWARM will migrate the Minute_15_EMA to the minute_10_EMA
     value, and factor the Minute_15_EMA into the all moving averages + incoming estimate. Then
-    continues on. We are aware this is a better way to handle this, and will implemented in future.
+    continues on. We are aware there is a better way to handle this, and will implemented in future.
 
 ## New Statistics
 
