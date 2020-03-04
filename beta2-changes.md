@@ -161,7 +161,8 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
 
 Live: The price SWARM gathered from the estimate/paying of pool at time of pull.
 
-Active: Either 24_hourBTC for coins, or 24_hour_Actual for algorithms
+Active: Either 24_hourBTC for coins, or 24_hour_Actual for algorithms. PPS Pools
+Will always show -1. They are handled differently (nicehash and whalesburg).
 
 MA: Simple moving average of the specified time period
 
