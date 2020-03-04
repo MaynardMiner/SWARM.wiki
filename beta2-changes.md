@@ -6,24 +6,75 @@ SWARM now requires latest beta version of powershell for upcoming version:
 
 https://github.com/PowerShell/PowerShell/releases/tag/v7.0.0-rc.3
 
-Running ``install_linux`` will update powershell. HiveOS is done automatically.
+Running ``install_linux`` will update powershell. HiveOS is done automatically. This is important, as the executable for powershell is different- From ``pwsh`` to ``pwsh-preview``. You can have both version 6 and 7 installed at the same time, if you desire to rollback.
 
-## CHANGES
+## Argument Changes
 
-* ``-Interval`` parameter is now in minutes, not seconds.
-* ``-Benchmark`` parameter has been removed. Less than 5 minutes will produce inaccurate stats, more than 5 minutes is
-   a waste in time. This means that ``-Interval`` ideally should be divisible by 5 (10, 15, 30, 45, etc)., but any value 
-   can be accepted.
-* SWARM will now by default pull stats every 300 seconds (5 minutes).
-* SWARM will only switch miners if one of these conditions have been met:
-  * When miners are sorted, it checks an internal stopwatch. If the stopwatch has exceeded
-    the ``-Interval`` parameter in seconds, it will add all new algos/coins data to the data
-    base. If it has not, it will simply refresh/add only the new data for the coins/algos being
-    mined. Stats will still be written as normal every 300 seconds. For the most part- ``-Interval``
-    will behave similarly.
-  * If Admin trigger is activated.
-  * If donate trigger is activated.
-* SWARM ``-stat_algo`` and ``-stat_coin`` parameters have changed to the following options:
+``-StatsInterval``
+ * Now is in minutes, not seconds. Default has changed to 3.
+
+``-Benchmark``
+ * Now is in minutes, not seconds. Default has changed to 3.
+
+``-Interval``
+ * Now is in minutes, not seconds. Default has changed to 5.
+
+``-Historical_Bias``
+  * Format is now [Penalty]:[Bonus]
+  * Penalty sets the maximum penalty you wish to place on an incoming estimate
+    based on historical returns.
+  * Bonus sets the maximum bonus you wish to place on an incoming estimate
+    based on historical returns.
+  * Default is now ``-Historical_Bias 1:1``
+
+``-Throttle``
+  * Default is 0 (AUTO) 
+  * Sets the maximum allowed parallel threads used for building database.
+  * Ideally, cpu thread use should be N + 1, where N is the number of cores.
+    This is what default is set to do in auto.
+  * Depending on storage device, and other resources- setting it to a lower
+    or higher value may improve speed.
+
+``-Stat_Algo and -Stat_Coin``
+  * New time periods:
+    * 10_Minute_MA
+    * 10_Minutes_EMA
+    * 15_Minute_MA
+    * 15_Minute_EMA
+    * 30_Minute_MA
+    * 30_Minute_EMA
+    * 1_Hour_MA
+    * 1_Hour_EMA
+    * 4_Hour_MA
+    * 4_Hour_EMA
+    * Day_MA
+    * Day_EMA
+  * MA means "Moving Average", which is a simple moving average of each estimate pulled.
+  * EMA means "Exponential Moving Average", which is a weighted moving average that favors
+    more recent pricing.
+
+## Runtime Changes
+* SWARM will always build database every 300 seconds. ``-SWARM_MODE`` yes is based
+  on every :05 increment in time, such as 12:05, 12:10, 12:15 as usual.
+* ``-StatsInterval`, ``-Benchmark``, and ``-Interval`` behave differently now.
+   * Once SWARM has completed building the database, and updated stats, it will check
+     if ``-Interval`` time has elapsed. If it has, it will load all available miners.
+     If it has not- It will either load previous miners (if SWARM was able to retrieve
+     data) or all available miners.
+   * At the benchmarking phase, SWARM will check the miner process runtime. If it is equal
+     to or exceeds the ``-StatsInterval`` parameter, or if there is no previous stat and
+     it exceeds the ``-Benchmark`` parameter, it will record the running hashrate. If not
+     then it will skip until next time.
+* Parallel build of database.
+  * SWARM now gathers most pool data, and writes stats in parallel, based on the ``-Throttle``
+    parameter. For users using slower cpus/storage, this will likely not make much difference.
+    For users using better equipment- This could increase database speed over 50%.
+* New statistics. SWARM AI has implemented a better statistics system, which includes:
+  * Removing erroneous data when SWARM has issues connecting to pools, or being shut off.
+    SWARM intelligently reacts to gaps in time.
+  * SWARM resets stats if shutoff longer than 24 hours.
+
+## New Statistics
 
 ```
    Live (Last price pull from pool)
@@ -63,7 +114,7 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically.
 * Miners using both -CoinExchange "ETH" and -Poolname "Whalesburg", SWARM will only grab ETH pricing once to help
   reduce IP bans from cryptocompare.
 
-* This is a sample of the new stat file:
+* This is a sample of the new stat file for pools, which soon will be used for miners as well:
 
 ```
 {
