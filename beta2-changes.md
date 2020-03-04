@@ -56,7 +56,7 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
 ## Runtime Changes
 * SWARM will always build database every 300 seconds. ``-SWARM_MODE`` yes is based
   on every :05 increment in time, such as 12:05, 12:10, 12:15 as usual.
-* ``-StatsInterval`, ``-Benchmark``, and ``-Interval`` behave differently now.
+* ``-StatsInterval``, ``-Benchmark``, and ``-Interval`` behave differently now.
    * Once SWARM has completed building the database, and updated stats, it will check
      if ``-Interval`` time has elapsed. If it has, it will load all available miners.
      If it has not- It will either load previous miners (if SWARM was able to retrieve
