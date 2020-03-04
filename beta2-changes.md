@@ -73,6 +73,13 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
   * Removing erroneous data when SWARM has issues connecting to pools, or being shut off.
     SWARM intelligently reacts to gaps in time.
   * SWARM resets stats if shutoff longer than 24 hours.
+  * SWARM will migrate data during period in which there is gaps in time.
+    An example:
+    SWARM failed to connect to the pool for 10 minutes. This means that there is a gap
+    of time in the Minute_10_EMA. However, because it was only 10 minutes, Minute_15_EMA
+    is still valid stat. Therefor, SWARM will migrate the Minute_15_EMA to the minute_10_EMA
+    value, and factor the Minute_15_EMA into the all moving averages + incoming estimate. Then
+    continues on.
 
 ## New Statistics
 
