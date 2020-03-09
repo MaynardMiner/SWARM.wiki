@@ -2,9 +2,9 @@
 
 ## VERY IMPORTANT
 
-SWARM now requires latest beta version of powershell for upcoming version:
+SWARM now requires latest 7.0.0 version of powershell for upcoming version:
 
-https://github.com/PowerShell/PowerShell/releases/tag/v7.0.0-rc.3
+https://github.com/PowerShell/PowerShell/releases/tag/v7.0.0
 
 Running ``install_linux`` will update powershell. HiveOS is done automatically. This is important, as the executable for powershell is different- From ``pwsh`` to ``pwsh-preview``. You can have both version 6 and 7 installed at the same time, if you desire to rollback.
 
