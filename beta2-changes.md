@@ -43,8 +43,8 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
     * 15_Minute_EMA
     * 30_Minute_MA
     * 30_Minute_EMA
-    * 1_Hour_MA
-    * 1_Hour_EMA
+    * Hour_MA
+    * Hour_EMA
     * 4_Hour_MA
     * 4_Hour_EMA
     * Day_MA
