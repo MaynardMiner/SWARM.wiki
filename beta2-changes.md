@@ -45,8 +45,8 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
     * 30_Minute_EMA
     * Hour_MA
     * Hour_EMA
-    * 4_Hour_MA
-    * 4_Hour_EMA
+    * Hour_4_MA
+    * Hour_4_EMA
     * Day_MA
     * Day_EMA
   * MA means "Moving Average", which is a simple moving average of each estimate pulled.
