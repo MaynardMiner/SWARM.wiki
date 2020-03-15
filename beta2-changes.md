@@ -38,12 +38,12 @@ Running ``install_linux`` will update powershell. HiveOS is done automatically. 
 ``-Stat_Algo and -Stat_Coin``
   * New time periods:
     * Live
-    * 10_Minute_MA
-    * 10_Minutes_EMA
-    * 15_Minute_MA
-    * 15_Minute_EMA
-    * 30_Minute_MA
-    * 30_Minute_EMA
+    * Minute_10_MA
+    * Minute_10_EMA
+    * Minute_15_MA
+    * Minute_15_EMA
+    * Minute_30_MA
+    * Minute_30_EMA
     * Hour_MA
     * Hour_EMA
     * Hour_4_MA
