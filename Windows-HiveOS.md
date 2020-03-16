@@ -11,6 +11,9 @@ https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-d
 **Swarm is a STANDALONE miner. You DO NOT run with HiveOS windows! HiveOS windows is NOT needed. SWARM gathers all of the needed data and statistics required for HiveOS on its own. It is nearly as expansive as HiveOS in linux as far as stats and settings.**
 
 To start SWARM and synchronize with HiveOS- You must do the following:
+* (Optional) Run Windows_10_Optimize.bat as administrator. This will attempt to modify registry entries
+  for AMD, as well as do things like attempt to disable one drive, windows Update, etc. (things that can
+  interfere with mining). Reboot. **Note: This will cause issues with gaming with AMD cards**
 * Start SWARM.bat, and follow instructions on setup. 
 * The swarm_help will print out arguments once finished that you will copy and use in the 'extra config
   arguments section' for setting up a custom miner. Copy/Save the arguments for later. 
