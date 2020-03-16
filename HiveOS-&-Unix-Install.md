@@ -51,9 +51,11 @@ https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 ## SAMPLE SETUP Of ARGUMENTS FOR PROFIT SWITCHING: ##
 
 ```
-Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed
+Items inside of [brackets] are meant to be selected by user. The brackets[] should be removed.
+There is a file .\help\SWARM_help.txt that explains each parameters, and all parameters
+available in SWARM.
 
--RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: [AMD1] or [NVIDIA1] or [AMD1,NVIDIA2]] -Wallet1 [Your BTC Wallet] -Donate .5
+-RigName1 SWARM -Location [Choose one: US or Europe or Asia] -PoolName [Choose Any Number Of Pools: nlpool,blockmasters,zergpool,nicehash,fairpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool] -Type [Choose where applicable: AMD1 or NVIDIA1 or AMD1,NVIDIA2] -Wallet1 [Your BTC Wallet] -Donate .5
 
 ```
 
