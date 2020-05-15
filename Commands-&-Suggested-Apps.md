@@ -92,11 +92,13 @@ of miners (in case it was posted a miner was updated), ``source`` can be used in
 
 To give an example:
 
-```version update z-enemy 1.20 https://github.com/MaynardMiner/MM.Compiled-Miners/releases/download/v4.0/z-enemy-Linux9-1.tar.gz```
+```version update z-enemy 1.20 "https://github.com/MaynardMiner/MM.Compiled-Miners/releases/download/v4.0/z-enemy-Linux9-1.tar.gz"```
 
 Rules for updating miner:
 
 -Compression must be tar.gz for linux, or .zip in windows.
+
+-Place link between quotes to avoid command-line issues.
 
 ### Bans Command
 
