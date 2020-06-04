@@ -17,7 +17,7 @@ This is how to setup miner within HiveOS. Scroll further down if you are attempt
 
 This is an example of how to remote install/update miner. It is the fastest way to get going. Simply enter tar.gz file name from latest release. If directed here from the Windows setup guide- Use the Windows.zip version instead. Then insert link into the custom miner link box. Next in wallet/worker templates enter 'blah'. Lastly, your setup arguments go in the last box, labeled extra config arguments. After that, you are are good to go! See wiki on proper argument use. Here is a photo of setup:
 
-Coin/Wallet is irrelevant. You can basically enter whatever you want. Then navigate to custom miner:
+Coin/Wallet is irrelevant. You can basically enter whatever you want. However using a coin you want to track through HiveOS is suggested. But the point made here is that you can use anything. Then navigate to custom miner:
 
 ![alt text](https://github.com/MaynardMiner/SWARM_PHOTOS/blob/master/First_Step.png)
 
