@@ -44,7 +44,7 @@ cd /hive/miners/custom/SWARM && git pull
 
 ## FULL ARGUMENT LIST: ##
 
-# NOTE: AS OF 2.7.0, Arguments Are Not Required When First Starting SWARM! Starting SWARM Without 'Extra Config Arguments' Will Begin Guided Help, In Which After A Few Questions- You are Mining! ##
+### NOTE: AS OF 2.7.0, Arguments Are Not Required When First Starting SWARM! Starting SWARM Without 'Extra Config Arguments' Will Begin Guided Help, In Which After A Few Questions- You are Mining! ##
 
 https://github.com/MaynardMiner/SWARM/blob/master/help/SWARM_help.txt
 
