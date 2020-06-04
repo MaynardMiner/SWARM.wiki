@@ -106,8 +106,8 @@ BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES 
 
 **IMPORTANT NOTE PLEASE READ**: 
 
-When SWARM first starts- it exports .\build\export.tar.gz to .\build\export. These are libs generally required for
-miner to work. They are 64-bit binary library that are built on an Ubuntu machine. Depending on your distribution/hardware/setup you may need to make/build your own libs in place of the ones packed. If you make your own lib, it is suggested to add it to the export folder in place of the lib that is unpacked. If you notice in the .\build\export folder- some libs require symlinks to the lib.
+When SWARM first starts- it exports .\build\lib64.tar.gz to /user/local/swarm/lib64. These are libs generally required for
+miners to work. They are 64-bit binary libraries that are built on an Ubuntu machine. Depending on your distribution/hardware/setup you may need to make/build your own libs in place of the ones packed. If you make your own lib, it is suggested to add it to the export folder in place of the lib that is unpacked. If you notice in the .\build\export folder- some libs require symlinks to the lib.
 
 SWARM requires these dependencies (beyond dependencies required for background miners- See their github to determine them).
 
