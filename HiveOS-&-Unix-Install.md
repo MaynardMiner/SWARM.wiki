@@ -93,6 +93,13 @@ further details on argument setup is here:
 
 https://github.com/MaynardMiner/SWARM/wiki/Arguments-(Miner-Configuration)
 
+## Alternative Option: Local Parameter Setup
+
+SWARM has a folder labeled configs. In each directory there is .json files which make up the bulk of all the different options/configurations of SWARM. In each folder there is a readme explaining what each parameter does, and how to use.
+
+SWARM in configs\parameters folder has a .json file labled "defaults.json". If this file is copied, and pasted as "newarguments.json" in the same directory- SWARM will use this file instead. No parameters are needed then. You can launch
+SWARM without the need of arguments, and on each update- it will transfer your parameters (as with all other .json located within the config folder).
+
 ## Setup for (Ubuntu/Unix) ##
 
 BELOW IS FOR INSTALLING ON A UNIX SYSTEM OTHER THAN HIVE, OR IF YOU HAVE ISSUES INSTALLING THE HIVEOS VERSION:
