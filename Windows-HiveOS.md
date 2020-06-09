@@ -1,3 +1,21 @@
+## Current Working Function In Windows Version With HiveOS:
+
+* Hashrate Watchdog (is monitored through background agent window)
+* Autofan (Uses original HiveOS Autofan codebase. This works better with current Windows Driver control, since it behaves differently than linux)
+* stop miner
+* restart miner
+* push interval setting
+* rocket launch
+* run command (You can run windows commands fine remotely like in linux HiveOS)
+* server url (should be part of config)
+* config settings
+* reboot
+* shutdown
+
+All OC mirrors HiveOS. You can set DPM and MDPM to force P-States in AMD cards. You can also set aggressive and non-aggressive oc settings. NVIDIA cards Memory clocks works like you would in Windows. You don't have to double the mem clock speed to get linux equivalent- Use whatever setting you currently use.
+
+## HiveOS Control
+
 As of 1.6.2 SWARM windows version works with HiveOS to give you remote control over your windows miner.
 
 SWARM requires latest Powershell Core and Visual C Runtimes. Install 2012 Visual C Runtime and 2015,2017,2019 Visual C Runtime.
