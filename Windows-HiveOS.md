@@ -11,6 +11,7 @@
 * config settings
 * reboot
 * shutdown
+* miner delay
 
 All OC mirrors HiveOS. You can set DPM and MDPM to force P-States in AMD cards. You can also set aggressive and non-aggressive oc settings. NVIDIA cards Memory clocks works like you would in Windows. You don't have to double the mem clock speed to get linux equivalent- Use whatever setting you currently use.
 
