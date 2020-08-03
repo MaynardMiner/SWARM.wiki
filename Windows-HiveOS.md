@@ -108,3 +108,19 @@ for SWARM.
 Now you will set up a flight sheet for your worker and/or farm, specifying SWARM as the miner along with arguments you wish to use with SWARM. Then you will apply that flight sheet to your worker, like you would with any other HiveOS miner. See HiveOS install wiki here on how to set it up: https://github.com/MaynardMiner/SWARM/wiki/HiveOS-&-Unix-Install.
 
 SWARM will notice this change, and write arguments into a file known as "newarguments.json" in ".\config\parameters" folder. It will then restart and apply those arguments. This will be done whenever you modify/change flight sheet, or rocket launch flight sheet to SWARM.
+
+## Disable Login
+
+Windows HiveOS requires login disabled. Doing this is simple.
+
+1.) In windows search type "login" and select "sign-in" options.
+2.) Turn "Requires Windows Hello sign-in for Microsoft Acccounts" off.
+3.) In windows search type "run"
+4.) When run window opens: type "netplwiz"
+5.) Check "Users must enter a username and password to use this computer" box
+
+Once completed- You will automatically login to windows, and SWARM will start. This is so that SWARM can reboot on errors.
+
+## Power Option
+
+Users should adjust power options to ensure that everything in computer is always on. The exception would be your monitor. Everything else should always be running.
