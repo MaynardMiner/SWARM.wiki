@@ -114,9 +114,13 @@ SWARM will notice this change, and write arguments into a file known as "newargu
 Windows HiveOS requires login disabled. Doing this is simple.
 
 1.) In windows search type "login" and select "sign-in" options.
+
 2.) Turn "Requires Windows Hello sign-in for Microsoft Acccounts" off.
+
 3.) In windows search type "run"
+
 4.) When run window opens: type "netplwiz"
+
 5.) Check "Users must enter a username and password to use this computer" box
 
 Once completed- You will automatically login to windows, and SWARM will start. This is so that SWARM can reboot on errors.
@@ -124,3 +128,13 @@ Once completed- You will automatically login to windows, and SWARM will start. T
 ## Power Option
 
 Users should adjust power options to ensure that everything in computer is always on. The exception would be your monitor. Everything else should always be running.
+
+## User Account Control Settings
+
+Users require for miners to disable UAC. This is so that questions are asked such as "Do you want to run this program?", which stops programs from starting.
+
+To disable UAC:
+
+1.) In windows search type "UAC" and press enter.
+
+2.) Slide the slider to bottom, or "Never Notify"
