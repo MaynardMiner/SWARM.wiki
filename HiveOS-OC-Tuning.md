@@ -11,7 +11,7 @@
  * SWARM can be only miner in use on worker.
 
 The reason this is the case, is because only 1 algorithm can be set a time. The algorithm
-set is usually group 1 (AMD1 or NVIDIA2), but if you are using NVIDIA2 or NVIDIA3 or AMD1,NVIDIA2,
+set is usually group 1 (AMD1 or NVIDIA1), but if you are using NVIDIA2 or NVIDIA3 or AMD1,NVIDIA2,
 it will set oc for ALL cards for the algorithm in group 1.
 
 ## Setup ##
