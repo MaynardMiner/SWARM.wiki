@@ -116,6 +116,9 @@ You can specify a global ban, which works for everything, not just a specific po
 ``bans add equihash_150/5``
 ``bans remove veil``
 
+While bans command works, it is ideal to add the ban to your arguments instead. I have had users constantly lose track of what is
+banned, and what isn't.
+
 ### Powershell Commands (Windows)
 
 Since agent for HiveOS is built/controlled by SWARM, in Windows you can run commands directly through HiveOS's dashboard.
