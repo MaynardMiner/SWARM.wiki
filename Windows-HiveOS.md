@@ -1,3 +1,10 @@
+## Setup Note
+
+* Keep SWARM in ``C:\SWARM.version.windows``, as miners with logging have issues with parsing paths, some miners may fail to launch
+  because of their -logs argument.
+* SWARM attempts to start an administrator level program (required for overclocking gpus). Defender and/or antivirus may attempt to block it.
+  If you want SWARM to automatically start when you log in, you will have to reduce your UAC notifications.
+
 ## Current Working Function In Windows Version With HiveOS:
 
 * Hashrate Watchdog (is monitored through background agent window)
