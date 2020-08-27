@@ -2,6 +2,9 @@
 
 ## Table Of Contents
 
+Intro:
+   * [Minimum Requirements](https://github.com/MaynardMiner/SWARM/wiki/Minimum-Requirements)
+
 Section 1: Setup-
    * [HiveOS / Unix Setup](https://github.com/MaynardMiner/SWARM/wiki/HiveOS-&-Unix-Install)
    * [SMOS Setup](https://github.com/MaynardMiner/SWARM/wiki/SMOS-Install)
