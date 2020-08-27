@@ -230,6 +230,6 @@ Users are able to run most of the commands they would through command line using
 
 ``/get&stats``
 
-``/benchmark&miner&t-rex-1``
+``/bench&miner&t-rex-1``
 
 All output of the command executed will return back in .json format.
