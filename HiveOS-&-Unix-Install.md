@@ -23,7 +23,7 @@ Coin/Wallet is irrelevant. You can basically enter whatever you want. However us
 
 ![alt text](https://github.com/MaynardMiner/SWARM_PHOTOS/blob/master/Second.png)
 
-From there you should see this window. Pool and URL are setup with arguments. However, Hive 2.0 requires those fields to not be empty. You can simply enter anything there. See photo below on how to setup miner. Just insert the name of the latest release, and the release tar.gz file link. Then insert your arguments in the bottom box.
+From there you should see this window. Pool and URL are setup with arguments. However, Hive 2.0 requires those fields to not be empty. You can simply enter anything there. See photo above on how to setup miner. Just insert the name of the latest release, and the release tar.gz file link. Then insert your arguments in the bottom box.
 
 ## Alternative Installation (Locally) ##
 ```
