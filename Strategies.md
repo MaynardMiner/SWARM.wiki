@@ -83,8 +83,7 @@ I, as a developer wish to remain impartial as to which pools to use, and which t
 ## Notes Regarding Returns And Biases:
 * Be careful with algorithms that have a very low hashrate. Rejections are very important for them.
   If an algorithm does 4 h/s, and 1 of them is a rejection, that is effectively a 25% profit loss.
-  SWARM can only measure hashrate and its direct profitability. We are working on figuring out how
-  to factor valid shares into equation.
+  SWARM can only measure hashrate and its direct profitability.
 * Be careful again with algorithm that have a very low hashrate, and the report from pool. Algorithms
   like cuckoo are based on graphs, and the miner can only estimate how many graphs you are performing.
   What the pool says you are doing is more important, and they are not always the same.
