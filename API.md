@@ -16,7 +16,7 @@ http://ip.address:4099/[password]/
 
 
 ```
-GET /summary
+/summary
 
 Request
       no extra variable.
@@ -45,7 +45,7 @@ Example:
 ```
 
 ```
-GET /getstats
+/getstats
 
 Request
       no extra variable.
@@ -130,7 +130,7 @@ Example:
 ```
 
 ```
-GET /getbest
+/getbest
 
 Request
       no extra variable.
