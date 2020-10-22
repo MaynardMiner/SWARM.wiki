@@ -129,7 +129,7 @@ Windows HiveOS requires login disabled. Doing this is simple.
 
 4.) When run window opens: type "netplwiz"
 
-5.) Check "Users must enter a username and password to use this computer" box
+5.) Uncheck "Users must enter a username and password to use this computer" box
 
 Once completed- You will automatically login to windows, and SWARM will start. This is so that SWARM can reboot on errors.
 
