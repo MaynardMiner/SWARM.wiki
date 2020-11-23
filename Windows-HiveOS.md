@@ -1,3 +1,9 @@
+# Watch Setup Video
+
+Youtube video here:
+
+https://youtu.be/JKt-ASO1HZ0
+
 ## Setup Note
 
 * Keep SWARM in ``C:\SWARM.[version].windows`` (same as release), as miners with logging have issues with parsing paths, some miners may fail to launch
