@@ -1,5 +1,11 @@
 # Remote Install On Hive #
 
+## Watch Setup Video
+
+Video can be found here:
+
+https://www.youtube.com/watch?v=HaENG55FMt0&t=21s
+
 ## NOTE Fresh install/reset on HiveOS:
 * Remove SWARM from custom miner downloads:
 ```
