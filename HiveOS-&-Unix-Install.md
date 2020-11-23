@@ -4,7 +4,7 @@
 
 Video can be found here:
 
-https://www.youtube.com/watch?v=HaENG55FMt0&t=21s
+https://www.youtube.com/watch?v=HaENG55FMt0
 
 ## NOTE Fresh install/reset on HiveOS:
 * Remove SWARM from custom miner downloads:
