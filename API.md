@@ -40,7 +40,7 @@ Example:
         "Algo": "x22i", ##The Name of the Miner Combination's Algorithm
         "Fullname": "x22i", ##The fullname of the Miner Combination's symbol (full coin name or algorithm)
         "MinerPool": "blockmasters" ##This Miner Combinations's pool
-       } ]
+       }
       ]
 ```
 
