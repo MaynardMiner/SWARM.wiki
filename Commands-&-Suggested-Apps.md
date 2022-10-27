@@ -63,39 +63,39 @@ Launching this command will reset the benchmark for the algorithm specified, whi
 ```bench miner [minername]```
 
 
-    -This will benchmark miner of given name. [minername] must match name
+    This will benchmark miner of given name. [minername] must match name
      on 'get stats' screen.
 
 
-    -By Extension This will lift all bans on miner
+    By Extension This will lift all bans on miner
 
 
 ```bench algorithm [algoname]```
 
 
-    -This will benchmark algorithm of given name. [algoname] must match name
+    This will benchmark algorithm of given name. [algoname] must match name
      on 'get stats' screen.
 
 
 ```bench miner [minername] [algoname]```
 
 
-    -This will benchmark on the algorithm of given name on the miner of the
+    This will benchmark on the algorithm of given name on the miner of the
      given name. Both must match names on 'get stats' screen.
 
 
-     -By Extension This will lift all bans on miner
+     By Extension This will lift all bans on miner
 
 
 ```bench bans```
 
-    -This will remove all bans EXCEPT bans specified via ``-bans`` argument.
+    This will remove all bans EXCEPT bans specified via ``-bans`` argument.
 
 
 ```bench all```
 
 
-    -This will benchmark everything. CANNOT BE UNDONE!
+    This will benchmark everything. CANNOT BE UNDONE!
 
 
 ### Clearing Stats
