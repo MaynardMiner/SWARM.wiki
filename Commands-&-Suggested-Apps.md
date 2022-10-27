@@ -59,9 +59,44 @@ Shows help article for SWARM.
 
 Launching this command will reset the benchmark for the algorithm specified, which means miner will benchmark algorithm again. This will also clear any/all bans on the algorithm. If you wish to clear all pool bans:
 
-``bench bans`` will remove only pool bans, and keep hashrates that were not removed.
-``bench miner [miner]`` will benchmark miner. [miner] is the name of the miner per the ``stats`` screen
-``bench all`` resets everything.
+
+``bench miner [minername]``
+
+
+    -This will benchmark miner of given name. [minername] must match name
+     on 'get stats' screen.
+
+
+    -By Extension This will lift all bans on miner
+
+
+``bench algorithm [algoname]``
+
+
+    -This will benchmark algorithm of given name. [algoname] must match name
+     on 'get stats' screen.
+
+
+``bench miner [minername] [algoname]``
+
+
+    -This will benchmark on the algorithm of given name on the miner of the
+     given name. Both must match names on 'get stats' screen.
+
+
+     -By Extension This will lift all bans on miner
+
+
+``bench bans``
+
+    -This will remove all bans EXCEPT bans specified via ``-bans`` argument.
+
+
+``bench all``
+
+
+    -This will benchmark everything. CANNOT BE UNDONE!
+
 
 ### Clearing Stats
 
